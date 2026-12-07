@@ -1,0 +1,117 @@
+Removed Pin From Net: NetName=NetBR1_1 Pin=Crect-S
+Added Component: Designator=C1B(CAPC4532X218N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "VJ1812Y104KXEAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/vj1812y104kxeat/vishay?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.mouser.com/ProductDetail/Vishay-Vitramon/VJ1812Y104KXEAT?qs=ECfqV4X0oBN6dR3FFwJ22Q%3D%3D&srsltid=AfmBOorvx7ShWj4jV0z6wMc_7Wyh0YTSKqPhIy6IdA-WFlDjitU_AOb3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.18mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "VJ1812Y104KXEAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "77-VJ1812Y104KXEAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Vishay-Vitramon/VJ1812Y104KXEAT?qs=ECfqV4X0oBN6dR3FFwJ22Q%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C2B(CAPC2012X94N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://spicat.kyocera-avx.com/datasheet/KAM21BR71H103KT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.94mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Kyocera AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "KAM21BR71H103KT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C3B(MAASx21G)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://ds.yuden.co.jp/TYCOMPAS/or/detail?pn=MAASJ21GBD7226MTCA01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TAIYO YUDEN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MAASJ21GBD7226MTCA01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C4B(MAASx21G)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://ds.yuden.co.jp/TYCOMPAS/or/detail?pn=MAASJ21GBD7226MTCA01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TAIYO YUDEN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MAASJ21GBD7226MTCA01"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Jin?(TB001135002BE)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.sameskydevices.com/product/resource/tb0011-350.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "8.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Same Sky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TB0011-350-02BE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=JoB(TB001135002BE)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.sameskydevices.com/product/resource/tb0011-350.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "8.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Same Sky"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TB0011-350-02BE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1B(ERA8KEB1004V)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/RDM0000C331.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.65mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ERA-8VEB4752V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2B(RESC6332X70N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "CRCW251210K0FKEH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/crcw251210k0fkeh/vishay?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.vishay.com/docs/20035/dcrcwe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW251210K0FKEH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Vbuck(VREG_TPSM863253RDXR)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TPSM863253RDXR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TPSM863253RDXR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TPSM863253RDXR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin Crect-1
+Added Pin To Net: NetName=Ground Pin=C1B-2
+Added Pin To Net: NetName=Ground Pin=C2B-2
+Added Pin To Net: NetName=Ground Pin=C3B-2
+Added Pin To Net: NetName=Ground Pin=C4B-2
+Added Pin To Net: NetName=Ground Pin=Jin?-2
+Added Pin To Net: NetName=Ground Pin=JoB-1
+Added Pin To Net: NetName=Ground Pin=R2B-2
+Added Net: Name=Ground
+Added Pin To Net: NetName=NetC2B_1 Pin=C2B-1
+Added Pin To Net: NetName=NetC2B_1 Pin=R1B-2
+Added Pin To Net: NetName=NetC2B_1 Pin=R2B-1
+Added Pin To Net: NetName=NetC2B_1 Pin=Vbuck-6
+Added Net: Name=NetC2B_1
+Added Pin To Net: NetName=Vin Pin=C1B-1
+Added Pin To Net: NetName=Vin Pin=Jin?-1
+Added Pin To Net: NetName=Vin Pin=R1B-1
+Added Pin To Net: NetName=Vin Pin=Vbuck-1
+Added Net: Name=Vin
+Added Pin To Net: NetName=Vout Pin=C3B-1
+Added Pin To Net: NetName=Vout Pin=C4B-1
+Added Pin To Net: NetName=Vout Pin=JoB-2
+Added Pin To Net: NetName=Vout Pin=Vbuck-3
+Added Pin To Net: NetName=Vout Pin=Vbuck-7
+Added Net: Name=Vout
+Added Member To Class: ClassName=NEWConverter Member=Component BuckSWITCH LM2596T-12_NOPB
+Added Member To Class: ClassName=NEWConverter Member=Component C1B VJ1812Y104KXEAT
+Added Member To Class: ClassName=NEWConverter Member=Component C2B KAM21BR71H103KT
+Added Member To Class: ClassName=NEWConverter Member=Component C3B MAASJ21GBD7226MTCA01
+Added Member To Class: ClassName=NEWConverter Member=Component C4B MAASJ21GBD7226MTCA01
+Added Member To Class: ClassName=NEWConverter Member=Component Crect B41858C5228M000
+Added Member To Class: ClassName=NEWConverter Member=Component Jin? TB0011-350-02BE
+Added Member To Class: ClassName=NEWConverter Member=Component JoB TB0011-350-02BE
+Added Member To Class: ClassName=NEWConverter Member=Component R1B ERA-8VEB4752V
+Added Member To Class: ClassName=NEWConverter Member=Component R2B CRCW251210K0FKEH
+Added Member To Class: ClassName=NEWConverter Member=Component Vbuck TPSM863253RDXR
+Added Rule: Name=Schematic Supply Nets_1

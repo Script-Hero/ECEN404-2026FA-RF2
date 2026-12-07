@@ -1,0 +1,17 @@
+Net Status Report
+Filename     : C:\Users\Public\Documents\Altium\PowerPCB\ACDCConverterNew\NewConverterPCB.PcbDoc
+Date         : 3/2/2026
+Time         : 2:19:49 PM
+Time Elapsed : 00:00:00
+
+Nets, Layer, Length
+    GND, Signal Layers Only, 0mils
+    NetBR1_1, Signal Layers Only, 0mils
+    NetBR1_2, Signal Layers Only, 0mils
+    NetBR1_3, Signal Layers Only, 0mils
+    NetBuckSWITCH_2, Signal Layers Only, 0mils
+    NetBuckSWITCH_4, Signal Layers Only, 0mils
+    NetJ1_1, Signal Layers Only, 0mils
+    NetJ1_3, Signal Layers Only, 0mils
+    NetT1_9, Signal Layers Only, 0mils
+count : 9
