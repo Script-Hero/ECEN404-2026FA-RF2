@@ -1,0 +1,14 @@
+[    0.00] session dir /home/neil/Programming/CAPSTONE/drone_reverse_engineering/captures/session_20260922_023317
+[    0.00] drone=172.16.10.1 laptop=172.16.10.2 minutes=15.0 control=True
+[    0.01] phase 'queries': logging only, no control packets
+[    0.01] query board type: 0f
+[    1.41] query firmware version: 28
+[    2.81] query video orientation: 2c
+[    4.21] query wifi code: 42
+[    5.61] query country code: 47
+[    7.01] query wifi name: ff 53 54 57 01
+[    8.41] query camera index: ff 53 54 33 16
+[    9.82] query sd card info: ff 53 54 00 01
+[   11.22] phase 'baseline': logging only, no control packets
+[   40.96] interrupted by user
+[   40.96] phase 'end': logging only, no control packets

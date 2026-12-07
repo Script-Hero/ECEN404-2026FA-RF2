@@ -1,0 +1,43 @@
+{
+  "name": "drone-console",
+  "productName": "Drone Radio Console",
+  "version": "1.0.0",
+  "description": "Receive-only monitor for the WE FONE FPV drone: Wi-Fi video, Wi-Fi packets, and nRF remote link, all via an ESP32.",
+  "license": "ISC",
+  "author": "Neil Aylor",
+  "main": ".vite/build/main.cjs",
+  "type": "module",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.6.0",
+    "@electron-forge/maker-deb": "^7.6.0",
+    "@electron-forge/maker-squirrel": "^7.6.0",
+    "@electron-forge/maker-zip": "^7.6.0",
+    "@electron-forge/plugin-vite": "^7.6.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^3.2.4",
+    "electron": "^33.2.1",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.11",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "5.1.1",
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-resizable-panels": "2.1.9",
+    "zustand": "5.0.8"
+  }
+}

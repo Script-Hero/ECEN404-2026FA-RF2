@@ -1,0 +1,54 @@
+   0.76 SURVEY mode=0 sel=255 rows=
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   0.76 {'t': 'log', 'level': 0, 'text': 'ready: drone_console 1.3.0 (rx-only)'}
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   1.36 stats nrfPkts=0 nrfValid=0 nrfCh=85 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   2.32 stats nrfPkts=0 nrfValid=0 nrfCh=9 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   3.33 stats nrfPkts=0 nrfValid=0 nrfCh=59 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   4.34 stats nrfPkts=0 nrfValid=0 nrfCh=109 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   5.35 stats nrfPkts=0 nrfValid=0 nrfCh=33 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   6.31 stats nrfPkts=0 nrfValid=0 nrfCh=83 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   7.32 stats nrfPkts=0 nrfValid=0 nrfCh=7 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   8.33 stats nrfPkts=0 nrfValid=0 nrfCh=57 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   9.34 stats nrfPkts=0 nrfValid=0 nrfCh=107 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+  10.05 flags histogram {} crc=0
+  10.05 final rows: (0, 255, ())

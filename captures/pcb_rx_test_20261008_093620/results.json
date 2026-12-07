@@ -1,0 +1,150 @@
+{
+  "pcb": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A50285BI-if00-port0",
+  "emu": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "caps": 0,
+  "emu_mac": "f8:b3:b7:a4:12:75",
+  "counts": {
+    "PASS": 11,
+    "FAIL": 4,
+    "SKIP": 6
+  },
+  "metrics": {
+    "time_to_lock_s": 2.27,
+    "reception_pct": 88.1,
+    "frames_done": 10,
+    "frames_abandoned": 88
+  },
+  "results": [
+    {
+      "test": "pcb_hello",
+      "status": "PASS",
+      "secs": 0.1,
+      "detail": "fw='drone_console 1.0.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=0 (nRF absent)"
+    },
+    {
+      "test": "pcb_commands",
+      "status": "PASS",
+      "secs": 0.3,
+      "detail": "acks: badarg=2, reserved=1, config cmds=0"
+    },
+    {
+      "test": "pcb_stats_stream",
+      "status": "PASS",
+      "secs": 5.2,
+      "detail": "5 stats, uptime 1313s, heap 111628, no seq gaps/CRC errors"
+    },
+    {
+      "test": "pcb_selftest",
+      "status": "PASS",
+      "secs": 0.8,
+      "detail": "44 x 1390 B synthetic frame byte-exact over serial (0.7s)"
+    },
+    {
+      "test": "emulator",
+      "status": "PASS",
+      "secs": 0.9,
+      "detail": "drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok"
+    },
+    {
+      "test": "wifi_lock",
+      "status": "PASS",
+      "secs": 2.5,
+      "detail": "locked on ch 6 in 2.3s (payload-only detection)"
+    },
+    {
+      "test": "wifi_source",
+      "status": "PASS",
+      "secs": 3.5,
+      "detail": "source f8:b3:b7:a4:12:75 confirmed, SSID label NOT set (labels cleared since the PCB booted? power-cycle it), ch 6, rssi -38 dBm"
+    },
+    {
+      "test": "wifi_video",
+      "status": "FAIL",
+      "secs": 19.1,
+      "detail": "emulator did not answer 'retry 0'"
+    },
+    {
+      "test": "wifi_reception",
+      "status": "PASS",
+      "secs": 10.7,
+      "detail": "first-attempt capture 88.1% of 4593 pkts (devkit vs real drone: 93.8%), no retries: 10 frames complete / 88 abandoned, rssi -39..-38 dBm, seqGap 314"
+    },
+    {
+      "test": "wifi_udp_forward",
+      "status": "PASS",
+      "secs": 6.2,
+      "detail": "forwarded 29 status (66 25 ..), 12 acks, 24 heartbeats (ToDS from 02:00:00:00:00:02); headers exact"
+    },
+    {
+      "test": "wifi_partial",
+      "status": "FAIL",
+      "secs": 7.8,
+      "detail": "emulator did not answer 'loss -1'"
+    },
+    {
+      "test": "wifi_snaps",
+      "status": "PASS",
+      "secs": 4.9,
+      "detail": "SNAPS off: 0 frames, 332 pkts still counted; resumed after SNAPS on"
+    },
+    {
+      "test": "wifi_manual_channel",
+      "status": "PASS",
+      "secs": 11.9,
+      "detail": "manual ch 1: lock=2, 0 pkts; manual ch 6: 383 pkts; auto relocked"
+    },
+    {
+      "test": "wifi_video_lost",
+      "status": "FAIL",
+      "secs": 3.1,
+      "detail": "emulator did not answer 'video off'"
+    },
+    {
+      "test": "wifi_channels",
+      "status": "FAIL",
+      "secs": 25.1,
+      "detail": "PCB did not lock onto channel 1 within 25s"
+    },
+    {
+      "test": "nrf_bind",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_hop_follow",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_telemetry",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_controls",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_link_loss",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_wifi_coexist",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    }
+  ],
+  "serial": {
+    "seq_gaps": 1596,
+    "crc_errors": 0,
+    "cobs_errors": 0
+  }
+}

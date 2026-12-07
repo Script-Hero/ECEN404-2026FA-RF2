@@ -1,0 +1,67 @@
+{
+  "pcb": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A50285BI-if00-port0",
+  "emu": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "caps": 3,
+  "emu_mac": "f8:b3:b7:a4:12:75",
+  "counts": {
+    "PASS": 2,
+    "FAIL": 1,
+    "ERROR": 5
+  },
+  "metrics": {},
+  "results": [
+    {
+      "test": "pcb_hello",
+      "status": "PASS",
+      "secs": 0.2,
+      "detail": "fw='drone_console 1.1.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=3 (nRF ok, scanner ok)"
+    },
+    {
+      "test": "emulator",
+      "status": "PASS",
+      "secs": 1.1,
+      "detail": "drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok"
+    },
+    {
+      "test": "scan_present",
+      "status": "FAIL",
+      "secs": 27.0,
+      "detail": "PCB did not lock onto channel 11 within 25s"
+    },
+    {
+      "test": "scan_channel_follow",
+      "status": "ERROR",
+      "secs": 0.0,
+      "detail": "error: (5, 'Input/output error')"
+    },
+    {
+      "test": "select_lost_resume",
+      "status": "ERROR",
+      "secs": 0.0,
+      "detail": "error: (5, 'Input/output error')"
+    },
+    {
+      "test": "select_follow_channel",
+      "status": "ERROR",
+      "secs": 0.0,
+      "detail": "error: (5, 'Input/output error')"
+    },
+    {
+      "test": "select_other_mac",
+      "status": "ERROR",
+      "secs": 0.0,
+      "detail": "error: (5, 'Input/output error')"
+    },
+    {
+      "test": "select_clear",
+      "status": "ERROR",
+      "secs": 0.0,
+      "detail": "SerialException: write failed: [Errno 5] Input/output error"
+    }
+  ],
+  "serial": {
+    "seq_gaps": 181,
+    "crc_errors": 0,
+    "cobs_errors": 0
+  }
+}

@@ -1,0 +1,9 @@
+ESP32 passive sniff of drone video, 2026-09-24 10:23, 13 s
+drone frames heard: 1670 (beacons 2, data 1668, retries 234)
+PHY: HT 1668, non-HT 0; MCS histogram [0, 0, 0, 0, 0, 0, 352, 1316] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 1668
+RSSI (per-second averages): -58 .. -57 dBm
+802.11 sequence capture: 1446 of ~1468 (98.5%)
+video packets parsed: 1610 (2.2 MB), bad 0, truncated 0
+video frames completed by sniffing: 15, lost (incomplete): 10
+snapshots: {'total': 8, 'no_client': 4, 'serial_error': 4}
+VERDICT: PASS (no ground truth) - sniffed frames decoded to JPEGs, compare by eye

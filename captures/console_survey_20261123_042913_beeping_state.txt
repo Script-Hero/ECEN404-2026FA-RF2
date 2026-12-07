@@ -1,0 +1,226 @@
+   0.76 SURVEY mode=0 sel=255 rows=
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+   0.76 {'t': 'log', 'level': 0, 'text': 'ready: drone_console 1.3.0 (rx-only)'}
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+P 604843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a9540b7aefed5b5abdfc
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   1.36 stats nrfPkts=1 nrfValid=1 nrfCh=83 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   2.32 stats nrfPkts=0 nrfValid=0 nrfCh=7 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 2651843 40 09 3e5f9626a4bd9b660dae8c801269c23c4762b69c660a0754000035abd3469161
+P 2654843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140ee944d54706ba53
+P 2654995 40 09 3e5f9626840afb6bffff5555714d2a0886b542bece9649693df2eeb2704d7555
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   3.33 stats nrfPkts=3 nrfValid=3 nrfCh=57 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   4.40 stats nrfPkts=0 nrfValid=0 nrfCh=107 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   5.36 stats nrfPkts=0 nrfValid=0 nrfCh=31 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 5173843 40 09 3e5f9626851ada6bffff70822e2d9746acd404d4935554936c489122060aadeb
+P 5176843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f1402e6af91b55dd7ad
+P 5177843 40 09 3e5f9626a4bd9b660dae8c801269c23c4762b69c660a0754000064d8b99e6ab5
+P 5180843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc140b07bbf6caf77e2d
+P 5180995 40 09 3e5f9626840afb6bffff6880b6422552c6e46edae56c50da5a1b5b2ad58762cd
+P 5182843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140eac9b4d76eb554a
+P 5184843 40 09 3e5f9626a5bd9b660dae8c801269c23c4762b69c661ae55400005248145045e8
+P 5185843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140fb4d714d76a85db
+P 5188843 40 09 3e5f9626851ada6bffff5d1a1b4adb2bc70d5e8555a24a64b4c929578acb12a4
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 5598843 61 09 3e5f9626a590c5c589aeccc85229ee1f4762b79c6622f8540fca9704d2db4b5b
+   5.92 SURVEY mode=0 sel=255 rows=ccddeedd:[40, 61, 65, 63] n=1 age=1
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 251, 'samples': 1}]}
+   6.32 stats nrfPkts=10 nrfValid=10 nrfCh=81 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 501, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 751, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1001, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1251, 'samples': 1}]}
+   7.33 stats nrfPkts=0 nrfValid=0 nrfCh=5 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1501, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1751, 'samples': 1}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 2001, 'samples': 1}]}
+P 7692843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc14079c7bf9e9f2b66b
+P 7694843 40 09 3e5f9626a5bd9b660dae8c801269c23c4762b69c661ae55400006d4cc486ab66
+P 7699843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140fc76baf7af9bbde
+P 7703843 40 09 3e5f9626a4bd9b660dae8c801269c23c4762b69c660a07540000494f91715eb6
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 146, 'samples': 3}]}
+   8.34 stats nrfPkts=4 nrfValid=4 nrfCh=55 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 396, 'samples': 3}]}
+P 8123843 61 09 3e5f9626a590c5c589aeccc85229ee1f4762b79c6622f8540ca14ddb9aa4bb97
+P 8161843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140efe5ab5d75eab4d
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 726, 'samples': 4}]}
+   9.35 stats nrfPkts=2 nrfValid=2 nrfCh=103 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1726, 'samples': 4}]}
+  10.31 stats nrfPkts=0 nrfValid=0 nrfCh=27 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 1976, 'samples': 4}]}
+P 10248843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc140aebbad9b59b3d55
+P 10252843 40 09 3e5f9626a5bd9b660dae8c801269c23c4762b69c661ae55400003dafbaf54b45
+P 10255843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140d59caff71fb3575
+P 10259843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f140f95e65b3577eedf
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 2226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 2476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 2726, 'samples': 4}]}
+  11.32 stats nrfPkts=4 nrfValid=4 nrfCh=77 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 2976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 3226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 3476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 3726, 'samples': 4}]}
+  12.33 stats nrfPkts=0 nrfValid=0 nrfCh=1 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 3976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 4226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 4476, 'samples': 4}]}
+P 12768843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140c6edae2a596dabf
+P 12781843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140d3f7d8bfd96e990
+P 12783843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140fde2c6fecf77499
+P 12784843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140d39976680368dc0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 4726, 'samples': 4}]}
+  13.34 stats nrfPkts=4 nrfValid=4 nrfCh=51 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 4976, 'samples': 4}]}
+P 13268843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a9540ca8d49a7933c93b
+P 13302843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140abf497aae7dce97
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 5226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 5476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 5726, 'samples': 4}]}
+  14.35 stats nrfPkts=2 nrfValid=2 nrfCh=98 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 5976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 6226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 6476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 6726, 'samples': 4}]}
+  15.36 stats nrfPkts=0 nrfValid=0 nrfCh=22 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 6976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 7226, 'samples': 4}]}
+P 15356843 40 09 3e5f9626a5bd9b660dae8c801269c23c4762b69c661ae55400004525a3955bc9
+P 15359843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f1408e5ba6b2faa3f5a
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 7476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 7726, 'samples': 4}]}
+  16.32 stats nrfPkts=2 nrfValid=2 nrfCh=72 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 7976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 8226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 8476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 8726, 'samples': 4}]}
+  17.34 stats nrfPkts=0 nrfValid=0 nrfCh=122 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 8976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 9226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 9476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 9726, 'samples': 4}]}
+P 17870843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f140d52de5fb0eed9bb
+P 17881843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140e651168dbad5995
+P 17883843 40 09 3e5f9626a5bd9b660dae8c801269c23c4762b69c661ae5540000477ca4f55b72
+  18.34 stats nrfPkts=3 nrfValid=3 nrfCh=46 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 9976, 'samples': 4}]}
+P 18329843 63 08 5a555f8aab5565d4a572aac57b5dbdf34d58208836dd6a4c490d254a736124d2
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 10226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 10476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 10726, 'samples': 4}]}
+  19.35 stats nrfPkts=1 nrfValid=0 nrfCh=96 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 10976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 11226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 11476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 11726, 'samples': 4}]}
+  20.36 stats nrfPkts=0 nrfValid=0 nrfCh=20 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 11976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 12226, 'samples': 4}]}
+P 20391843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140da546b310e8848a
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 12476, 'samples': 4}]}
+P 20819843 61 0b 3e5f9626a590c5c589aeccc85229ee1f4762b79c6622f85409556dd5d68ebad3
+P 20822843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a9540caf1eefafbcbe55
+P 20826843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140fd5bba5c7fec797
+P 20828843 54 08 3e5f9626a410ca4589aeccc85269ee1f4762b85c6608a2540ebebbbf6ff3aef6
+P 20843843 54 08 3e5f9626ac10da4589aeccc8d229ee1f4762b85c6609a6540ca47dbbadb5dfe5
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 12726, 'samples': 4}]}
+  21.32 stats nrfPkts=6 nrfValid=4 nrfCh=68 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 12976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 13226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 13476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 13726, 'samples': 4}]}
+  22.33 stats nrfPkts=0 nrfValid=0 nrfCh=118 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 13976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 14226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 14476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 14726, 'samples': 4}]}
+P 22954843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f140c6f6b55ace54955
+P 22956843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f140eaa8f4b2a68b673
+P 22956995 40 09 3e5f9626851ada6bffff656e1468e596c29d4aa75e539294944a9712f44d1553
+P 22958843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc140df737f73b657e67
+P 22960843 40 09 3e5f9626a4bd9b660dae8c801269c23c4762b69c660a075400006f6f1a292aef
+P 22963843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140d2b3a75a28ad757
+P 22964843 40 09 3e5f9626840afb6bffff5d0b54d512eb3360d16da2d2578eeeef736d0da177d1
+  23.34 stats nrfPkts=7 nrfValid=7 nrfCh=42 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 14976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 15226, 'samples': 4}]}
+P 23465843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a9540db1954f5a5ab5ce
+P 23469843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140d89ac88d53955fb
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 15476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 15726, 'samples': 4}]}
+  24.35 stats nrfPkts=2 nrfValid=2 nrfCh=90 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 15976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 16226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 16476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 16726, 'samples': 4}]}
+  25.36 stats nrfPkts=0 nrfValid=0 nrfCh=14 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 16976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 17226, 'samples': 4}]}
+P 25518843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140ed2eaf568925167
+P 25523843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e1402b73f6ad5866b56
+P 25525843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f140d4fde9dfdd776ae
+P 25527843 40 09 3e5f9626a53ce06605b5ab971ae9ee1f474bc81c9cab2f1408ba95e5f66eea57
+P 25529843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc140d8b7b30ccf9eb7a
+P 25529995 40 09 3e5f9626a53d9b660dae8c801269c23c4762b69c661294540000476cd1ada516
+P 25533843 40 09 3e5f96268482ebebffff5ca545aa263b14b6888b137582f8a2afa7aded35836b
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 17476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 17726, 'samples': 4}]}
+P 25944843 61 0b 3e5f9626a590c5c589aeccc85229ee1f4762b79c6622f85407ff0e56fac06b1f
+P 25949843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a95408ec995ed6956cb2
+P 25953843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140794ebf965ab5a6e
+  26.32 stats nrfPkts=10 nrfValid=10 nrfCh=62 attributed=0
+P 26025843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140cf769a2d88eb57e
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 17976, 'samples': 4}]}
+P 26106843 65 0b 3e5f9626a510da4589aeccc85229ee1f4762a85c6615a9540b6557db6aef5555
+P 26126843 63 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c661592140aadf37d9b8925e8
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 18226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 18476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 18726, 'samples': 4}]}
+  27.33 stats nrfPkts=3 nrfValid=3 nrfCh=107 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 18976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 19226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 19476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 19726, 'samples': 4}]}
+  28.34 stats nrfPkts=0 nrfValid=0 nrfCh=31 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 19976, 'samples': 4}]}
+P 28175843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd140f8a957756bb5b4b
+P 28179843 40 09 3e5f9626a5bce06605b5ab971ae9ee1f474bc81c9ca35e140553e7ebdbeacaed
+P 28179995 40 09 3e5f9626a53d9b660dae8c801269c23c4762b69c66129454000022b4ac75603f
+P 28188843 40 09 3e5f9626a4bce06605b5ab971ae9ee1f474bc81c9cb3bc140a99a4c4552c51a3
+P 28188995 40 09 3e5f9626a43d9b660dae8c801269c23c4762b69c66027654000055527752d25d
+P 28190843 40 09 3e5f9626a43ce06605b5ab971ae9ee1f474bc81c9cbbcd14065dcaebf6b6e9da
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 20226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 20476, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 20726, 'samples': 4}]}
+  29.35 stats nrfPkts=6 nrfValid=6 nrfCh=81 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 20976, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 21226, 'samples': 4}]}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': [{'address': 'ccddeedd', 'hops': [40, 61, 65, 63], 'ageMs': 21476, 'samples': 4}]}
+  30.01 flags histogram {11: 15, 9: 52, 8: 3} crc=0
+  30.01 final rows: (0, 255, (('ccddeedd', (40, 61, 65, 63)),))

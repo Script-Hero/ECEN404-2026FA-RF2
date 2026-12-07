@@ -1,0 +1,39 @@
+[    0.00] session dir /home/neil/Programming/CAPSTONE/drone_reverse_engineering/captures/session_20260922_023408
+[    0.00] drone=172.16.10.1 laptop=172.16.10.2 minutes=15.0 control=True
+[    0.01] phase 'queries': logging only, no control packets
+[    0.01] query board type: 0f
+[    1.41] query firmware version: 28
+[    2.81] query video orientation: 2c
+[    4.21] query wifi code: 42
+[    5.61] query country code: 47
+[    7.01] query wifi name: ff 53 54 57 01
+[    8.41] query camera index: ff 53 54 33 16
+[    9.82] query sd card info: ff 53 54 00 01
+[   11.22] phase 'baseline': logging only, no control packets
+[   41.23] progress: phase=baseline frames=556 notices=205 last b1=41 control_sent=0 (14.5 min left)
+[   41.23] phase 'neutral_speed0': control packets at 20 Hz, speed 0, packet 66 14 80 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 42 99
+[   71.24] progress: phase=neutral_speed0 frames=963 notices=353 last b1=41 control_sent=600 (14.0 min left)
+[   71.24] phase 'neutral_speed1': control packets at 20 Hz, speed 1, packet 66 14 80 80 80 80 80 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  101.26] progress: phase=neutral_speed1 frames=1365 notices=501 last b1=41 control_sent=1200 (13.5 min left)
+[  101.26] phase 'neutral_speed2': control packets at 20 Hz, speed 2, packet 66 14 80 80 80 80 c0 02 00 00 00 00 00 00 00 00 00 00 c2 99
+[  131.27] progress: phase=neutral_speed2 frames=1772 notices=650 last b1=41 control_sent=1801 (13.0 min left)
+[  131.27] phase 'neutral_speed0_again': control packets at 20 Hz, speed 0, packet 66 14 80 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 42 99
+[  161.28] progress: phase=neutral_speed0_again frames=2179 notices=798 last b1=41 control_sent=2401 (12.5 min left)
+[  161.28] phase 'log_only': logging only, no control packets
+[  191.30] progress: phase=log_only frames=2585 notices=947 last b1=41 control_sent=2401 (12.0 min left)
+[  221.31] progress: phase=log_only frames=2993 notices=1096 last b1=41 control_sent=2401 (11.5 min left)
+[  251.33] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (11.0 min left)
+[  281.35] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (10.5 min left)
+[  311.36] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (10.0 min left)
+[  341.38] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (9.5 min left)
+[  371.40] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (9.0 min left)
+[  401.42] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (8.5 min left)
+[  431.44] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (8.0 min left)
+[  461.45] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (7.5 min left)
+[  491.47] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (7.0 min left)
+[  521.49] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (6.5 min left)
+[  551.51] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (6.0 min left)
+[  581.53] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (5.5 min left)
+[  611.55] progress: phase=log_only frames=3012 notices=1104 last b1=41 control_sent=2401 (5.0 min left)
+[  620.42] interrupted by user
+[  620.42] phase 'end': logging only, no control packets

@@ -1,0 +1,73 @@
+Session session_20260922_025114  (15.2 min, control=True, control packets sent=17409)
+
+== Query replies ==
+  board type             x3    aa ff 03 01 01 0a 0a 01 19 01 01 00 35
+  firmware version       x3    56 34 2e 34 2e 35
+  wifi code              x3    64 72 6f 6e 65 30 0a
+  camera index           x3    ff 53 54 33 16 00
+
+== ff 53 54 08 XX acks (one per packet we send) ==
+  minute   0: n   569  XX min 79 max 85 mean 83.7
+  minute   1: n  1320  XX min 75 max 84 mean 78.9
+  minute   2: n  1320  XX min 74 max 78 mean 75.6
+  minute   3: n  1311  XX min 57 max 84 mean 74.3
+  minute   4: n   384  XX min 61 max 78 mean 67.9
+  minute   5: n   542  XX min 80 max 96 mean 84.0
+  minute   6: n  1320  XX min 70 max 106 mean 86.2
+  minute   7: n  1317  XX min 68 max 92 mean 76.8
+  minute   8: n  1320  XX min 67 max 85 mean 76.4
+  minute   9: n  1320  XX min 74 max 84 mean 76.4
+  minute  10: n   569  XX min 73 max 79 mean 76.0
+  minute  12: n   614  XX min 58 max 85 mean 69.8
+  minute  13: n  1318  XX min 58 max 83 mean 72.0
+  minute  14: n  1320  XX min 60 max 86 mean 76.5
+  minute  15: n   259  XX min 60 max 61 mean 60.2
+  last ack at 912.2s, XX 60
+  last video frame at 911.5s
+
+== Notices (distinct payloads) ==
+  total 3503, distinct 2
+  x3431   first     0.0s last   897.2s  66 29 00 00 00 00 00 00 00 29  b1=41 (0x29) b2=0x00 [photo=0 video=0 speed=0 fly=0]
+  x72     first   897.3s last   911.7s  66 28 00 00 00 00 00 00 00 28  b1=40 (0x28) b2=0x00 [photo=0 video=0 speed=0 fly=0]
+
+== 0x66 byte 1 over time (voltage?) ==
+  minute   0: min 41 max 41 mode 41  (n=297)
+  minute   1: min 41 max 41 mode 41  (n=297)
+  minute   2: min 41 max 41 mode 41  (n=298)
+  minute   3: min 41 max 41 mode 41  (n=297)
+  minute   4: min 41 max 41 mode 41  (n=87)
+  minute   5: min 41 max 41 mode 41  (n=125)
+  minute   6: min 41 max 41 mode 41  (n=296)
+  minute   7: min 41 max 41 mode 41  (n=296)
+  minute   8: min 41 max 41 mode 41  (n=297)
+  minute   9: min 41 max 41 mode 41  (n=298)
+  minute  10: min 41 max 41 mode 41  (n=129)
+  minute  12: min 41 max 41 mode 41  (n=134)
+  minute  13: min 41 max 41 mode 41  (n=296)
+  minute  14: min 40 max 41 mode 41  (n=298)
+  minute  15: min 40 max 40 mode 40  (n=58)
+  first 41 -> last 40
+
+== 0x66 byte 2 by phase (status bits) ==
+  queries                0x00 x56
+  baseline               0x00 x148
+  neutral_speed0         0x00 x149
+  neutral_speed1         0x00 x149
+  neutral_speed2         0x00 x148
+  neutral_speed0_again   0x00 x149
+  hold_neutral_speed0    0x00 x2703
+  end                    0x00 x1
+
+== Video ==
+  neutral_speed1         frames 408    dropped 0     13.59 fps
+  hold_neutral_speed0    frames 7319   dropped 8     9.75 fps
+  neutral_speed2         frames 407    dropped 0     13.56 fps
+  neutral_speed0_again   frames 407    dropped 0     13.56 fps
+  baseline               frames 406    dropped 0     13.53 fps
+  queries                frames 152    dropped 0     13.56 fps
+  neutral_speed0         frames 407    dropped 0     13.56 fps
+
+== Info block (bytes before JPEG in packet 0) ==
+  samples 668, lengths {44: 668}
+  offsets that vary: [6, 10, 16, 17, 32, 33, 34, 35, 40, 41]
+  first sample: 00 00 01 a1 00 00 b4 00 00 00 2d 10 00 04 00 00 09 f3 00 00 00 00 00 00 68 01 80 02 00 00 00 00 fa 35 78 ac ab 61 05 00 00 00 ff d9

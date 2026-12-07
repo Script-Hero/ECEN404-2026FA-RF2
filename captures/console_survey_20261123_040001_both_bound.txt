@@ -1,0 +1,303 @@
+   0.76 SURVEY mode=0 sel=255 rows=
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': False, 'selectedIndex': 255, 'rows': []}
+P 377825 54 09 3e5f9626851ada6bffff51f56395a99b535a9dd27fb5b42a6b35eb7552a88ca5
+   0.76 {'t': 'log', 'level': 0, 'text': 'ready: drone_console 1.3.0 (rx-only)'}
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 hello drone_console 1.3.0 (rx-only)
+   0.76 {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+P 436821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940cb8d5fb25b2d5ad
+P 440821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140efdfffff7bf7df5
+P 446821 68 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d40000d81b8fcd5aca
+P 576821 63 09 3e5f9626a4bd97660dae8c801257fffc4762b39c66006ad400004f737ef5aed0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 615821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540a4dd3af7559553b
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   1.36 stats nrfPkts=6 nrfValid=6 nrfCh=84 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   2.32 stats nrfPkts=0 nrfValid=0 nrfCh=8 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 2994827 57 08 34df3624a510ea45092a888852294a1a454288589884451400734c5565776f76
+   3.33 stats nrfPkts=1 nrfValid=0 nrfCh=58 attributed=0
+P 3068821 61 0b 3e5f9626a4ad05c589aeccc85229ee1f4762b79c66106c5407ffffffffffffef
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 3158821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540e5ef6ef4bc4d62d
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   4.34 stats nrfPkts=2 nrfValid=2 nrfCh=107 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   5.35 stats nrfPkts=0 nrfValid=0 nrfCh=31 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 5521821 57 09 3e5f9626a53d9b660dae8c801257c23c4762971c9ca672d40000c57ede54a3b2
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 5685821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540aa7bdedf57ffbff
+P 5690821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140d6f9d34d1bb7dd3
+P 5703821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140a50ddde6fbf97cd
+P 5706821 57 09 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940aa6d4fea8d24fe9
+P 5708821 57 09 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940922bd50a46e295e
+P 5721821 57 09 3e5f96268482ebebffff563ac292a8246c0490abca220845481910a912114e1c
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   6.36 stats nrfPkts=7 nrfValid=7 nrfCh=79 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   7.32 stats nrfPkts=0 nrfValid=0 nrfCh=3 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   8.33 stats nrfPkts=0 nrfValid=0 nrfCh=53 attributed=0
+P 8013821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140f3feaff4e85a57c
+P 8016821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c84479409b3d9bda454f232
+P 8021821 62 09 3e5f9626a5bd9b660dae8c801257c23c4762971c9cae03d40000ee92d26aa763
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 8195821 62 08 3e5f8e2e9156edddabaecfda527bfe5f5767bfbcbcb7e6959000000000002022
+P 8204821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140f54ab6aa7cd1b7e
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+   9.34 stats nrfPkts=5 nrfValid=4 nrfCh=102 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  10.35 stats nrfPkts=0 nrfValid=0 nrfCh=26 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 10615821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940ac536bbed5bb756
+P 10634821 62 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d40000cb7cb0928d69
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 10854821 68 09 3e5f9626a5bd9b660dae8c801257c23c4762971c9cae03d40000dfaa978a4a5a
+  11.36 stats nrfPkts=3 nrfValid=3 nrfCh=76 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  12.32 stats nrfPkts=0 nrfValid=0 nrfCh=0 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  13.33 stats nrfPkts=0 nrfValid=0 nrfCh=50 attributed=0
+P 13081821 54 09 3e5f9626a4bd9b660dae8c801257c23c4762971c9cbee1d40000662dd14e4d4a
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 13261821 63 08 3e5f9626a5ad3e4599aeccc85229ee1f47628c5c662706140aae7c517216b37f
+P 13261972 63 09 3e5f9626a5bd97660dae8c801257fffc4762b39c661088d400002dcdb3e70aaa
+P 13313821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540fadbabde255feba
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 13380821 68 09 3e5f9626a53d9b660dae8c801257c23c4762971c9ca672d400006c69732daa82
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  14.34 stats nrfPkts=5 nrfValid=4 nrfCh=99 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  15.33 stats nrfPkts=0 nrfValid=0 nrfCh=23 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 15682821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940caf5ae431fb2d17
+P 15686821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e21405f69816b78a19da
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 15856821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540f4bf6995eeb534f
+P 15861821 63 09 3e5f96268592caebffff0a200000000000000000000000000000000000000000
+  16.34 stats nrfPkts=4 nrfValid=4 nrfCh=72 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  17.35 stats nrfPkts=0 nrfValid=0 nrfCh=122 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  18.36 stats nrfPkts=0 nrfValid=0 nrfCh=46 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 18162821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140f2e947aa352d8a1
+P 18166821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940f6ef56eda3b956d
+P 18239821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940a74b5c9c9558dee
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 18342821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140d6d8b2b2e3bdddd
+P 18346821 68 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c9c97dfd401cf2e53fba5da55
+P 18478821 68 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c9c97dfd40b576e8d5157cbc4
+P 18478974 68 09 3e5f9626a4bd9b660dae8c801257c23c4762971c9cbee1d40000772db76eb119
+P 18480821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140f4ceb3ae9ad776b
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  19.32 stats nrfPkts=8 nrfValid=8 nrfCh=94 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  20.33 stats nrfPkts=0 nrfValid=0 nrfCh=18 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 21005821 68 09 3e5f96268482ebebffffcc6bdecd2b72d7a4e1ba2a6f4535554e51c4a51768aa
+  21.34 stats nrfPkts=1 nrfValid=1 nrfCh=68 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  22.35 stats nrfPkts=0 nrfValid=0 nrfCh=118 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  23.36 stats nrfPkts=0 nrfValid=0 nrfCh=42 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 23245821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140bbcd54adf94b5e6
+P 23247821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c844794059ea6e2b5dbb9de
+P 23251821 62 09 3e5f9626851ada6bffffe28db6d4df72ef0ac1f66ee3fbda2d45557556955480
+P 23321821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940ce93add6dddeb76
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 23426821 62 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d40000eae24ad4eba8
+P 23439821 62 08 3e27bea4a551e7dfa92eddca572bfcdf4f22bfbcbdb5ea54900000000a556a55
+P 23447821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140cedb270a59d6755
+P 23447974 63 09 3e5f96268592caebffff7ba76d71239e7f4832a210d1421625024a224d429512
+P 23462821 54 09 3e5f96268592caebffff5c8ae096d544b2757365a371d332827d3db14954c750
+P 23501821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5404ba2ad7efa96bfd
+P 23518821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140ff56577b6f97524
+P 23535821 54 09 3e5f96268482ebebffffa29883aee8db3d1793d4636f7c954db3d52549a294fa
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  24.32 stats nrfPkts=12 nrfValid=11 nrfCh=89 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  25.33 stats nrfPkts=0 nrfValid=0 nrfCh=13 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 26003821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140ca96dcd577f2bb7
+  26.34 stats nrfPkts=1 nrfValid=1 nrfCh=54 attributed=0
+P 26017821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140dd1bacd9abaad7b
+P 26033821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940cdbe79bdc8d4b72
+P 26087821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540f036bd18dd5d8aa
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 26105821 63 0b 3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140f912b543172dd9a
+P 26116821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b1403fa15556d55168b
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  27.35 stats nrfPkts=5 nrfValid=5 nrfCh=109 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  28.36 stats nrfPkts=0 nrfValid=0 nrfCh=33 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 28426821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140fef9769667bbb4b
+P 28430367 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940eae7d95d9ba6bf6
+P 28448821 62 09 3e5f96268592caebffffaf9b057af759d3a217e2def57a68574b19aa54ca5c26
+P 28502821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940e9e3ee6edf6e8d8
+P 28502974 57 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d4000065e9ea52952a
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 28726821 68 09 3e5f9626a4bd9b660dae8c801257c23c4762971c9cbee1d4000022eeb36b9b23
+P 28741821 68 09 3e5f9626a4bd9b660dae8c801257c23c4762971c9cbee1d400003355a693ad69
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  29.37 stats nrfPkts=7 nrfValid=7 nrfCh=82 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  30.54 stats nrfPkts=0 nrfValid=0 nrfCh=6 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 30969821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140eeb97e821311515
+P 30973821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c84479405bbed577eb2b469
+P 30989821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140d95edb3c54371ab
+P 30994821 68 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c9c97dfd40ec34a41554b632d
+P 31006821 54 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d400000de161317a56
+P 31008821 54 08 3e5f96268512caeb56ff4cc01b6be33e67a35b9ededa58ea000035e3a55278f5
+  31.35 stats nrfPkts=6 nrfValid=5 nrfCh=54 attributed=0
+P 31058821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940a5ca57a7f19d6eb
+P 31063821 62 09 3e5f96268592caebffff470956bec4cccaabbcd4693e96efeeee494f3ab7a5ca
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 31164821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e21402dee16656ed6ed9
+P 31164974 62 09 3e5f9626840afb6bffff8c289059a328701a50e591537ec6ad5fbb2de95448e5
+P 31229821 65 0b 3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540c4d12ed9eeacf85
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  32.36 stats nrfPkts=5 nrfValid=5 nrfCh=104 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  33.32 stats nrfPkts=0 nrfValid=0 nrfCh=28 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 33536821 54 09 3e5f9626851ada6bffffac4ab5312919b4ce588d6d2692c6b2b2a552885554b4
+P 33537821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140b7bf8dfcc76f17d
+P 33543821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940754c8fb59bab649
+P 33543974 57 09 3e5f96268592caebffff75792a56ab9554d4d0b46a92d3254ebcb8a578cafadb
+P 33546821 62 09 3e5f96268590e4555557feead259ac1b462216148cb56a1406ffffffffffffff
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 33615821 57 09 3e5f9626a43d9b660dae8c801257c23c4762971c9cb690d4000029297ccdd595
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  34.33 stats nrfPkts=6 nrfValid=6 nrfCh=77 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  35.34 stats nrfPkts=0 nrfValid=0 nrfCh=1 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  36.35 stats nrfPkts=0 nrfValid=0 nrfCh=51 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 36125821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c8447940f2abb9d299b86bd
+P 36143821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140fffb12eefebad7d
+P 36245821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140ff5fa75d5525aaa
+P 36316821 65 09 3e5f9626a53d97660dae8c801257fffc4762b39c6618f9d400005289bab5aaf1
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 36380821 68 09 3e5f9626a53d9b660dae8c801257c23c4762971c9ca672d40000581aa96b4ddb
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  37.36 stats nrfPkts=5 nrfValid=5 nrfCh=100 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  38.37 stats nrfPkts=0 nrfValid=0 nrfCh=24 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 38619821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140fdfab2aaabcaa55
+P 38681821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c84479406db6bfc568a8fda
+P 38700821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140deeadf9bcdf7e5f
+P 38705821 68 09 3e5f9626a4bd9b660dae8c801257c23c4762971c9cbee1d400005abdd7e6d8c4
+P 38816821 62 0b 3e5f9626a510edc589aeccc85229ee1f47629f9c9cb5e2140deab8cfbaad2fb4
+P 38833821 68 09 3e5f9626a5bd9b660dae8c801257c23c4762971c9cae03d40000f3c324a70d23
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+P 38850821 63 09 3e5f96268482ebebffff66a7769b55565d55256961aba2a949eda69715c55554
+P 38948821 68 0b 3e5f9626a490fe4589aeccc85229ee1f47628c5c9c97dfd40c75b52f76aa4652
+P 38953821 54 0b 3e5f9626a410c24589aeccc85229ee1f4762b05c9c8c1b140e2ab3dfee97abca
+P 38957821 57 0b 3e5f9626a590fa4589aeccc85229ee1f4762885c9c84479408eeef6b625e98a2
+  39.32 stats nrfPkts=10 nrfValid=10 nrfCh=70 attributed=0
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+S {'t': 'nrfSurvey', 'mode': 0, 'recentEvidence': True, 'selectedIndex': 255, 'rows': []}
+  40.03 flags histogram {9: 37, 11: 57, 8: 5} crc=0
+  40.03 final rows: (0, 255, ())

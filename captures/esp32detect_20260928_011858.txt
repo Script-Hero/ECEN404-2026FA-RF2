@@ -1,0 +1,78 @@
+ESP32 payload-only detection trip, 2026-09-28 01:18
+
+=== 0: selftest
+SELFTEST PASS: 5/5 frames of 77840 bytes intact
+
+=== A (labels cleared): esp32_sniff.py --forget-known --duration 60
+    0.11  direct client started (requesting video from 172.16.10.1)
+    0.73  esp32: ready esp32_sniffer v2 detect=video-signature known_mac=78:53:d9:7a:d1:29 ssid_prefix="WE FONE FPV" heap=132244
+    0.74  esp32: known labels cleared (no SSID prefix, no known MAC)
+    0.77  esp32: channel locked ch=2 (video)
+    1.65  esp32: source new src=78:53:d9:7a:d1:29 ch=2 known=0
+    1.65  esp32: source confirmed src=78:53:d9:7a:d1:29 ch=2 known=0 (whole frame heard)
+--- captures/esp32sniff_20260928_011907/summary.txt
+ESP32 passive sniff of '@@' video, 2026-09-28 01:20, 62 s (known SSID/MAC labels cleared)
+first lock: channel locked ch=2 (video) at 0.8 s
+video sources (any transmitter sending valid '@@' packets): 1
+  78:53:d9:7a:d1:29: confirmed, unknown device, ch 2, seen 2-60 s, video pkts 26573, frames completed 91 (lost 554), seq capture 86.4%, rssi -71..-61 dBm
+frames heard from video sources: 34026 (beacons 56, data 33970, retries 2408)
+PHY: HT 33969, non-HT 1; MCS histogram [0, 0, 0, 0, 0, 6, 29, 33934] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 33969
+RSSI (per-second averages): -71 .. -61 dBm
+802.11 sequence capture: 32277 of ~37044 (87.1%)
+video packets parsed: 32194 (44.2 MB), bad 0, truncated 0; encrypted data frames on the channel: 0
+video frames completed by sniffing: 115, lost (incomplete): 667
+video frames received directly (ground truth): 823
+snapshots: {'total': 102, 'match': 42, 'partial': 60, 'prefix_match': 60, 'patch_error': 9}
+partial frames: 51, average fresh share 30% (rest filled from the previous picture)
+VERDICT: PASS - 42 sniffed JPEGs are byte-identical to the directly received ones, 60 partial prefixes match them exactly
+
+=== B (labels on): esp32_sniff.py --duration 30
+    0.10  direct client started (requesting video from 172.16.10.1)
+    0.73  esp32: ready esp32_sniffer v2 detect=video-signature known_mac=78:53:d9:7a:d1:29 ssid_prefix="WE FONE FPV" heap=132244
+    0.76  esp32: channel locked ch=2 (video)
+    1.42  esp32: source new src=78:53:d9:7a:d1:29 ch=2 known=1
+    5.72  esp32: source confirmed src=78:53:d9:7a:d1:29 ch=2 known=1 (whole frame heard)
+--- captures/esp32sniff_20260928_012009/summary.txt
+ESP32 passive sniff of '@@' video, 2026-09-28 01:20, 32 s
+first lock: channel locked ch=2 (video) at 0.8 s
+video sources (any transmitter sending valid '@@' packets): 1
+  78:53:d9:7a:d1:29: confirmed, known drone, ch 2, seen 1-30 s, video pkts 14037, frames completed 15 (lost 326), seq capture 87.4%, rssi -69..-61 dBm
+frames heard from video sources: 16954 (beacons 28, data 16926, retries 1109)
+PHY: HT 16926, non-HT 0; MCS histogram [0, 0, 0, 0, 0, 0, 2, 16924] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 16926
+RSSI (per-second averages): -69 .. -61 dBm
+802.11 sequence capture: 16159 of ~18401 (87.8%)
+video packets parsed: 16049 (22.1 MB), bad 0, truncated 0; encrypted data frames on the channel: 0
+video frames completed by sniffing: 16, lost (incomplete): 375
+video frames received directly (ground truth): 416
+snapshots: {'total': 51, 'partial': 44, 'prefix_match': 44, 'patch_error': 8, 'match': 7}
+partial frames: 36, average fresh share 35% (rest filled from the previous picture)
+VERDICT: PASS - 7 sniffed JPEGs are byte-identical to the directly received ones, 44 partial prefixes match them exactly
+
+=== C (video loss + relock, labels cleared): esp32_sniff.py --forget-known --duration 75 --client-gap 25:45
+    0.10  direct client started (requesting video from 172.16.10.1), heartbeats paused 25-45 s
+    0.73  esp32: ready esp32_sniffer v2 detect=video-signature known_mac=78:53:d9:7a:d1:29 ssid_prefix="WE FONE FPV" heap=132244
+    0.74  esp32: known labels cleared (no SSID prefix, no known MAC)
+    0.75  esp32: channel locked ch=2 (video)
+    1.42  esp32: source new src=78:53:d9:7a:d1:29 ch=2 known=0
+   12.43  esp32: source confirmed src=78:53:d9:7a:d1:29 ch=2 known=0 (whole frame heard)
+   43.29  esp32: video lost on ch=2, rescanning
+   58.79  esp32: channel locked ch=2 (video)
+   67.58  esp32: video lost on ch=2, rescanning
+   72.67  esp32: channel locked ch=2 (video)
+--- captures/esp32sniff_20260928_012041/summary.txt
+ESP32 passive sniff of '@@' video, 2026-09-28 01:21, 77 s (known SSID/MAC labels cleared)
+first lock: channel locked ch=2 (video) at 0.7 s
+video sources (any transmitter sending valid '@@' packets): 1
+  78:53:d9:7a:d1:29: confirmed, unknown device, ch 2, seen 1-75 s, video pkts 12495, frames completed 6 (lost 468), seq capture 46.9%, rssi -77..0 dBm
+frames heard from video sources: 13592 (beacons 56, data 13536, retries 889)
+PHY: HT 13535, non-HT 1; MCS histogram [0, 0, 0, 0, 0, 0, 9, 13526] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 13535
+RSSI (per-second averages): -77 .. -62 dBm
+802.11 sequence capture: 12074 of ~25772 (46.8%)
+video packets parsed: 12495 (17.1 MB), bad 0, truncated 0; encrypted data frames on the channel: 1
+video frames completed by sniffing: 6, lost (incomplete): 468
+video frames received directly (ground truth): 1033
+snapshots: {'total': 60, 'partial': 57, 'prefix_match': 57, 'patch_error': 23, 'match': 3}
+partial frames: 34, average fresh share 22% (rest filled from the previous picture)
+VERDICT: PASS - 3 sniffed JPEGs are byte-identical to the directly received ones, 57 partial prefixes match them exactly
+
+Done. Reconnect to the internet and share captures/esp32detect_20260928_011858.txt

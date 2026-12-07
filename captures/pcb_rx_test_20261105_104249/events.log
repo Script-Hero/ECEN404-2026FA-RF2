@@ -1,0 +1,50 @@
+   0.238 pcb {'t': 'vend', 'frameId': 339, 'src': '78:53:d9:7a:d1:29', 'ctr': 114, 'cnt': 36, 'got': 36, 'flags': 0, 'len': 49621, 'sum': 6376748}
+   0.328 === pcb_hello
+   0.486 pcb {'t': 'vend', 'frameId': 340, 'src': '78:53:d9:7a:d1:29', 'ctr': 117, 'cnt': 36, 'got': 36, 'flags': 0, 'len': 49233, 'sum': 6308492}
+   0.486 pcb {'t': 'hello', 'proto': 2, 'caps': 3, 'mac': '28:05:a5:06:f6:34', 'fw': 'drone_console 1.1.0 (rx-only)'}
+   0.486 pcb {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+   0.530 PASS pcb_hello: fw='drone_console 1.1.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=3 (nRF ok, scanner ok)
+   0.530 === emulator
+   0.597 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -58, 'idleMs': 1937, 'vid': 0, 'flags': 0, 'ssid': ''}
+   0.597 pcb {'t': 'scan', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'rssi': -34, 'idleMs': 847, 'vid': 79, 'flags': 0, 'ssid': 'WE FONE FPV-7ad129'}
+   0.786 pcb {'t': 'vend', 'frameId': 341, 'src': '78:53:d9:7a:d1:29', 'ctr': 121, 'cnt': 36, 'got': 36, 'flags': 0, 'len': 49417, 'sum': 6321688}
+   0.832 emu> video off | OK ready drone_emulator 1.2.0 (demo on)
+   0.932 emu> status off | OK status off
+   0.938 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 19, 'idleMs': 0, 'vid': 498, 'fdone': 4, 'fabandon': 9, 'seqNew': 471, 'seqGap': 37, 'rssi': -45}
+   1.033 emu> nrf off | OK nrf off
+   1.133 emu> loss -1 | OK loss -1
+   1.214 pcb {'t': 'vend', 'frameId': 342, 'src': '78:53:d9:7a:d1:29', 'ctr': 127, 'cnt': 37, 'got': 17, 'flags': 1, 'len': 23630, 'sum': 3027268}
+   1.234 emu> fps 10 | OK fps 10
+   1.334 emu> dst bcast | OK dst bcast
+   1.434 emu> retry 0 | OK retry 0
+   1.457 pcb {'t': 'vend', 'frameId': 343, 'src': '78:53:d9:7a:d1:29', 'ctr': 130, 'cnt': 37, 'got': 37, 'flags': 0, 'len': 50837, 'sum': 6575099}
+   1.535 emu> ch 6 | OK ch 6
+   1.609 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -58, 'idleMs': 2938, 'vid': 0, 'flags': 0, 'ssid': ''}
+   1.609 pcb {'t': 'scan', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'rssi': -33, 'idleMs': 269, 'vid': 76, 'flags': 0, 'ssid': 'WE FONE FPV-7ad129'}
+   1.636 emu> info | OK info fw=drone_emulator 1.2.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=0 fps=10 loss=-1 dst=bcast retry=0 frames=1 pkts=44 txerr=0 status=0 statsent=4 nrf=off nrfok=1 pa=1 nrftx=98 nrffail=0
+   1.636 PASS emulator: drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok
+   1.636 === scan_present
+   1.736 emu> ch 6 | OK ch 6
+   1.771 pcb {'t': 'vend', 'frameId': 344, 'src': '78:53:d9:7a:d1:29', 'ctr': 136, 'cnt': 37, 'got': 3, 'flags': 1, 'len': 4170, 'sum': 507976}
+   1.837 emu> video on | OK video on
+   1.872 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 1, 'result': 0}
+   1.923 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 2, 'result': 0}
+   1.974 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 16, 'idleMs': 18, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   2.089 emu> ch 11 | OK ch 11
+   2.190 emu> video on | OK video on
+   2.580 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -58, 'idleMs': 178, 'vid': 65, 'flags': 0, 'ssid': ''}
+   2.580 pcb {'t': 'scan', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'rssi': -33, 'idleMs': 1269, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-7ad129'}
+   2.933 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 18, 'idleMs': 932, 'vid': 20, 'fdone': 0, 'fabandon': 1, 'seqNew': 20, 'seqGap': 25, 'rssi': -58}
+   3.593 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'rssi': -59, 'idleMs': 1178, 'vid': 0, 'flags': 0, 'ssid': ''}
+   3.593 pcb {'t': 'scan', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'rssi': -34, 'idleMs': 702, 'vid': 54, 'flags': 0, 'ssid': 'WE FONE FPV-7ad129'}
+  28.642 FAIL scan_present: PCB did not lock onto channel 11 within 25s
+  28.642 === scan_channel_follow
+  28.642 ERROR scan_channel_follow: error: (5, 'Input/output error')
+  28.642 === select_lost_resume
+  28.642 ERROR select_lost_resume: error: (5, 'Input/output error')
+  28.642 === select_follow_channel
+  28.642 ERROR select_follow_channel: error: (5, 'Input/output error')
+  28.642 === select_other_mac
+  28.642 ERROR select_other_mac: error: (5, 'Input/output error')
+  28.642 === select_clear
+  28.643 ERROR select_clear: SerialException: write failed: [Errno 5] Input/output error

@@ -1,0 +1,1196 @@
+[
+ {
+  "hex": "6614808080804402000000000000000000004699",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 1,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080804102000000000000000000004399",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 128,
+   "takeoff": 1,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480806b80400200000000000000000000a999",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 107,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808057804002000000000000000000009599",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 87,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808042804002000000000000000000008099",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 66,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480802e80400200000000000000000000ec99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 46,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808043804002000000000000000000008199",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 67,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480806c80400200000000000000000000ae99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 108,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480806580400200000000000000000000a799",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 101,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808050804002000000000000000000009299",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 80,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480803580400200000000000000000000f799",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 53,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480802180400200000000000000000000e399",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 33,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480800c80400200000000000000000000ce99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 12,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480800180400200000000000000000000c399",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 1,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480800880400200000000000000000000ca99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 8,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480801c80400200000000000000000000de99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 28,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480803080400200000000000000000000f299",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 48,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808045804002000000000000000000008799",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 69,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480805a804002000000000000000000009899",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 90,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480806f80400200000000000000000000ad99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 111,
+   "yaw": 128,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66148080808e4002000000000000000000004c99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 142,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080984002000000000000000000005a99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 152,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080a24002000000000000000000006099",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 162,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080ad4002000000000000000000006f99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 173,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080b74002000000000000000000007599",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 183,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080bf4002000000000000000000007d99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 191,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080bc4002000000000000000000007e99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 188,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080b14002000000000000000000007399",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 177,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080a74002000000000000000000006599",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 167,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66148080809d4002000000000000000000005f99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 157,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080934002000000000000000000005199",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 147,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080854002000000000000000000004799",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 133,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66148080807c400200000000000000000000be99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 124,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480808072400200000000000000000000b099",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 114,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "661480808068400200000000000000000000aa99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 104,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66148080805a4002000000000000000000009899",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 90,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66148080805d4002000000000000000000009f99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 93,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080534002000000000000000000009199",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 83,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080494002000000000000000000008b99",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 73,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "6614808080404002000000000000000000008299",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "control",
+  "values": {
+   "roll": 128,
+   "pitch": 128,
+   "throttle": 128,
+   "yaw": 64,
+   "takeoff": 0,
+   "stop": 0,
+   "calibrate": 0,
+   "speed": 0,
+   "headless": 0,
+   "xorOk": 1
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66270000000000000027",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66271000000000000037",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 39,
+   "b2": 16,
+   "isFly": 1
+  }
+ },
+ {
+  "hex": "66261000000000000036",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 38,
+   "b2": 16,
+   "isFly": 1
+  }
+ },
+ {
+  "hex": "66251000000000000035",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 16,
+   "isFly": 1
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "66250000000000000025",
+  "sport": 50000,
+  "dport": 8081,
+  "kind": "status",
+  "values": {
+   "battery": 37,
+   "b2": 0,
+   "isFly": 0
+  }
+ },
+ {
+  "hex": "ff53540849",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 73
+  }
+ },
+ {
+  "hex": "ff53540849",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 73
+  }
+ },
+ {
+  "hex": "ff53540848",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 72
+  }
+ },
+ {
+  "hex": "ff53540848",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 72
+  }
+ },
+ {
+  "hex": "ff5354084a",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 74
+  }
+ },
+ {
+  "hex": "ff5354084a",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 74
+  }
+ },
+ {
+  "hex": "ff5354084b",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 75
+  }
+ },
+ {
+  "hex": "ff5354084b",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 75
+  }
+ },
+ {
+  "hex": "ff5354084b",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 75
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff53540850",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 80
+  }
+ },
+ {
+  "hex": "ff53540850",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 80
+  }
+ },
+ {
+  "hex": "ff53540850",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 80
+  }
+ },
+ {
+  "hex": "ff53540850",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 80
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "ff5354084f",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "ack",
+  "values": {
+   "xx": 79
+  }
+ },
+ {
+  "hex": "09ac100a02",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "heartbeat",
+  "values": {
+   "ip": "172.16.10.2"
+  }
+ },
+ {
+  "hex": "08ac100a02",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "video-request",
+  "values": {
+   "ip": "172.16.10.2"
+  }
+ },
+ {
+  "hex": "0f",
+  "sport": 40000,
+  "dport": 8080,
+  "kind": "query",
+  "values": {
+   "opcode": 15
+  }
+ },
+ {
+  "hex": "aaff0301010a0a011901010035",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "board-id",
+  "values": {
+   "chipMaker": 3,
+   "chipType": 1,
+   "transport": 1,
+   "frameRate": 25,
+   "deviceId": 53
+  }
+ },
+ {
+  "hex": "56342e342e35",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "text",
+  "values": {
+   "text": "V4.4.5"
+  }
+ },
+ {
+  "hex": "64726f6e65300a",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "text",
+  "values": {
+   "text": "drone0\n"
+  }
+ },
+ {
+  "hex": "ff5354331600",
+  "sport": 8080,
+  "dport": 40000,
+  "kind": "camera-index",
+  "values": {
+   "camera": 0
+  }
+ },
+ {
+  "hex": "deadbeef",
+  "sport": 1234,
+  "dport": 5678,
+  "kind": "unknown",
+  "values": {}
+ }
+]

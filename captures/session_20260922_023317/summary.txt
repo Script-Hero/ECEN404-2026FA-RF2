@@ -1,0 +1,50 @@
+Session session_20260922_023317  (0.7 min, control=True, control packets sent=0)
+
+== Query replies ==
+  board type             x7    ff 53 54 08 59
+  board type             x3    aa ff 03 01 01 0a 0a 01 19 01 01 00 35
+  firmware version       x3    56 34 2e 34 2e 35
+  firmware version       x6    ff 53 54 08 59
+  video orientation      x8    ff 53 54 08 59
+  wifi code              x3    64 72 6f 6e 65 30 0a
+  wifi code              x6    ff 53 54 08 59
+  country code           x8    ff 53 54 08 59
+  wifi name              x3    ff 53 54 08 59
+  wifi name              x2    ff 53 54 08 58
+  camera index           x3    ff 53 54 33 16 00
+  camera index           x6    ff 53 54 08 58
+  sd card info           x4    ff 53 54 08 58
+  sd card info           x4    ff 53 54 08 5b
+  (none, unsolicited)    x1    ff 53 54 08 5b
+  (none, unsolicited)    x7    ff 53 54 08 61
+  (none, unsolicited)    x28   ff 53 54 08 63
+  (none, unsolicited)    x3    ff 53 54 08 5e
+  (none, unsolicited)    x4    ff 53 54 08 58
+  (none, unsolicited)    x5    ff 53 54 08 56
+  (none, unsolicited)    x3    ff 53 54 08 55
+  (none, unsolicited)    x4    ff 53 54 08 53
+  (none, unsolicited)    x8    ff 53 54 08 52
+  (none, unsolicited)    x11   ff 53 54 08 51
+  (none, unsolicited)    x29   ff 53 54 08 50
+
+== Notices (distinct payloads) ==
+  total 204, distinct 1
+  x204    first     0.2s last    41.1s  66 29 00 00 00 00 00 00 00 29  b1=41 (0x29) b2=0x00 [photo=0 video=0 speed=0 fly=0]
+
+== 0x66 byte 1 over time (voltage?) ==
+  minute   0: min 41 max 41 mode 41  (n=204)
+  first 41 -> last 41
+
+== 0x66 byte 2 by phase (status bits) ==
+  queries                0x00 x55
+  baseline               0x00 x148
+  end                    0x00 x1
+
+== Video ==
+  baseline               frames 405    dropped 0     13.62 fps
+  queries                frames 154    dropped 0     13.73 fps
+
+== Info block (bytes before JPEG in packet 0) ==
+  samples 310, lengths {44: 310}
+  offsets that vary: [6, 10, 16, 17, 18, 32, 33, 34, 35, 40, 41]
+  first sample: 00 00 01 a1 00 00 39 00 00 00 4a 10 00 04 00 00 fd 07 01 00 00 00 00 00 68 01 80 02 00 00 00 00 63 8f 7b ab ab 61 05 00 b8 00 ff d9

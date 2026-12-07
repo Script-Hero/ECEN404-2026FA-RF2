@@ -1,0 +1,68 @@
+   0.256 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   0.340 === pcb_hello
+   0.407 pcb {'t': 'hello', 'proto': 2, 'caps': 1, 'mac': '28:05:a5:06:f6:34', 'fw': 'drone_console 1.1.0 (rx-only)'}
+   0.407 pcb {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+   0.441 PASS pcb_hello: fw='drone_console 1.1.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=1 (nRF ok, scanner absent)
+   0.441 === emulator
+   0.742 emu> video off | OK ready drone_emulator 1.2.0 (demo on)
+   0.843 emu> status off | OK status off
+   0.943 emu> nrf off | OK nrf off
+   1.014 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+   1.044 emu> loss -1 | OK loss -1
+   1.145 emu> fps 10 | OK fps 10
+   1.246 emu> dst bcast | OK dst bcast
+   1.266 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   1.346 emu> retry 0 | OK retry 0
+   1.447 emu> ch 6 | OK ch 6
+   1.548 emu> info | OK info fw=drone_emulator 1.2.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=0 fps=10 loss=-1 dst=bcast retry=0 frames=1 pkts=44 txerr=0 status=0 statsent=0 nrf=off nrfok=1 pa=1 nrftx=54 nrffail=0
+   1.548 PASS emulator: drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok
+   1.548 === scan_present
+   1.548 SKIP scan_present: PCB reports no U3 scanner (caps bit1 = 0); flash pcb_scan to U3 and pcb_lock to U2
+   1.548 === scan_channel_follow
+   1.548 SKIP scan_channel_follow: PCB reports no U3 scanner (caps bit1 = 0); flash pcb_scan to U3 and pcb_lock to U2
+   1.548 === select_lost_resume
+   2.273 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   3.229 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   4.235 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   5.241 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   6.247 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   7.254 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   8.260 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   9.268 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  10.273 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  10.978 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  11.280 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  12.236 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  13.243 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  14.250 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  15.258 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  16.265 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  17.271 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  18.278 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  19.287 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  20.244 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  20.999 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  21.252 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  22.258 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  23.264 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  24.271 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  25.277 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  26.284 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  26.595 FAIL select_lost_resume: PCB did not lock onto channel 6 within 25s
+  26.595 === select_follow_channel
+  26.595 SKIP select_follow_channel: PCB reports no U3 scanner (caps bit1 = 0); flash pcb_scan to U3 and pcb_lock to U2
+  26.595 === select_other_mac
+  27.290 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  28.247 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  29.253 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  30.260 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  31.015 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  31.267 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  32.273 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 48, 'idleMs': 65535, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  33.280 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 50, 'idleMs': 122, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  34.286 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 50, 'idleMs': 507, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  35.292 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 50, 'idleMs': 1508, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  36.251 pcb {'t': 'source', 'mac': '78:53:d9:7a:d1:29', 'ch': 2, 'flags': 50, 'idleMs': 2509, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  51.605 FAIL select_other_mac: PCB did not lock onto channel 6 within 25s
+  51.606 === select_clear
+  51.606 ERROR select_clear: SerialException: write failed: [Errno 5] Input/output error

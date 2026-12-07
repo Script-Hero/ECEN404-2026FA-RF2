@@ -1,0 +1,52 @@
+[   0.00] link started, drone 172.16.10.1
+[   0.02] link up
+[   0.08] LANDED
+[   0.09] fly in a clear area. SPACE = emergency stop
+[  17.41] calibrate pulse (keep the drone level)
+[  20.17] takeoff/land pulse (takeoff)
+[  21.74] FLYING
+[  25.69] speed level 3
+[  26.63] speed level 2
+[  27.19] speed level 1
+[  30.14] takeoff/land pulse (land)
+[  37.62] LANDED
+[ 111.59] calibrate pulse (keep the drone level)
+[ 125.65] takeoff/land pulse (takeoff)
+[ 127.10] FLYING
+[ 174.35] trim roll +0 pitch +0 yaw +0
+[ 281.66] takeoff/land pulse (land)
+[ 288.36] LANDED
+[ 373.40] window lost focus: sticks centred
+[ 397.82] takeoff/land pulse (takeoff)
+[ 399.22] FLYING
+[ 505.81] send failed: timed out
+[ 505.95] sending works again
+[ 506.31] send failed: timed out
+[ 506.32] sending works again
+[ 509.42] window lost focus: sticks centred
+[ 509.43] send failed: timed out
+[ 509.50] sending works again
+[ 527.46] send failed: [Errno 101] Network is unreachable
+[ 528.66] sending works again
+[ 528.82] LANDED
+[ 529.27] link up
+[ 565.41] takeoff/land pulse (takeoff)
+[ 566.88] FLYING
+[ 571.18] trim roll +0 pitch -1 yaw +0
+[ 571.98] trim roll -1 pitch -1 yaw +0
+[ 572.10] trim roll -1 pitch -2 yaw +0
+[ 573.20] trim roll -2 pitch -2 yaw +0
+[ 575.04] trim roll +0 pitch +0 yaw +0
+[ 594.38] trim roll +0 pitch +0 yaw +1
+[ 602.06] trim roll +0 pitch +0 yaw +2
+[ 602.96] trim roll +0 pitch +0 yaw +3
+[ 608.13] trim roll +0 pitch +0 yaw +0
+[ 668.62] trim roll +0 pitch -1 yaw +0
+[ 669.77] trim roll +0 pitch -2 yaw +0
+[ 677.79] trim roll -1 pitch -2 yaw +0
+[ 680.09] trim roll +0 pitch +0 yaw +0
+[ 747.37] LANDED
+[ 762.08] calibrate pulse (keep the drone level)
+[ 770.75] quit requested
+[ 771.21] recording stopped
+[ 771.21] link closed, 15306 control packets sent

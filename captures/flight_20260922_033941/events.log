@@ -1,0 +1,16 @@
+[   0.00] link up
+[   0.00] link started, drone 127.0.0.1
+[   0.08] LANDED
+[   0.09] fly in a clear area. SPACE = emergency stop
+[   9.51] takeoff/land pulse (takeoff)
+[  11.06] FLYING
+[  11.20] takeoff/land pulse (land)
+[  12.66] LANDED
+[  13.61] EMERGENCY STOP
+[  17.37] takeoff/land pulse (takeoff)
+[  18.87] FLYING
+[  33.98] takeoff/land pulse (land)
+[  35.49] LANDED
+[  40.15] window closed
+[  40.65] recording stopped
+[  40.65] link closed, 804 control packets sent

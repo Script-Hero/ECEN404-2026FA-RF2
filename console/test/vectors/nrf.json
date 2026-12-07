@@ -1,0 +1,4938 @@
+[
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "b6bbbbd73abd1b5bed56b5df57bb5aea579d7cddeeaaabbd6a4bed6bf9ddf574",
+  "dec": null,
+  "text": null,
+  "describe": null
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540e8d33fdee6b63da",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f96268592caebffff75431ee86dc75b4b3f57f58eaea0a9add52ab6510519",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff1b58ae28b55525515ac17dd6caaa976b4a95dad934db",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400004328baa52751",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400005164ea2d8fac",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e5400003ea55ce5ad4a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f96268482ebebffff55063688d2274eacd05d275412a5e05cf556bf6e6b6d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a5ad0a4589aeec485229ee1f4762889c6627e8d406ed279e8f775f6f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23d710880c180800000400000bea4ad"
+  },
+  "text": "remote next_ch=61 thr=128 yaw=193 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=61 thr=128 yaw=193 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540c963ba8dec8eaab",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d540000546a294b425a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f96268592caebfffff5ad7997abf0fb776a5d2aa06722abc58b21492a5894",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aecce89229ee1f4762975c661fbe540ca7fbd55954d9ad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f710880804180000040000040a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch= 65 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch= 65 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc872e9ee1f4762975c662e7d140fced7f739996f7f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f710880808041000040000040a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll= 65 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll= 65 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f96268592caebffffa08cb4d50552826dbaf1a2a0dbfbea5429baad7bcfe6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef54000057175556f5bf",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f96268592caebffff5d18521b2badf14c917eb9a32a59aa164163bd0deeb9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400002cd9bcdc4569",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140f676aeebf3a4bd5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400000a93a96d657b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a52d05c589aeccc85229ee1f4762b79c6608ff540df9b2955e4035b5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a52d05c589aeccc85229ee1f4762b79c6608ff540a6bab38ebb6d5b2",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540d79a99687f7daae",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f9514026f6df7a59a7584",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540f7b7561bf96f75b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f96268482ebebffff36aad15d758dda2cabc35323a48c981517762d3d5463",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c540000a5d2bf8c535e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540f2c955b96b4a8b4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c540000aafa254aaaac",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140ddbe0ddfd7f55a0",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540d52aaeab556f5ea",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140fbfa957511d8539",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f951405af3dde9b369515",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "26a87966bb5146aaca5b5026db55acaaaa537354b3addf0b2a485599584a64d3",
+  "dec": null,
+  "text": null,
+  "describe": null
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a52d05c589aeccc85229ee1f4762b79c6608ff540eb295fb54decae3",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400004401ab158d5b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f96268482ebebffff65a9fb49687a229a4afe95edd3fd6febf76ebfed6fef",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540ac893b2c5d1595a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e540000e3d2b69c0cd2",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d54000055d9a2cca45e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400007adcdc964511",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d54000075e8a7b4ad24",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140cdbd13b54dcda49",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140aafb9d5ab7b5af6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f9626a42d3e4589aeccc85229ee1f47628c5c663f95140cd49548ad326c92",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540d4d5c596de5ac58",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c5407d6509ebdbeea55",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 61,
+  "raw": "3e5f9626a52d05c589aeccc85229ee1f4762b79c6608ff540fea57eb5e9ddcb5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f96268592caebffff57b36a8a346ad2aabdd7452a956289755dcc25522565",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540eaad79e43cd3af4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c540000e3d458fc42aa",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 63,
+  "raw": "3e5f96268482ebebffff5fcf5bbec90c49e6df516af7769324f58f3b979696af",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c5406bb3e68beef3e89",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff7b2b5ba5cea0d950aa6bfa3dc6dadb119aa46f3d2a9a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540fabb6beba75d1ad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540a6eeb3961664bd7",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bfffffa955ab3acaaa7d6aeaad0dbab5c969a0d4af554b22a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d54000055b5a558ecfb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffff96333eab2c8b05d1152fe4bb271057552d56d4aa54f6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 65,
+  "raw": "3e5f9626a4ad1a4589aeccc85229ee1f4762a85c662f4c540a7b3a3a979bfde9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a5bce06609b5a3a8ad69ee1f474bd7dc6608dcd40f73167dfb697e6b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a4bce06609b5a3a8ad69ee1f474bd7dc66183ed40fb8f455c9acadca",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a5bce06609b5a3a8ad69ee1f474bd7dc6608dcd40ffb658add65fd7c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a5bce06609b5a3a8ad69ee1f474bd7dc6608dcd409e2d8a95c7c5aae",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a43ce06609b5a3a8ad69ee1f474bd7dc66104fd40dcb349af6992f91",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a4bce06609b5a3a8ad69ee1f474bd7dc66183ed404afdb4d9643545b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a53ce06609b5a3a8ad69ee1f474bd7dc6600add40e46ecdb3bd1812b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a5bce06609b5a3a8ad69ee1f474bd7dc6608dcd40df6e449b772e8d5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f9626a43ce06609b5a3a8ad69ee1f474bd7dc66104fd40fbcb953ad5d6ebf",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "00280008363d413f00004000a500a4ad"
+  },
+  "text": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok",
+  "describe": "bind   ch=40 hop=[54, 61, 65, 63] b12=a5 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_023710_sticks_retry_bind",
+  "ch": 40,
+  "raw": "3e5f96268592caebffff50bebd08bb566f579ea995959aacaadebe8955353ac3",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff55abb688ed5b6e2e36d549670a164eaad0fa8fcaa255",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400005b4aeb59b565",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894052ab67aef396aaf",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940fafd564d6aead38",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400006e5b190b724b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d693d19cf2eaeeb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e54000075c2a3ab587b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b389406c8d9aec2cd179f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff55dded1b36a98fb56e54dadda9453d7d656716d76cba",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940c5a55332b34ad6a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b389406d93ed5b22bfbf1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff56e6aa8e49490eb43d692361892a5109524a6b5aa9a6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400004c574ba1b231",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940af57d5d8dea2e2d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d67ef3dd655d4eb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ded5da658677272",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff662c5512e3754b2d4bd9f5bbe8de78b8a9c4d36f6c51",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400004908d5ed53bc",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940f9ec215952d375a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff34335125315713a113bcada6c554d51b549a551633ed",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940da92ab7a2d6ea68",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894055f76aa755d57af",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff4dc5124ab3ca0af1255b01289eb190ad5971b97ddd3f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff4c9b6bdc6c92bab7adad976a49bb78d6e1d937226d2c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff7e685a5f5f58ccd2692ca8d54cd29d2aa5a9af3cef55",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589914cc85229ee1f4742a81c660a8d940d4d152b49b5c409",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f7108ff8080800000400001ffa4ad"
+  },
+  "text": "remote next_ch=63 thr=255 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=255 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d7856b69b385cd6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aecd085229ee1f4742965c661033d40e55ea6bdafd9dda",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880608080000040000160a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw= 96 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw= 96 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff77ab92541d87765ad8d4a942dafeae252e48914d52a8",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a45898e8cc85229ee1f4742b7dc661257140d622edafc35024a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710801808080000040000101a4ad"
+  },
+  "text": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a45898e8cc85229ee1f4742b7dc661257140edd756bcba7f75b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710801808080000040000101a4ad"
+  },
+  "text": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aecd485229ee1f4742961c662bed940d94acf6e7b64955",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880e080800000400001e0a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=224 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=224 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940faeeea43a36bd2b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc9d229ee1f4742961c660b7f54075ab1aa599d66d4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f71088080e0800000400001e0a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=224 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=224 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c54000044b2226db459",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc99229ee1f4742965c661d62140f65db1912afe165",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880806080000040000160a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch= 96 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch= 96 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d540000710aa512a45d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d5964fc4b9ef2d6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff6ba5438e98ad58d82bab45e2bee7b836a77dfd748978",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940e2f4d23e5469645",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894026abbb1950beb97",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940577d66d54bae7ad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ef5d645cf87aaa6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940fbbd55bbdc6beb5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940f6d6fed095de425",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400006bebe59f532d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d257a3edb6e74dd",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940bd559caec77fde8",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff53e9a960dacef42eaac8554b75149689564d735c2aa6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ec505ca57f9e51e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940adcfa4eb2de750d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b389403eba9c37a6d6bb4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ed362144b2ab50a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940daf77d6f6a3dd3e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400005349437b0b9a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940dab7ab4cd42a79d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940e12256dad43bfef",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940e9a57ffedb3bb75",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940e6d7efd5bc195ea",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022132_controls",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940da4b2d12faad156",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4ad05c589aeccc85229ee1f4762b79c66106c540b4bb7bfaadbec4a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5402da1672e35bf95b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f96268592caebffff1324f856a5392a6aad0b74ff225413200452c001a5a1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f96268592caebffff5b5368ca51384cb7ac66da0fa6bbcda854ab7a90e337",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c901257fffc4762ab9c6605e09400006fa5a4867fab",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626a53d9f660dae8c901257fffc4762ab9c6605e09400007a56dc875d55",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff4ff2ab518b7cd82a65970511bdad4ed4135b7ecb6056",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff7ab498ab2c48f556a7a4554974a2b2085476c967deda",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540ddf5d6ef7def75e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c901257fffc4762ab9c6605e09400007d1a60bdfac6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c6627061403daaad9326a4ff9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4722abdc663a2bd40000cb469caa4bb4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27180000fa4ad"
+  },
+  "text": "drone  state=flying events=80 b1=17 b2-12=0000000006001fe2718000 csum=ok",
+  "describe": "drone  state=flying events=80 b1=17 b2-12=0000000006001fe2718000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffffc76417522742c7deaaa05a161257518b6a6d9d905b32",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff7e62db4446d757a964eb4293592f372c70ab779ea615",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e5400006b1eee7465b8",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8ca01257fffc47628b9c663e5f9400007354a8dfbd69",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000005001fe27100008ea4ad"
+  },
+  "text": "drone  state=spin-up events=00 b1=17 b2-12=0000000005001fe2710000 csum=ok",
+  "describe": "drone  state=spin-up events=00 b1=17 b2-12=0000000005001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540ec8bae1cdf55093",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d919400006d5565eab9eb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626840afb6bffff9aeab880aafb7ddbb76efbabf7efdb7b7aaf6bbd9fe9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff2476dce6d4924389e98c356cb9db745677a995d2a671",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540d1475e4553955f6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626a43d9f660dae8c901257fffc4762ab9c6615029400004b6aac6fc54f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4762ab9c661d73940000157928f5d8d6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540ef54a12d599da4a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f96268482ebebffff7309aeaa8a936a32aa9eb71aba95685554c549159493",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff1e2a64da54abd7b564ad3aeaad9d5752d5696edb57b1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffff2d3c87ada6055552ddb75451afc2aab5575ef2cb54db",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5405daeeabb41c1534",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540edf3ae68df21155",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff55be94d75519e2893af0654632b2457826694c8158f9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f96268592caebffff7bd85abdd77b9da35732abacb2ad5970572c8f6b664a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffffbb14cbec0dc895d5eddbef9dad4eda6a775ab2ddbb2f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff3e4b11a5454dc2c65749baa6bd6f5ecf55697a7d4b75",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff6737c9569caf295edce1f554de6acdab75c2ad3ad4a1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d9194000070c55cabeaab",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4ad05c589aeccc85229ee1f4762b79c66106c540d9d27ad7eb6d3da",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f96268592caebffff4e631938b375edf19156abc6d4e935a9bee57a4ae96f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c66270614066f5dda7a75b535",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff4935807771a44a8aa928eaab4a66a34a947c76254a94",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540efbe5dfa6cf2bad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff5315d6d2aaeaabbe9cb2f7dcddaaaa49ad5abd22bab6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d9194000038452aa2db74",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f9626a43d9f660dae8c901257fffc4762ab9c6615029400009eb968e5d26c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400004a34b556ad56",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c881269ee1fc76297d4661b2a5400005b9dd26629da",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a017000000000000000000000000a0ad"
+  },
+  "text": "drone  state=starting events=00 b1=17 b2-12=0000000000000000000000 csum=BAD(17)",
+  "describe": "drone  state=starting events=00 b1=17 b2-12=0000000000000000000000 csum=BAD(17)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffff2aba5965ca8e97994b0a4aabe117d7a4f5acd5684b69",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff6c37a3936a6bbac219b3702a9297aec9864d3aa92f14",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff00e6b96af67f8c857aed38ba1d3c5f7e7889d5f714aa",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e5400009b2d0d3db377",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5404bd3e7beba8fca5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540b6d54ae5439297d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 54,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef540000441a52b13181",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540a69551e5b4cdf8e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140ae982c6794e217e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff2c5a4c77ec4e3958de5bbabc9bd276ec2a65a45ca70a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a45898e8cc85229ee1f476297dc66335c940f6fdbf15b573bac",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f710801808080000040000000a4ad"
+  },
+  "text": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=  1 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589914cc85229ee1f4762bc1c662cd6140db4c8d4dffbf7a2",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e2367108ff8080800000400000f5a4ad"
+  },
+  "text": "remote next_ch=54 thr=255 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=255 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef540000657c9f52ae57",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540fa5dbae54ebb6d7",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_043017_runC2_circle_estop_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540d52b31d52acb195",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c540000745442f45275",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffff696aab91a8d4ae56ed259754ba9d4dadcab0aa5694f5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff565bd55149aaaafaad5adb06bad4d5b555128fb436b1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff4cbf5555a935a8dd597fd4d7f2655756b3f25b50eb26",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540fd2c5e76de1b9f4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffff524153674b7e4bc37aad3bbdd722469d23aac472c989",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f9626a52d0a4589aeccc85229ee1f4762b85c663a365406aab4af755548d9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e23d71088080808000004000007da4ad"
+  },
+  "text": "remote next_ch=61 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=61 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4662aa9c6608021400005a9d288d4355",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe2712000afa4ad"
+  },
+  "text": "drone  state=flying events=20 b1=17 b2-12=0000000006001fe2712000 csum=ok",
+  "describe": "drone  state=flying events=20 b1=17 b2-12=0000000006001fe2712000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4662aa9c6608021400006671ab7aabbd",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe2712000afa4ad"
+  },
+  "text": "drone  state=flying events=20 b1=17 b2-12=0000000006001fe2712000 csum=ok",
+  "describe": "drone  state=flying events=20 b1=17 b2-12=0000000006001fe2712000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a53d9f660dae8c901257fffc4762ab9c6605e0940000593ac44b6a3b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffffdce15f7582955750b527ebddcb938bd7f1bbacaafbf5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f6762ac5c662164940bb956bdae5649a5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040010077a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4ad05c589aeccc85229ee1f6762879c661165940973af7f1191ebae",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e241710880808080000040010082a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff535deb5d967029315d5ed5bee375f255b76d525af594",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140aaffeea0a50a0c5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4762ab9c661d739400006b92ebd9575b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f9626851ada6bffff7cb6aa35f6ad2ab5b9e95b678f952a598fa6d8b5b4df",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffffb7d8dbb755c7bcd34569594227feb504a292516a8a02",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebffffb054549116215b259545a59552a55755eb6abad55a47",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140a9ddcebd8ad96e5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4ad05c589aeccc85229ee1f4762b79c66106c540773525a2a92655b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "e241710880808080000040000081a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540bf3aa552faad6a2",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff7674ed9e7adf578f5aaf622abcf8694161bf40a98adc",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540ab8dfc98c7dbdae",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5402da6fe6edafcedc",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5408b574cd962b20af",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4762ab9c661d739400007c9610b2d5fd",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c901257fffc4762ab9c66150294000025455573322e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff27398fd5a56dd4169dd6b43d62e5b9b6dd12bdacb0bf",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540dab78ab55cad5c7",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d91940000526baeb1bf93",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626840afb6bffff67baadd4693fe6eeeb3f69328b52157dade65450d552",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f6762979c661c51940d57555116a4fc74",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f710880808080000040010080a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 FLIP_ARMED b8-12=0000400100 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540dddd6eabdbc1f6c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5404fdcd6fd9dc3525",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d919400004a976d573db5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f96268592caebffff5da7134ead6d32bafe5ebed2eb6a45577eeabdb6bb47",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f96268592caebffff58e9a904475175b2fd4b65aa036e58b4b4655110d00a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffff4e972e10d5225aee672af6a6adb6690a7e96e94d5094",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a43d9f660dae8c901257fffc4762ab9c661502940000ebf555275687",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d540cf9bd6dfcf292fa",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff4b994ada72ffbcb6a94aaba96b28adce497483acda14",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4762ab9c661d739400005ee5f4c84d52",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffff6aaa08924ce163eb52b145866a6abce94ca4aaac5669",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d54095f2e557122d2d2",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f9626a4bd9f660dae8c901257fffc4762ab9c661d73940000d572ecb4365e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d54054f24facb15c351",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff485b629576bd75b755bbed6edbed6d56ed52bddfe99a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626840afb6bffff0bda172a0e3d5be4acd14defdaf653608ad17695afbb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5ad3e4589aeccc85229ee1f47628c5c662706140adc4d55651a4865",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e236710880808080000040000076a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f96268592caebffff7733ba5a6b0cd7a55ada72ddb253aeaa9cad25d54a49",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 61,
+  "raw": "3e5f96268592caebfffffbdb6115b4dda13cd72bd2599590554d556ed54f456b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d919400006292d7625fba",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f96268592caebffff9e675329295426e9d489bd1934abd6384ca49286565f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f96268482ebebffff5050a325895a3221b0aa8d1d1575089ed54b188d5a45",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c901257fffc4762ab9c661502940000539b59afe0eb",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc89229ee1f4762a85c66273d54077faeafbbbb5eff",
+  "dec": null,
+  "text": null,
+  "describe": null
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d54055ad5661c88bb7d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c901257fffc4762ab9c660d91940000ab55a929775d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000006001fe27100008fa4ad"
+  },
+  "text": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok",
+  "describe": "drone  state=flying events=00 b1=17 b2-12=0000000006001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260929_041444_runB_propsoff_guided",
+  "ch": 65,
+  "raw": "3e5f9626a42d1a4589aeccc85229ee1f4762a85c66273d5406f528aaf514e9fe",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e23f71088080808000004000007fa4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=1 - b8-12=0000400000 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef540000d8d0f5e37b3c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a52d3e4589aeccc85229ee1f4742ac5c6616ef940d4ad5af6eed5c95",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e236710880808080000040000177a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef540000cf5265aa998f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400002d94f6ed24f3",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626851ada6bffff675bdadbadecaf025decada8da15e964f89786a56941",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f96268592caebffffe2bf3674a719eaa5d54ca5cab27f6655bd0b8e1fd36a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626a42d05c589aeccc85229ee1f4742879c6626ee940d63a52d6b4a35a4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e241710880808080000040000182a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400005ef5db35bbad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f96268592caebffff5d52fceb45ab4bd3c9f65c5de53ef9443d4b8a3aa57a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400004516b2af5d86",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a52d3e4589aeccc85229ee1f4742ac5c6616ef940caeaaafaab4bb35",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e236710880808080000040000177a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a53d9f660dae8c801257fffc4762bb9c661e0d5400004cf56d0a47c9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940537e84fb330dd4c",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ce9fe9397ed4d57",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e54000051d539ada536",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400007acc9e2952ad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a4bd9f660dae8c801257fffc4762bb9c66069e540000fd9b54ad216a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c540000f6f2bacaac92",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626a42d05c589aeccc85229ee1f4742879c6626ee940b6edd94cb4b53d6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e241710880808080000040000182a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d315497adadbf97",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ee6a6ccaed5d752",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d27fffa9cd5b1b9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626a42d05c589aeccc85229ee1f4742879c6626ee940f5e54f593ca6f5b",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e241710880808080000040000182a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b389404de6e8d9172bb6a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f9626a42d05c589aeccc85229ee1f4742879c6626ee940ff7d4b563e55a95",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "e241710880808080000040000182a4ad"
+  },
+  "text": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=65 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d3e2dd6dc352ed5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a52d3e4589aeccc85229ee1f4742ac5c6616ef94076736c4ed95ba55",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e236710880808080000040000177a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940dd5ad76faab5d6d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940bfeddbb9292a9ea",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940a3bab1440ddb593",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a52d3e4589aeccc85229ee1f4742ac5c6616ef9405b5ec25e2a92ae7",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e236710880808080000040000177a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940ab796a97f9d2cd9",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940adefe556de9aaea",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940da8b5ce93376aff",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940eeff8fd95c5a7aa",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626a5bd9b660dae8c881257fffc4762b59c66109c940000caed3ded0165",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a01f0000000000001fe271000091a4ad"
+  },
+  "text": "drone  state=starting events=00 b1=1f b2-12=0000000000001fe2710000 csum=ok",
+  "describe": "drone  state=starting events=00 b1=1f b2-12=0000000000001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c881257fffc4762b39c66211d94000057b5b6d55b6d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000000001fe271000089a4ad"
+  },
+  "text": "drone  state=starting events=00 b1=17 b2-12=0000000000001fe2710000 csum=ok",
+  "describe": "drone  state=starting events=00 b1=17 b2-12=0000000000001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f96268592caebffffe3caa5ba92964594a5552a4a2a1950aab3b18a265492",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940e90ea3a92f55529",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894036f74b2bd50666d",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940d469a3dd377a98f",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626851ada6bffff56ded6d6b68b76a8a053ca85453525463245557a754a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626840afb6bfffff8e26b5d6bdc4a2f5571325a4ecb6b12ab3d7a5b7272",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a5bd9f660dae8c801257fffc4762bb9c66167c5400007ce5544834d1",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626851ada6bffff6dad5ac9cde3617976f4f8ea966d693d486af55ba555",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff68c5709aa94aaa28d6a922ca823d285552d6edac6b7e",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894097676dad6dcd2a5",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a43d9f660dae8c801257fffc4762bb9c660eef5400006d77dbc732ad",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": "a0170000000004001fe27100008da4ad"
+  },
+  "text": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok",
+  "describe": "drone  state=landed events=00 b1=17 b2-12=0000000004001fe2710000 csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940cb45dcac74bb377",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626a52d3e4589aeccc85229ee1f4742ac5c6616ef940e935cffb75bed72",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": "e236710880808080000040000177a4ad"
+  },
+  "text": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=54 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940fd2d5a5af7d33fa",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 61,
+  "raw": "3e5f96268482ebebffff6aa9e54d752d61bbd73aa52857f141fea745cef579e6",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626840afb6bffff77724b8bce6156cfefab5bad677e49d8b0eb6dbf9273",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f96268592caebffff3ed565b9675e4b0d35d22f268a9476bae8a858ab29fc",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f96268482ebebffff36baa72e93bdae244a48826a0858a148242cd495594a",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 65,
+  "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b3894055dd5a8d5a6bdf7",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 20,
+   "addr": "ccddeedd",
+   "pid": 0,
+   "ack": 0,
+   "payload": "e23f710880808080000040000180a4ad"
+  },
+  "text": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok",
+  "describe": "remote next_ch=63 thr=128 yaw=128 pitch=128 roll=128 speed=2 - b8-12=0000400001 id=7108a4ad csum=ok"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff6f74b476b491a36cab77dca9ea7cb15971566b1da5ab",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f96268482ebebfffffd7c92864f22cd6abfe3b75e92d6a840953abb4ca560",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 2,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 54,
+  "raw": "3e5f9626840afb6bffff6aa73a98af10a2ea5dc5139d1478cbed4a1d293545c4",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 3,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ },
+ {
+  "file": "nrf_rx_20260928_022448_drone_off_on",
+  "ch": 63,
+  "raw": "3e5f9626851ada6bffff362297bd8b14dd3ad9c4c9ffeaced57eab3cf54dca89",
+  "dec": {
+   "mode": "enh",
+   "scr": true,
+   "len": 4,
+   "addr": "ccddeedd",
+   "pid": 1,
+   "ack": 0,
+   "payload": ""
+  },
+  "text": "ack (empty)",
+  "describe": "ack (empty)"
+ }
+]

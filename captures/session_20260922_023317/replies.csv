@@ -1,0 +1,170 @@
+t,phase,last_query,src,len,hex,ascii
+0.006,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+0.006,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+0.009,queries,board type,172.16.10.1:8080,13,aa ff 03 01 01 0a 0a 01 19 01 01 00 35,............5
+0.009,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+0.307,queries,board type,172.16.10.1:8080,13,aa ff 03 01 01 0a 0a 01 19 01 01 00 35,............5
+0.307,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+0.608,queries,board type,172.16.10.1:8080,13,aa ff 03 01 01 0a 0a 01 19 01 01 00 35,............5
+0.608,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+1.013,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+1.013,queries,board type,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+1.409,queries,firmware version,172.16.10.1:8080,6,56 34 2e 34 2e 35,V4.4.5
+1.409,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+1.709,queries,firmware version,172.16.10.1:8080,6,56 34 2e 34 2e 35,V4.4.5
+1.710,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+2.021,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+2.021,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+2.022,queries,firmware version,172.16.10.1:8080,6,56 34 2e 34 2e 35,V4.4.5
+2.023,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+2.524,queries,firmware version,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+2.812,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+3.008,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+3.008,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+3.121,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+3.413,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+3.915,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+4.009,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+4.009,queries,video orientation,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+4.214,queries,wifi code,172.16.10.1:8080,7,64 72 6f 6e 65 30 0a,drone0.
+4.214,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+4.520,queries,wifi code,172.16.10.1:8080,7,64 72 6f 6e 65 30 0a,drone0.
+4.520,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+4.814,queries,wifi code,172.16.10.1:8080,7,64 72 6f 6e 65 30 0a,drone0.
+4.814,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+5.010,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+5.011,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+5.512,queries,wifi code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+5.613,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+5.914,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+6.017,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+6.017,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+6.214,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+6.713,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+7.010,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+7.010,queries,country code,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+7.015,queries,wifi name,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+7.320,queries,wifi name,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+7.621,queries,wifi name,172.16.10.1:8080,5,ff 53 54 08 59,.ST.Y
+8.011,queries,wifi name,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+8.011,queries,wifi name,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+8.417,queries,camera index,172.16.10.1:8080,6,ff 53 54 33 16 00,.ST3..
+8.418,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+8.717,queries,camera index,172.16.10.1:8080,6,ff 53 54 33 16 00,.ST3..
+8.718,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+9.011,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+9.011,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+9.017,queries,camera index,172.16.10.1:8080,6,ff 53 54 33 16 00,.ST3..
+9.017,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+9.517,queries,camera index,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+9.818,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+10.025,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+10.026,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+10.118,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+10.419,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 5b,.ST.[
+10.923,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 5b,.ST.[
+11.013,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 5b,.ST.[
+11.013,queries,sd card info,172.16.10.1:8080,5,ff 53 54 08 5b,.ST.[
+11.513,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 5b,.ST.[
+12.013,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+12.014,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+12.014,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+12.513,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+13.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+13.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+13.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 61,.ST.a
+13.519,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+14.016,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+14.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+14.519,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+15.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+15.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+15.515,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+16.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+16.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+16.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+16.515,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+17.015,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+17.016,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+17.016,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+17.516,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+18.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+18.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+18.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+18.523,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+19.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+19.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+19.518,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+20.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+20.017,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+20.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+20.518,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+21.020,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+21.020,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 63,.ST.c
+21.520,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 5e,.ST.^
+22.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 5e,.ST.^
+22.021,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 5e,.ST.^
+22.518,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+23.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+23.018,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+23.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 58,.ST.X
+23.520,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 56,.ST.V
+24.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 56,.ST.V
+24.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 56,.ST.V
+24.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 56,.ST.V
+24.519,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 56,.ST.V
+25.019,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 55,.ST.U
+25.020,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 55,.ST.U
+25.519,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 55,.ST.U
+26.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 53,.ST.S
+26.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 53,.ST.S
+26.025,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 53,.ST.S
+26.527,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 53,.ST.S
+27.032,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+27.032,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+27.534,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+28.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+28.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+28.525,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+29.021,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+29.021,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 52,.ST.R
+29.523,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+30.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+30.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+30.024,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+30.524,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+31.022,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+31.022,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+31.522,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+32.022,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+32.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+32.023,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+32.524,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+33.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+33.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+33.029,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+33.528,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+34.026,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+34.026,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q
+34.525,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+35.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+35.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+35.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+35.531,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+36.025,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+36.025,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+36.525,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+37.025,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+37.025,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+37.525,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+38.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+38.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+38.028,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+38.527,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+39.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+39.028,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+39.028,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+39.538,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+40.027,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+40.033,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 50,.ST.P
+40.537,baseline,"(none, unsolicited)",172.16.10.1:8080,5,ff 53 54 08 51,.ST.Q

@@ -1,0 +1,139 @@
+   0.330 === pcb_hello
+   1.870 pcb {'t': 'hello', 'proto': 2, 'caps': 3, 'mac': '28:05:a5:06:f6:34', 'fw': 'drone_console 1.1.0 (rx-only)'}
+   1.870 pcb {'t': 'ack', 'cmd': 128, 'cmdSeq': 1, 'result': 0}
+   1.889 PASS pcb_hello: fw='drone_console 1.1.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=3 (nRF ok, scanner ok)
+   1.889 === emulator
+   1.990 emu> video off | OK video off
+   2.090 emu> status off | OK status off
+   2.191 emu> nrf off | OK nrf off
+   2.291 emu> loss -1 | OK loss -1
+   2.392 emu> fps 10 | OK fps 10
+   2.492 emu> dst bcast | OK dst bcast
+   2.593 emu> retry 0 | OK retry 0
+   2.693 emu> ch 6 | OK ch 6
+   2.794 emu> info | OK info fw=drone_emulator 1.2.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=0 fps=10 loss=-1 dst=bcast retry=0 frames=12 pkts=528 txerr=0 status=0 statsent=16 nrf=off nrfok=1 pa=1 nrftx=678 nrffail=0
+   2.794 PASS emulator: drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok
+   2.794 === scan_present
+   2.895 emu> ch 6 | OK ch 6
+   2.995 emu> video on | OK video on
+   3.029 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 2, 'result': 0}
+   3.080 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 3, 'result': 0}
+  10.428 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  20.440 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  28.140 FAIL scan_present: PCB did not lock onto channel 6 within 25s
+  28.141 === scan_channel_follow
+  28.241 emu> ch 6 | OK ch 6
+  28.342 emu> video on | OK video on
+  28.392 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 4, 'result': 0}
+  28.442 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 5, 'result': 0}
+  30.456 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  40.469 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  50.433 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  53.493 FAIL scan_channel_follow: PCB did not lock onto channel 6 within 25s
+  53.493 === select_lost_resume
+  53.593 emu> ch 6 | OK ch 6
+  53.694 emu> video on | OK video on
+  53.704 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 6, 'result': 0}
+  53.754 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 7, 'result': 0}
+  60.450 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  70.462 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  78.803 FAIL select_lost_resume: PCB did not lock onto channel 6 within 25s
+  78.803 === select_follow_channel
+  78.904 emu> ch 6 | OK ch 6
+  79.005 emu> video on | OK video on
+  79.040 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 8, 'result': 0}
+  79.091 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 9, 'result': 0}
+  80.455 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  90.106 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 906, 'vid': 34, 'flags': 1, 'ssid': ''}
+  90.461 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+  90.461 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 1302, 'vid': 0, 'flags': 0, 'ssid': ''}
+  90.564 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 479, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  90.614 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 10, 'result': 0}
+  90.715 emu> video off | OK video off
+  91.474 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 2302, 'vid': 0, 'flags': 0, 'ssid': ''}
+  91.575 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 960, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  92.484 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 3302, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+  92.586 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 1960, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  93.446 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 4303, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+  93.548 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 2961, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  94.458 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 5303, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+  94.559 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 3961, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  95.468 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 6303, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+  95.570 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 4962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  95.621 pcb {'t': 'log', 'level': 0, 'text': 'selected source lost'}
+  96.482 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -71, 'idleMs': 7303, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+  96.583 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 5962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  96.685 emu> ch 9 | OK ch 9
+  96.785 emu> video on | OK video on
+  97.594 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 6962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  98.604 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 7962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  99.563 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 8962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 100.472 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+ 100.573 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 9962, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 101.079 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -77, 'idleMs': 543, 'vid': 7, 'flags': 1, 'ssid': 'WE FONE FPV-emua41275'}
+ 101.482 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -77, 'idleMs': 931, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 101.584 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 49, 'idleMs': 10963, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 102.493 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -77, 'idleMs': 322, 'vid': 34, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 102.594 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 49, 'idleMs': 11963, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 103.504 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -62, 'idleMs': 1322, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 103.555 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 49, 'idleMs': 12963, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 104.464 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -60, 'idleMs': 726, 'vid': 45, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 104.565 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 49, 'idleMs': 13963, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 104.804 FAIL select_follow_channel: U2 didn't follow the lost drone to ch 9 within 8s
+ 104.804 === select_other_mac
+ 104.904 emu> ch 6 | OK ch 6
+ 105.005 emu> video on | OK video on
+ 105.071 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 11, 'result': 0}
+ 105.122 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 12, 'result': 0}
+ 105.477 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'rssi': -60, 'idleMs': 523, 'vid': 57, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 105.579 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 17, 'idleMs': 83, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 106.488 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -57, 'idleMs': 23, 'vid': 40, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 106.590 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 9, 'flags': 17, 'idleMs': 1083, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 107.501 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -60, 'idleMs': 944, 'vid': 15, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 107.552 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 2083, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 107.603 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 13, 'result': 0}
+ 107.654 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 14, 'result': 0}
+ 107.705 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 15, 'result': 2}
+ 108.464 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -60, 'idleMs': 424, 'vid': 35, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 108.566 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 16, 'idleMs': 900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 109.474 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -50, 'idleMs': 1424, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 109.576 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 16, 'idleMs': 1900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 110.436 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+ 110.487 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -50, 'idleMs': 823, 'vid': 33, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 110.589 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 16, 'idleMs': 2900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 111.499 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -62, 'idleMs': 225, 'vid': 54, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 111.600 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 16, 'idleMs': 3900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 112.511 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -51, 'idleMs': 1226, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 112.562 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 16, 'idleMs': 4900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 112.664 pcb {'t': 'log', 'level': 0, 'text': 'selected source lost'}
+ 113.473 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -51, 'idleMs': 654, 'vid': 36, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 113.575 pcb {'t': 'source', 'mac': '02:00:00:00:00:99', 'ch': 6, 'flags': 48, 'idleMs': 5900, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 114.284 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 16, 'result': 0}
+ 114.486 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -53, 'idleMs': 124, 'vid': 21, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 114.589 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 298, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 115.500 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -52, 'idleMs': 1124, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 115.551 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 1299, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 116.463 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -52, 'idleMs': 525, 'vid': 37, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 116.564 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 2299, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 117.475 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -52, 'idleMs': 25, 'vid': 26, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 117.577 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 3299, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 118.485 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -51, 'idleMs': 937, 'vid': 21, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 118.587 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 4299, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 119.294 pcb {'t': 'log', 'level': 0, 'text': 'selected source lost'}
+ 119.496 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -51, 'idleMs': 426, 'vid': 29, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 119.598 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 49, 'idleMs': 5299, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 120.334 FAIL select_other_mac: no video within 6s of selecting the emulator again
+ 120.334 === select_clear
+ 120.355 pcb {'t': 'ack', 'cmd': 140, 'cmdSeq': 17, 'result': 0}
+ 120.456 pcb {'t': 'log', 'level': 0, 'text': 'scan up: drone_console-scan 1.0.0'}
+ 120.507 pcb {'t': 'scan', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'rssi': -50, 'idleMs': 1427, 'vid': 0, 'flags': 0, 'ssid': 'WE FONE FPV-emua41275'}
+ 120.558 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 17, 'idleMs': 81, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 120.587 PASS select_clear: cleared; emulator auto-selected again after 0.2s
+ 120.688 emu> video off | OK video off
+ 120.788 emu> status off | OK status off
+ 120.889 emu> nrf off | OK nrf off
+ 120.990 emu> loss -1 | OK loss -1
+ 121.090 emu> fps 10 | OK fps 10
+ 121.191 emu> dst bcast | OK dst bcast
+ 121.291 emu> retry 0 | OK retry 0
+ 121.392 emu> ch 6 | OK ch 6

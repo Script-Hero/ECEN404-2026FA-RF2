@@ -1,0 +1,10 @@
+ESP32 passive sniff of '@@' video, 2026-09-28 01:05, 90 s (known SSID/MAC labels cleared)
+video sources (any transmitter sending valid '@@' packets): 0
+frames heard from video sources: 0 (beacons 0, data 0, retries 0)
+PHY: HT 0, non-HT 0; MCS histogram [0, 0, 0, 0, 0, 0, 0, 0] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 0
+RSSI (per-second averages): - .. - dBm
+802.11 sequence capture: no data frames
+video packets parsed: 0 (0.0 MB), bad 0, truncated 0; encrypted data frames on the channel: 3
+video frames completed by sniffing: 0, lost (incomplete): 0
+snapshots: {}
+VERDICT: NOT PROVEN - see events.log / stats.csv

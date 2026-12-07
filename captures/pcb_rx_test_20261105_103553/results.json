@@ -1,0 +1,66 @@
+{
+  "pcb": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A50285BI-if00-port0",
+  "emu": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "caps": 3,
+  "emu_mac": "f8:b3:b7:a4:12:75",
+  "counts": {
+    "PASS": 3,
+    "FAIL": 5
+  },
+  "metrics": {},
+  "results": [
+    {
+      "test": "pcb_hello",
+      "status": "PASS",
+      "secs": 1.6,
+      "detail": "fw='drone_console 1.1.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=3 (nRF ok, scanner ok)"
+    },
+    {
+      "test": "emulator",
+      "status": "PASS",
+      "secs": 0.9,
+      "detail": "drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok"
+    },
+    {
+      "test": "scan_present",
+      "status": "FAIL",
+      "secs": 25.3,
+      "detail": "PCB did not lock onto channel 6 within 25s"
+    },
+    {
+      "test": "scan_channel_follow",
+      "status": "FAIL",
+      "secs": 25.4,
+      "detail": "PCB did not lock onto channel 6 within 25s"
+    },
+    {
+      "test": "select_lost_resume",
+      "status": "FAIL",
+      "secs": 25.3,
+      "detail": "PCB did not lock onto channel 6 within 25s"
+    },
+    {
+      "test": "select_follow_channel",
+      "status": "FAIL",
+      "secs": 26.0,
+      "detail": "U2 didn't follow the lost drone to ch 9 within 8s"
+    },
+    {
+      "test": "select_other_mac",
+      "status": "FAIL",
+      "secs": 15.5,
+      "detail": "no video within 6s of selecting the emulator again"
+    },
+    {
+      "test": "select_clear",
+      "status": "PASS",
+      "secs": 0.3,
+      "detail": "cleared; emulator auto-selected again after 0.2s"
+    }
+  ],
+  "serial": {
+    "seq_gaps": 0,
+    "crc_errors": 0,
+    "cobs_errors": 1
+  }
+}

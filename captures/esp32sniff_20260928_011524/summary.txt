@@ -1,0 +1,14 @@
+ESP32 passive sniff of '@@' video, 2026-09-28 01:15, 31 s
+first lock: channel locked ch=2 (video) at 0.7 s
+video sources (any transmitter sending valid '@@' packets): 1
+  78:53:d9:7a:d1:29: confirmed, known drone, ch 2, seen 2-29 s, video pkts 14015, frames completed 25 (lost 303), seq capture 78.1%, rssi -70..-60 dBm
+frames heard from video sources: 15718 (beacons 28, data 15690, retries 1255)
+PHY: HT 15690, non-HT 0; MCS histogram [2, 0, 0, 0, 0, 1, 21, 15666] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 15690
+RSSI (per-second averages): -70 .. -60 dBm
+802.11 sequence capture: 14870 of ~18838 (78.9%)
+video packets parsed: 15350 (21.1 MB), bad 0, truncated 0; encrypted data frames on the channel: 0
+video frames completed by sniffing: 25, lost (incomplete): 335
+video frames received directly (ground truth): 234
+snapshots: {'total': 53, 'match': 8, 'partial': 41, 'prefix_match': 23, 'patch_error': 7, 'unseen': 18, 'corrupt': 4}
+partial frames: 34, average fresh share 30% (rest filled from the previous picture)
+VERDICT: NOT PROVEN - see events.log / stats.csv

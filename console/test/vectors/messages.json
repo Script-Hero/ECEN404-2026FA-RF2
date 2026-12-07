@@ -1,0 +1,188 @@
+[
+ {
+  "type": 1,
+  "payloadHex": "0101240ac41234561364726f6e655f636f6e736f6c6520312e302e30",
+  "parsed": {
+   "t": "hello",
+   "proto": 1,
+   "caps": 1,
+   "mac": "24:0a:c4:12:34:56",
+   "fw": "drone_console 1.0.0"
+  }
+ },
+ {
+  "type": 2,
+  "payloadHex": "01766964656f206c6f7374206f6e2063683d32",
+  "parsed": {
+   "t": "log",
+   "level": 1,
+   "text": "video lost on ch=2"
+  }
+ },
+ {
+  "type": 3,
+  "payloadHex": "4d0000000201010184030000620200004e02000039650c00ccc4d43d0a00030058020000040000003000000019010e0102000100f04902003d000700",
+  "parsed": {
+   "t": "stats",
+   "uptimeS": 77,
+   "ch": 2,
+   "lock": 1,
+   "srcs": 1,
+   "conf": 1,
+   "framesAll": 900,
+   "framesData": 610,
+   "vidPkts": 590,
+   "vidBytes": 812345,
+   "rssi": -52,
+   "rssiMin": -60,
+   "rssiMax": -44,
+   "nrfCh": 61,
+   "fdone": 10,
+   "fabandon": 3,
+   "seqNew": 600,
+   "seqGap": 4,
+   "wifiPkts": 48,
+   "wifiDrop": 0,
+   "nrfPkts": 281,
+   "nrfValid": 270,
+   "qDrop": 2,
+   "videoSent": 1,
+   "heap": 150000,
+   "retry": 61,
+   "fcsFail": 7
+  }
+ },
+ {
+  "type": 4,
+  "payloadHex": "7853d97ad129020b0c004e020a00030058020400ccf2020000",
+  "parsed": {
+   "t": "source",
+   "mac": "78:53:d9:7a:d1:29",
+   "ch": 2,
+   "flags": 11,
+   "idleMs": 12,
+   "vid": 590,
+   "fdone": 10,
+   "fabandon": 3,
+   "seqNew": 600,
+   "seqGap": 4,
+   "rssi": -52,
+   "tsfS": 754
+  }
+ },
+ {
+  "type": 4,
+  "payloadHex": "0200000000990632ffff000000000000000000000000000000",
+  "parsed": {
+   "t": "source",
+   "mac": "02:00:00:00:00:99",
+   "ch": 6,
+   "flags": 50,
+   "idleMs": 65535,
+   "vid": 0,
+   "fdone": 0,
+   "fabandon": 0,
+   "seqNew": 0,
+   "seqGap": 0,
+   "rssi": 0,
+   "tsfS": 0
+  }
+ },
+ {
+  "type": 5,
+  "payloadHex": "7853d97ad12902d1b400d4000112574520464f4e45204650562d376164313239f2020000",
+  "parsed": {
+   "t": "scan",
+   "mac": "78:53:d9:7a:d1:29",
+   "ch": 2,
+   "rssi": -47,
+   "idleMs": 180,
+   "vid": 212,
+   "flags": 1,
+   "ssid": "WE FONE FPV-7ad129",
+   "tsfS": 754
+  }
+ },
+ {
+  "type": 5,
+  "payloadHex": "02000000009906c3840300000313574520464f4e45204650562d656d75303039391f000000",
+  "parsed": {
+   "t": "scan",
+   "mac": "02:00:00:00:00:99",
+   "ch": 6,
+   "rssi": -61,
+   "idleMs": 900,
+   "vid": 0,
+   "flags": 3,
+   "ssid": "WE FONE FPV-emu0099",
+   "tsfS": 31
+  }
+ },
+ {
+  "type": 16,
+  "payloadHex": "40e2010002d00101ff077853d97ad1296ec42e5357c27853d97ad129ac100a02ac100a01409c901f6614808080804002000000000000000000004299",
+  "parsed": {
+   "t": "wifi",
+   "tMs": 123456,
+   "ch": 2,
+   "rssi": -48,
+   "flags": 1,
+   "ds": 1,
+   "seq": 2047,
+   "addr1": "78:53:d9:7a:d1:29",
+   "addr2": "6e:c4:2e:53:57:c2",
+   "addr3": "78:53:d9:7a:d1:29",
+   "srcIp": "172.16.10.2",
+   "dstIp": "172.16.10.1",
+   "sport": 40000,
+   "dport": 8080,
+   "payload": "6614808080804002000000000000000000004299"
+  }
+ },
+ {
+  "type": 17,
+  "payloadHex": "09002a000001a10000000000000000000000000000000000000000",
+  "parsed": {
+   "t": "vpart",
+   "frameId": 9,
+   "idx": 42,
+   "data": "000001a10000000000000000000000000000000000000000"
+  }
+ },
+ {
+  "type": 18,
+  "payloadHex": "09007853d97ad129112b280130d90000c0cf6a00",
+  "parsed": {
+   "t": "vend",
+   "frameId": 9,
+   "src": "78:53:d9:7a:d1:29",
+   "ctr": 17,
+   "cnt": 43,
+   "got": 40,
+   "flags": 1,
+   "len": 55600,
+   "sum": 7000000
+  }
+ },
+ {
+  "type": 32,
+  "payloadHex": "7b286bee41033e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940fae9bacfcfe772f",
+  "parsed": {
+   "t": "nrf",
+   "tUs": 4000000123,
+   "ch": 65,
+   "flags": 3,
+   "raw": "3e5f9626a5ad1a4589aeccc85229ee1f4742979c663b38940fae9bacfcfe772f"
+  }
+ },
+ {
+  "type": 49,
+  "payloadHex": "81921000",
+  "parsed": {
+   "t": "ack",
+   "cmd": 129,
+   "cmdSeq": 4242,
+   "result": 0
+  }
+ }
+]

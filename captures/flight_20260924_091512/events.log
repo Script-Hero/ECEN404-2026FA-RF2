@@ -1,0 +1,29 @@
+[   0.00] link started, drone 172.16.10.1
+[   0.00] link up
+[   0.10] fly in a clear area. SPACE = emergency stop
+[   0.23] LANDED
+[   7.09] window lost focus: sticks centred
+[  20.75] window lost focus: sticks centred
+[  29.86] window lost focus: sticks centred
+[  40.11] window lost focus: sticks centred
+[  40.85] window lost focus: sticks centred
+[  43.45] window lost focus: sticks centred
+[ 112.89] window lost focus: sticks centred
+[ 136.37] window lost focus: sticks centred
+[ 150.10] takeoff/land pulse (takeoff)
+[ 151.65] FLYING
+[ 152.04] takeoff/land pulse (land)
+[ 155.98] takeoff/land pulse (land)
+[ 157.46] LANDED
+[ 175.33] window lost focus: sticks centred
+[ 176.30] window lost focus: sticks centred
+[ 182.57] window lost focus: sticks centred
+[ 303.67] window lost focus: sticks centred
+[ 304.51] window lost focus: sticks centred
+[ 306.53] window lost focus: sticks centred
+[ 308.64] window lost focus: sticks centred
+[ 407.78] window lost focus: sticks centred
+[ 459.02] window lost focus: sticks centred
+[ 465.92] quit requested
+[ 466.18] recording stopped
+[ 466.18] link closed, 9319 control packets sent

@@ -1,0 +1,14 @@
+ESP32 passive sniff of '@@' video, 2026-09-28 01:17, 78 s (known SSID/MAC labels cleared)
+first lock: channel locked ch=2 (video) at 0.8 s
+video sources (any transmitter sending valid '@@' packets): 1
+  78:53:d9:7a:d1:29: confirmed, unknown device, ch 2, seen 1-74 s, video pkts 31185, frames completed 109 (lost 550), seq capture 82.0%, rssi -69..-58 dBm
+frames heard from video sources: 34765 (beacons 60, data 34705, retries 3077)
+PHY: HT 34703, non-HT 2; MCS histogram [2, 0, 0, 0, 0, 5, 51, 34645] (>7: 0); SGI 0, LDPC 0, 40 MHz 0, A-MPDU 34703
+RSSI (per-second averages): -69 .. -58 dBm
+802.11 sequence capture: 32542 of ~39309 (82.8%)
+video packets parsed: 34055 (46.8 MB), bad 0, truncated 0; encrypted data frames on the channel: 0
+video frames completed by sniffing: 124, lost (incomplete): 596
+video frames received directly (ground truth): 762
+snapshots: {'total': 92, 'partial': 55, 'prefix_match': 53, 'patch_error': 14, 'match': 35, 'unseen': 2, 'corrupt': 2}
+partial frames: 41, average fresh share 31% (rest filled from the previous picture)
+VERDICT: NOT PROVEN - see events.log / stats.csv

@@ -1,0 +1,158 @@
+{
+  "pcb": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A50285BI-if00-port0",
+  "emu": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "caps": 0,
+  "emu_mac": "f8:b3:b7:a4:12:75",
+  "counts": {
+    "PASS": 15,
+    "SKIP": 6
+  },
+  "metrics": {
+    "time_to_lock_s": 0.56,
+    "serial_video_fps": 1.33,
+    "complete_frames_pct_retry1": 100.0,
+    "reception_pct": 89.0,
+    "frames_done": 6,
+    "frames_abandoned": 93,
+    "relock_s": {
+      "1": 6.9,
+      "11": 6.9,
+      "13": 5.9,
+      "3": 5.9,
+      "6": 5.9
+    }
+  },
+  "results": [
+    {
+      "test": "pcb_hello",
+      "status": "PASS",
+      "secs": 0.1,
+      "detail": "fw='drone_console 1.0.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=0 (nRF absent)"
+    },
+    {
+      "test": "pcb_commands",
+      "status": "PASS",
+      "secs": 0.3,
+      "detail": "acks: badarg=2, reserved=1, config cmds=0"
+    },
+    {
+      "test": "pcb_stats_stream",
+      "status": "PASS",
+      "secs": 5.2,
+      "detail": "5 stats, uptime 1460s, heap 111628, no seq gaps/CRC errors"
+    },
+    {
+      "test": "pcb_selftest",
+      "status": "PASS",
+      "secs": 0.8,
+      "detail": "44 x 1390 B synthetic frame byte-exact over serial (0.7s)"
+    },
+    {
+      "test": "emulator",
+      "status": "PASS",
+      "secs": 0.9,
+      "detail": "drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok"
+    },
+    {
+      "test": "wifi_lock",
+      "status": "PASS",
+      "secs": 0.8,
+      "detail": "locked on ch 6 in 0.6s (payload-only detection)"
+    },
+    {
+      "test": "wifi_source",
+      "status": "PASS",
+      "secs": 3.5,
+      "detail": "source f8:b3:b7:a4:12:75 confirmed, SSID label NOT set (labels cleared since the PCB booted? power-cycle it), ch 6, rssi -39 dBm"
+    },
+    {
+      "test": "wifi_video",
+      "status": "PASS",
+      "secs": 16.2,
+      "detail": "20 frames sent over serial (1.33 fps), 20 complete, all byte-identical to the capture"
+    },
+    {
+      "test": "wifi_reception",
+      "status": "PASS",
+      "secs": 10.7,
+      "detail": "first-attempt capture 89.0% of 4620 pkts (devkit vs real drone: 93.8%), no retries: 6 frames complete / 93 abandoned, rssi -39..-38 dBm, seqGap 255"
+    },
+    {
+      "test": "wifi_udp_forward",
+      "status": "PASS",
+      "secs": 6.2,
+      "detail": "forwarded 29 status (66 25 ..), 12 acks, 21 heartbeats (ToDS from 02:00:00:00:00:02); headers exact"
+    },
+    {
+      "test": "wifi_partial",
+      "status": "PASS",
+      "secs": 5.1,
+      "detail": "packet 30 withheld: 7 partial frames (got [8, 30] of 44), prefixes byte-exact, none marked complete"
+    },
+    {
+      "test": "wifi_snaps",
+      "status": "PASS",
+      "secs": 4.6,
+      "detail": "SNAPS off: 0 frames, 1233 pkts still counted; resumed after SNAPS on"
+    },
+    {
+      "test": "wifi_manual_channel",
+      "status": "PASS",
+      "secs": 11.8,
+      "detail": "manual ch 1: lock=2, 0 pkts; manual ch 6: 1163 pkts; auto relocked"
+    },
+    {
+      "test": "wifi_video_lost",
+      "status": "PASS",
+      "secs": 8.0,
+      "detail": "video off -> 'video lost' after 4.9s, rescanned [3, 11], relocked 0.4s after video on"
+    },
+    {
+      "test": "wifi_channels",
+      "status": "PASS",
+      "secs": 32.0,
+      "detail": "followed the drone to each channel; relock (incl. 5s loss timeout): {1: 6.9, 11: 6.9, 13: 5.9, 3: 5.9, 6: 5.9}"
+    },
+    {
+      "test": "nrf_bind",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_hop_follow",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_telemetry",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_controls",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_link_loss",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_wifi_coexist",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    }
+  ],
+  "serial": {
+    "seq_gaps": 2337,
+    "crc_errors": 0,
+    "cobs_errors": 0
+  }
+}

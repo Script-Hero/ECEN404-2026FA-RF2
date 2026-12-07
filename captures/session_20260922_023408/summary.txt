@@ -1,0 +1,83 @@
+Session session_20260922_023408  (10.3 min, control=True, control packets sent=2401)
+
+== Query replies ==
+  board type             x5    ff 53 54 08 51
+  board type             x3    aa ff 03 01 01 0a 0a 01 19 01 01 00 35
+  board type             x2    ff 53 54 08 50
+  firmware version       x3    56 34 2e 34 2e 35
+  firmware version       x5    ff 53 54 08 50
+  firmware version       x1    ff 53 54 08 52
+  video orientation      x5    ff 53 54 08 52
+  video orientation      x3    ff 53 54 08 50
+  wifi code              x3    64 72 6f 6e 65 30 0a
+  wifi code              x6    ff 53 54 08 50
+  country code           x8    ff 53 54 08 50
+  wifi name              x1    ff 53 54 08 50
+  wifi name              x4    ff 53 54 08 4e
+  camera index           x3    ff 53 54 33 16 00
+  camera index           x6    ff 53 54 08 4d
+  sd card info           x5    ff 53 54 08 4c
+  sd card info           x3    ff 53 54 08 49
+  (none, unsolicited)    x19   ff 53 54 08 49
+  (none, unsolicited)    x80   ff 53 54 08 48
+  (none, unsolicited)    x22   ff 53 54 08 4a
+  (none, unsolicited)    x169  ff 53 54 08 4e
+  (none, unsolicited)    x114  ff 53 54 08 4f
+  (none, unsolicited)    x59   ff 53 54 08 4d
+  (none, unsolicited)    x12   ff 53 54 08 4c
+  (none, unsolicited)    x62   ff 53 54 08 4b
+  (none, unsolicited)    x70   ff 53 54 08 47
+  (none, unsolicited)    x17   ff 53 54 08 46
+  (none, unsolicited)    x3    ff 53 54 08 45
+  (none, unsolicited)    x77   ff 53 54 08 44
+  (none, unsolicited)    x51   ff 53 54 08 43
+  (none, unsolicited)    x129  ff 53 54 08 42
+  (none, unsolicited)    x76   ff 53 54 08 41
+  (none, unsolicited)    x70   ff 53 54 08 50
+  (none, unsolicited)    x159  ff 53 54 08 54
+  (none, unsolicited)    x226  ff 53 54 08 56
+  (none, unsolicited)    x76   ff 53 54 08 53
+  (none, unsolicited)    x67   ff 53 54 08 52
+  (none, unsolicited)    x1258 ff 53 54 08 55
+  (none, unsolicited)    x23   ff 53 54 08 3c
+  (none, unsolicited)    x23   ff 53 54 08 3b
+  (none, unsolicited)    x31   ff 53 54 08 51
+  (none, unsolicited)    x4    ff 53 54 08 58
+  (none, unsolicited)    x4    ff 53 54 08 5c
+  (none, unsolicited)    x6    ff 53 54 08 5d
+  (none, unsolicited)    x11   ff 53 54 08 5e
+  (none, unsolicited)    x28   ff 53 54 08 5f
+
+== Notices (distinct payloads) ==
+  total 1104, distinct 1
+  x1104   first     0.0s last   222.6s  66 29 00 00 00 00 00 00 00 29  b1=41 (0x29) b2=0x00 [photo=0 video=0 speed=0 fly=0]
+
+== 0x66 byte 1 over time (voltage?) ==
+  minute   0: min 41 max 41 mode 41  (n=297)
+  minute   1: min 41 max 41 mode 41  (n=296)
+  minute   2: min 41 max 41 mode 41  (n=298)
+  minute   3: min 41 max 41 mode 41  (n=213)
+  first 41 -> last 41
+
+== 0x66 byte 2 by phase (status bits) ==
+  queries                0x00 x56
+  baseline               0x00 x149
+  neutral_speed0         0x00 x148
+  neutral_speed1         0x00 x148
+  neutral_speed2         0x00 x149
+  neutral_speed0_again   0x00 x148
+  log_only               0x00 x306
+
+== Video ==
+  neutral_speed0         frames 407    dropped 1     13.56 fps
+  neutral_speed1         frames 402    dropped 1     13.39 fps
+  baseline               frames 405    dropped 2     13.49 fps
+  queries                frames 151    dropped 0     13.47 fps
+  neutral_speed2         frames 407    dropped 0     13.56 fps
+  neutral_speed0_again   frames 407    dropped 0     13.56 fps
+  log_only               frames 833    dropped 1     1.81 fps
+
+== Info block (bytes before JPEG in packet 0) ==
+  samples 408, lengths {44: 408}
+  offsets that vary: [6, 10, 16, 17, 32, 33, 34, 35, 40, 41]
+  first sample: 00 00 01 a1 00 00 95 00 00 00 05 10 00 04 00 00 2d df 00 00 00 00 00 00 68 01 80 02 00 00 00 00 1b a1 89 ae ab 61 05 00 d0 20 ff d9

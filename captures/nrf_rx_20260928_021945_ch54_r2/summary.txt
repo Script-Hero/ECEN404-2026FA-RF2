@@ -1,0 +1,3 @@
+cmd: r 2 3 550F71 54 0 32 0
+raw packets: 2
+valid (xn297 crc): 0

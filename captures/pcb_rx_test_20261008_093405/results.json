@@ -1,0 +1,151 @@
+{
+  "pcb": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A50285BI-if00-port0",
+  "emu": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "caps": 0,
+  "emu_mac": "f8:b3:b7:a4:12:75",
+  "counts": {
+    "FAIL": 11,
+    "PASS": 5,
+    "SKIP": 6
+  },
+  "metrics": {},
+  "results": [
+    {
+      "test": "pcb_hello",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "no HELLO_REPLY"
+    },
+    {
+      "test": "pcb_commands",
+      "status": "PASS",
+      "secs": 0.3,
+      "detail": "acks: badarg=2, reserved=1, config cmds=0"
+    },
+    {
+      "test": "pcb_stats_stream",
+      "status": "PASS",
+      "secs": 5.2,
+      "detail": "5 stats, uptime 1182s, heap 111628, no seq gaps/CRC errors"
+    },
+    {
+      "test": "pcb_selftest",
+      "status": "PASS",
+      "secs": 0.8,
+      "detail": "44 x 1390 B synthetic frame byte-exact over serial (0.7s)"
+    },
+    {
+      "test": "emulator",
+      "status": "PASS",
+      "secs": 0.9,
+      "detail": "drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok"
+    },
+    {
+      "test": "wifi_lock",
+      "status": "FAIL",
+      "secs": 25.2,
+      "detail": "PCB did not lock onto channel 6 within 25s"
+    },
+    {
+      "test": "wifi_source",
+      "status": "FAIL",
+      "secs": 8.0,
+      "detail": "no confirmed + labelled SOURCE for the emulator's MAC f8:b3:b7:a4:12:75"
+    },
+    {
+      "test": "wifi_video",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'retry 1'"
+    },
+    {
+      "test": "wifi_reception",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'info'"
+    },
+    {
+      "test": "wifi_udp_forward",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'status on'"
+    },
+    {
+      "test": "wifi_partial",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'retry 1'"
+    },
+    {
+      "test": "wifi_snaps",
+      "status": "FAIL",
+      "secs": 4.2,
+      "detail": "no video counted with SNAPS off"
+    },
+    {
+      "test": "wifi_manual_channel",
+      "status": "FAIL",
+      "secs": 8.7,
+      "detail": "only 0 video pkts on manual ch 6"
+    },
+    {
+      "test": "wifi_video_lost",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'video off'"
+    },
+    {
+      "test": "wifi_channels",
+      "status": "FAIL",
+      "secs": 3.0,
+      "detail": "emulator did not answer 'ch 1'"
+    },
+    {
+      "test": "nrf_bind",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_hop_follow",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_telemetry",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_controls",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_link_loss",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "nrf_wifi_coexist",
+      "status": "SKIP",
+      "secs": 0.0,
+      "detail": "PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1"
+    },
+    {
+      "test": "wifi_clear_labels",
+      "status": "PASS",
+      "secs": 2.0,
+      "detail": "label cleared, source still detected by payload alone (labels return on PCB reboot)"
+    }
+  ],
+  "serial": {
+    "seq_gaps": 47,
+    "crc_errors": 0,
+    "cobs_errors": 0
+  }
+}

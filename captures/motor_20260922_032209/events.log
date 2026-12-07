@@ -1,0 +1,43 @@
+[   0.00] log dir /home/neil/Programming/CAPSTONE/drone_reverse_engineering/captures/motor_20260922_032209
+[   0.01] sending neutral packets. Keys: t = takeoff/land, space = STOP, 1-8 = stick move, a = auto sequence, q = quit
+[   0.09] status byte 2: none -> 0x00 (isFly=0, photo=0, video=0, speed bits=0)
+[   4.93] 0x66 byte 1: 41 -> 40
+[  11.45] TAKEOFF/LAND toggle: bit0 for 1.5 s  66 14 80 80 80 80 41 02 00 00 00 00 00 00 00 00 00 00 43 99
+[  12.80] status byte 2: 0x00 -> 0x10 (isFly=1, photo=0, video=0, speed bits=0)
+[  17.71] auto sequence: 8 moves, 3 s each, 2 s centred between
+[  17.71] [1/8] STICK throttle up: byte 4 = 200 for 3 s  66 14 80 80 c8 80 40 02 00 00 00 00 00 00 00 00 00 00 0a 99
+[  22.71] [2/8] STICK throttle down: byte 4 = 56 for 3 s  66 14 80 80 38 80 40 02 00 00 00 00 00 00 00 00 00 00 fa 99
+[  27.71] [3/8] STICK yaw right: byte 5 = 192 for 3 s  66 14 80 80 80 c0 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[  32.71] [4/8] STICK yaw left: byte 5 = 64 for 3 s  66 14 80 80 80 40 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  37.71] [5/8] STICK pitch forward: byte 3 = 192 for 3 s  66 14 80 c0 80 80 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[  40.93] STICK throttle up: byte 4 = 200 for 3 s  66 14 80 80 c8 80 40 02 00 00 00 00 00 00 00 00 00 00 0a 99
+[  40.93] sequence cancelled
+[  43.24] STICK throttle down: byte 4 = 56 for 3 s  66 14 80 80 38 80 40 02 00 00 00 00 00 00 00 00 00 00 fa 99
+[  44.41] 0x66 byte 1: 40 -> 39
+[  46.72] STICK throttle down: byte 4 = 56 for 3 s  66 14 80 80 38 80 40 02 00 00 00 00 00 00 00 00 00 00 fa 99
+[  51.20] STICK yaw right: byte 5 = 192 for 3 s  66 14 80 80 80 c0 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[  54.31] STICK yaw left: byte 5 = 64 for 3 s  66 14 80 80 80 40 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  72.17] STICK pitch back: byte 3 = 64 for 3 s  66 14 80 40 80 80 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  76.05] STICK pitch forward: byte 3 = 192 for 3 s  66 14 80 c0 80 80 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[  80.09] STICK roll right: byte 2 = 192 for 3 s  66 14 c0 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[  81.98] auto sequence: 8 moves, 3 s each, 2 s centred between
+[  81.99] [1/8] STICK throttle up: byte 4 = 200 for 3 s  66 14 80 80 c8 80 40 02 00 00 00 00 00 00 00 00 00 00 0a 99
+[  85.56] STICK pitch back: byte 3 = 64 for 3 s  66 14 80 40 80 80 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  85.56] sequence cancelled
+[  87.69] STICK yaw left: byte 5 = 64 for 3 s  66 14 80 80 80 40 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  91.63] auto sequence: 8 moves, 3 s each, 2 s centred between
+[  91.63] [1/8] STICK throttle up: byte 4 = 200 for 3 s  66 14 80 80 c8 80 40 02 00 00 00 00 00 00 00 00 00 00 0a 99
+[  93.46] a ignored: sequence already running
+[  96.19] a ignored: sequence already running
+[  96.63] [2/8] STICK throttle down: byte 4 = 56 for 3 s  66 14 80 80 38 80 40 02 00 00 00 00 00 00 00 00 00 00 fa 99
+[ 101.63] [3/8] STICK yaw right: byte 5 = 192 for 3 s  66 14 80 80 80 c0 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[ 106.63] [4/8] STICK yaw left: byte 5 = 64 for 3 s  66 14 80 80 80 40 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[ 111.63] [5/8] STICK pitch forward: byte 3 = 192 for 3 s  66 14 80 c0 80 80 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[ 116.63] [6/8] STICK pitch back: byte 3 = 64 for 3 s  66 14 80 40 80 80 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[ 121.63] [7/8] STICK roll right: byte 2 = 192 for 3 s  66 14 c0 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 02 99
+[ 126.63] [8/8] STICK roll left: byte 2 = 64 for 3 s  66 14 40 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 82 99
+[ 131.63] sequence done
+[ 132.47] quit requested
+[ 132.47] EMERGENCY STOP: bit1 for 1.5 s  66 14 80 80 80 80 42 02 00 00 00 00 00 00 00 00 00 00 40 99
+[ 133.11] status byte 2: 0x10 -> 0x00 (isFly=0, photo=0, video=0, speed bits=0)
+[ 134.78] done: 2690 control packets sent (1446 with a flag or stick), 2943 acks, 666 status packets, 1822 video frames

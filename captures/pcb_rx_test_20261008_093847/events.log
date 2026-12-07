@@ -1,0 +1,305 @@
+   0.153 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1063, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   0.323 === pcb_hello
+   0.355 pcb {'t': 'hello', 'proto': 1, 'caps': 0, 'mac': '28:05:a5:06:f6:34', 'fw': 'drone_console 1.0.0 (rx-only)'}
+   0.355 pcb {'t': 'ack', 'cmd': 128, 'cmdSeq': 0, 'result': 0}
+   0.373 PASS pcb_hello: fw='drone_console 1.0.0 (rx-only)' mac=28:05:a5:06:f6:34 caps=0 (nRF absent)
+   0.373 === pcb_commands
+   0.405 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 1, 'result': 2}
+   0.456 pcb {'t': 'ack', 'cmd': 132, 'cmdSeq': 2, 'result': 1}
+   0.507 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 3, 'result': 0}
+   0.557 pcb {'t': 'ack', 'cmd': 130, 'cmdSeq': 4, 'result': 0}
+   0.607 pcb {'t': 'ack', 'cmd': 137, 'cmdSeq': 5, 'result': 0}
+   0.626 PASS pcb_commands: acks: badarg=2, reserved=1, config cmds=0
+   0.626 === pcb_stats_stream
+   1.161 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2064, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   2.167 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 3065, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   3.173 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 4066, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   4.179 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 5067, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   5.185 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 406, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   5.826 PASS pcb_stats_stream: 5 stats, uptime 1460s, heap 111628, no seq gaps/CRC errors
+   5.826 === pcb_selftest
+   5.897 pcb {'t': 'ack', 'cmd': 138, 'cmdSeq': 6, 'result': 0}
+   6.200 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 368, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   6.561 pcb {'t': 'vend', 'frameId': 298, 'src': '00:00:00:00:00:00', 'ctr': 200, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 61160, 'sum': 7797804}
+   6.603 PASS pcb_selftest: 44 x 1390 B synthetic frame byte-exact over serial (0.7s)
+   6.603 === emulator
+   6.703 emu> video off | OK video off
+   6.804 emu> status off | OK status off
+   6.904 emu> nrf off | OK nrf off
+   7.005 emu> loss -1 | OK loss -1
+   7.105 emu> fps 10 | OK fps 10
+   7.165 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 349, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+   7.206 emu> dst bcast | OK dst bcast
+   7.306 emu> retry 0 | OK retry 0
+   7.407 emu> ch 6 | OK ch 6
+   7.507 emu> info | OK info fw=drone_emulator 1.1.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=0 fps=10 loss=-1 dst=bcast retry=0 frames=0 pkts=0 txerr=0 status=0 statsent=0 nrf=off nrfok=1 pa=1 nrftx=0 nrffail=0
+   7.508 PASS emulator: drone_emulator mac=f8:b3:b7:a4:12:75 ssid='WE FONE FPV-emua41275' nrf=ok
+   7.508 === wifi_lock
+   7.568 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 7, 'result': 0}
+   7.669 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+   7.709 emu> video on | OK video on
+   8.220 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 189, 'fdone': 1, 'fabandon': 4, 'seqNew': 189, 'seqGap': 1765, 'rssi': -39}
+   8.267 PASS wifi_lock: locked on ch 6 in 0.6s (payload-only detection)
+   8.267 === wifi_source
+   8.635 pcb {'t': 'vend', 'frameId': 299, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 1, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+   8.895 pcb {'t': 'vend', 'frameId': 300, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 10, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 329098}
+   9.207 pcb {'t': 'vend', 'frameId': 301, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 13, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 335841}
+   9.207 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 445, 'fdone': 3, 'fabandon': 7, 'seqNew': 445, 'seqGap': 16, 'rssi': -39}
+   9.978 pcb {'t': 'vend', 'frameId': 302, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 15, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  10.179 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 419, 'fdone': 2, 'fabandon': 8, 'seqNew': 419, 'seqGap': 17, 'rssi': -39}
+  10.413 pcb {'t': 'vend', 'frameId': 303, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 24, 'cnt': 44, 'got': 11, 'flags': 1, 'len': 15290, 'sum': 1987176}
+  10.670 pcb {'t': 'vend', 'frameId': 304, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 28, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 154399}
+  11.224 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 420, 'fdone': 1, 'fabandon': 9, 'seqNew': 420, 'seqGap': 28, 'rssi': -39}
+  11.521 pcb {'t': 'vend', 'frameId': 305, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 31, 'cnt': 44, 'got': 36, 'flags': 1, 'len': 50040, 'sum': 6756633}
+  11.730 PASS wifi_source: source f8:b3:b7:a4:12:75 confirmed, SSID label NOT set (labels cleared since the PCB booted? power-cycle it), ch 6, rssi -39 dBm
+  11.730 === wifi_video
+  11.831 emu> retry 1 | OK retry 1
+  12.215 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 565, 'fdone': 6, 'fabandon': 4, 'seqNew': 565, 'seqGap': 23, 'rssi': -39}
+  12.269 pcb {'t': 'vend', 'frameId': 306, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 38, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  12.994 pcb {'t': 'vend', 'frameId': 307, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 45, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  13.216 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 778, 'fdone': 9, 'fabandon': 0, 'seqNew': 778, 'seqGap': 40, 'rssi': -39}
+  13.737 pcb {'t': 'vend', 'frameId': 308, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 52, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  14.208 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 34, 'vid': 757, 'fdone': 6, 'fabandon': 3, 'seqNew': 757, 'seqGap': 46, 'rssi': -39}
+  14.507 pcb {'t': 'vend', 'frameId': 309, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 59, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  15.216 pcb {'t': 'vend', 'frameId': 310, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 66, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  15.216 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 32, 'vid': 828, 'fdone': 6, 'fabandon': 5, 'seqNew': 828, 'seqGap': 55, 'rssi': -39}
+  15.877 pcb {'t': 'vend', 'frameId': 311, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 73, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  16.217 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 5, 'vid': 693, 'fdone': 7, 'fabandon': 1, 'seqNew': 693, 'seqGap': 32, 'rssi': -39}
+  16.710 pcb {'t': 'vend', 'frameId': 312, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 79, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  17.187 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 807, 'fdone': 8, 'fabandon': 1, 'seqNew': 807, 'seqGap': 42, 'rssi': -39}
+  17.487 pcb {'t': 'vend', 'frameId': 313, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 87, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  18.197 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 21, 'vid': 854, 'fdone': 8, 'fabandon': 3, 'seqNew': 854, 'seqGap': 39, 'rssi': -39}
+  18.250 pcb {'t': 'vend', 'frameId': 314, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 94, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  19.019 pcb {'t': 'vend', 'frameId': 315, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 102, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  19.190 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 722, 'fdone': 6, 'fabandon': 2, 'seqNew': 722, 'seqGap': 52, 'rssi': -39}
+  19.793 pcb {'t': 'vend', 'frameId': 316, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 108, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  20.196 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 9, 'vid': 617, 'fdone': 7, 'fabandon': 1, 'seqNew': 617, 'seqGap': 39, 'rssi': -39}
+  20.613 pcb {'t': 'vend', 'frameId': 317, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 115, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  21.219 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 866, 'fdone': 9, 'fabandon': 1, 'seqNew': 866, 'seqGap': 54, 'rssi': -39}
+  21.339 pcb {'t': 'vend', 'frameId': 318, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 122, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  22.064 pcb {'t': 'vend', 'frameId': 319, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 129, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  22.232 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 11, 'vid': 699, 'fdone': 6, 'fabandon': 3, 'seqNew': 699, 'seqGap': 35, 'rssi': -39}
+  22.840 pcb {'t': 'vend', 'frameId': 320, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 135, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  23.248 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 3, 'vid': 713, 'fdone': 8, 'fabandon': 0, 'seqNew': 713, 'seqGap': 25, 'rssi': -39}
+  23.603 pcb {'t': 'vend', 'frameId': 321, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 141, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  24.199 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 830, 'fdone': 10, 'fabandon': 0, 'seqNew': 830, 'seqGap': 47, 'rssi': -39}
+  24.317 pcb {'t': 'vend', 'frameId': 322, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 148, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  25.084 pcb {'t': 'vend', 'frameId': 323, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 156, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  25.202 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 679, 'fdone': 6, 'fabandon': 2, 'seqNew': 679, 'seqGap': 39, 'rssi': -39}
+  25.768 pcb {'t': 'vend', 'frameId': 324, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 161, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  26.199 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 839, 'fdone': 9, 'fabandon': 1, 'seqNew': 839, 'seqGap': 38, 'rssi': -39}
+  26.495 pcb {'t': 'vend', 'frameId': 325, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 168, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  27.193 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 7, 'vid': 709, 'fdone': 6, 'fabandon': 2, 'seqNew': 709, 'seqGap': 31, 'rssi': -39}
+  27.373 pcb {'t': 'vend', 'frameId': 326, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 176, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  27.941 emu> retry 0 | OK retry 0
+  27.942 PASS wifi_video: 20 frames sent over serial (1.33 fps), 20 complete, all byte-identical to the capture
+  27.942 === wifi_reception
+  28.034 pcb {'t': 'vend', 'frameId': 327, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 182, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  28.042 emu> info | OK info fw=drone_emulator 1.1.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=1 fps=10 loss=-1 dst=bcast retry=0 frames=189 pkts=8316 txerr=0 status=0 statsent=0 nrf=off nrfok=1 pa=1 nrftx=0 nrffail=0
+  28.186 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 20, 'vid': 724, 'fdone': 7, 'fabandon': 3, 'seqNew': 724, 'seqGap': 41, 'rssi': -39}
+  28.401 pcb {'t': 'vend', 'frameId': 328, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 191, 'cnt': 44, 'got': 5, 'flags': 1, 'len': 6950, 'sum': 892165}
+  29.003 pcb {'t': 'vend', 'frameId': 329, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 195, 'cnt': 44, 'got': 18, 'flags': 1, 'len': 25020, 'sum': 3309717}
+  29.210 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 382, 'fdone': 0, 'fabandon': 10, 'seqNew': 382, 'seqGap': 22, 'rssi': -39}
+  29.883 pcb {'t': 'vend', 'frameId': 330, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 200, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60525, 'sum': 8230362}
+  30.190 pcb {'t': 'vend', 'frameId': 331, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 209, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 152926}
+  30.190 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 414, 'fdone': 1, 'fabandon': 9, 'seqNew': 414, 'seqGap': 32, 'rssi': -39}
+  31.002 pcb {'t': 'vend', 'frameId': 332, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 211, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  31.204 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 412, 'fdone': 1, 'fabandon': 9, 'seqNew': 412, 'seqGap': 27, 'rssi': -39}
+  31.369 pcb {'t': 'vend', 'frameId': 333, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 220, 'cnt': 44, 'got': 4, 'flags': 1, 'len': 5560, 'sum': 702608}
+  31.752 pcb {'t': 'vend', 'frameId': 334, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 223, 'cnt': 44, 'got': 12, 'flags': 1, 'len': 16680, 'sum': 2183521}
+  32.235 pcb {'t': 'vend', 'frameId': 335, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 228, 'cnt': 44, 'got': 8, 'flags': 1, 'len': 11120, 'sum': 1434785}
+  32.235 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 420, 'fdone': 0, 'fabandon': 10, 'seqNew': 420, 'seqGap': 24, 'rssi': -38}
+  32.554 pcb {'t': 'vend', 'frameId': 336, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 232, 'cnt': 44, 'got': 6, 'flags': 1, 'len': 8340, 'sum': 1070270}
+  33.157 pcb {'t': 'vend', 'frameId': 337, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 236, 'cnt': 44, 'got': 16, 'flags': 1, 'len': 22240, 'sum': 2931348}
+  33.208 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 422, 'fdone': 0, 'fabandon': 10, 'seqNew': 422, 'seqGap': 18, 'rssi': -38}
+  33.857 pcb {'t': 'vend', 'frameId': 338, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 241, 'cnt': 44, 'got': 32, 'flags': 1, 'len': 44480, 'sum': 5984783}
+  34.223 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 416, 'fdone': 0, 'fabandon': 10, 'seqNew': 416, 'seqGap': 27, 'rssi': -39}
+  34.598 pcb {'t': 'vend', 'frameId': 339, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 249, 'cnt': 44, 'got': 28, 'flags': 1, 'len': 38920, 'sum': 5220999}
+  34.966 pcb {'t': 'vend', 'frameId': 340, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 0, 'cnt': 44, 'got': 6, 'flags': 1, 'len': 8340, 'sum': 1070270}
+  35.168 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 423, 'fdone': 0, 'fabandon': 10, 'seqNew': 423, 'seqGap': 16, 'rssi': -39}
+  35.274 pcb {'t': 'vend', 'frameId': 341, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 4, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 154399}
+  35.762 pcb {'t': 'vend', 'frameId': 342, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 7, 'cnt': 44, 'got': 12, 'flags': 1, 'len': 16680, 'sum': 2183521}
+  36.238 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 393, 'fdone': 2, 'fabandon': 7, 'seqNew': 393, 'seqGap': 29, 'rssi': -39}
+  36.481 pcb {'t': 'vend', 'frameId': 343, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 10, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  37.199 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 27, 'vid': 423, 'fdone': 2, 'fabandon': 8, 'seqNew': 423, 'seqGap': 27, 'rssi': -39}
+  37.252 pcb {'t': 'vend', 'frameId': 344, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 17, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  37.564 pcb {'t': 'vend', 'frameId': 345, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 26, 'cnt': 44, 'got': 3, 'flags': 1, 'len': 4170, 'sum': 513472}
+  37.938 pcb {'t': 'vend', 'frameId': 346, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 29, 'cnt': 44, 'got': 7, 'flags': 1, 'len': 9730, 'sum': 1253652}
+  38.190 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 23, 'vid': 408, 'fdone': 0, 'fabandon': 10, 'seqNew': 408, 'seqGap': 33, 'rssi': -39}
+  38.436 pcb {'t': 'vend', 'frameId': 347, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 33, 'cnt': 44, 'got': 14, 'flags': 1, 'len': 19460, 'sum': 2566684}
+  38.643 emu> info | OK info fw=drone_emulator 1.1.0 mac=f8:b3:b7:a4:12:75 ssid=WE FONE FPV-emua41275 ch=6 video=1 fps=10 loss=-1 dst=bcast retry=0 frames=294 pkts=12936 txerr=0 status=0 statsent=0 nrf=off nrfok=1 pa=1 nrftx=0 nrffail=0
+  38.643 PASS wifi_reception: first-attempt capture 89.0% of 4620 pkts (devkit vs real drone: 93.8%), no retries: 6 frames complete / 93 abandoned, rssi -39..-38 dBm, seqGap 255
+  38.643 === wifi_udp_forward
+  38.745 emu> status on | OK status on
+  38.976 pcb {'t': 'vend', 'frameId': 348, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 38, 'cnt': 44, 'got': 14, 'flags': 1, 'len': 19460, 'sum': 2546486}
+  39.202 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 412, 'fdone': 3, 'fabandon': 7, 'seqNew': 412, 'seqGap': 33, 'rssi': -39}
+  39.755 pcb {'t': 'vend', 'frameId': 349, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 42, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60357, 'sum': 8193628}
+  40.177 pcb {'t': 'vend', 'frameId': 350, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 51, 'cnt': 44, 'got': 6, 'flags': 1, 'len': 8340, 'sum': 1075888}
+  40.177 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 20, 'vid': 391, 'fdone': 0, 'fabandon': 10, 'seqNew': 391, 'seqGap': 29, 'rssi': -39}
+  41.097 pcb {'t': 'vend', 'frameId': 351, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 55, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60801, 'sum': 8285158}
+  41.199 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 19, 'vid': 400, 'fdone': 1, 'fabandon': 8, 'seqNew': 400, 'seqGap': 29, 'rssi': -39}
+  41.777 pcb {'t': 'vend', 'frameId': 352, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 64, 'cnt': 44, 'got': 26, 'flags': 1, 'len': 36140, 'sum': 4825194}
+  42.210 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 409, 'fdone': 0, 'fabandon': 11, 'seqNew': 409, 'seqGap': 43, 'rssi': -39}
+  42.573 pcb {'t': 'vend', 'frameId': 353, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 71, 'cnt': 44, 'got': 34, 'flags': 1, 'len': 47260, 'sum': 6369025}
+  42.883 pcb {'t': 'vend', 'frameId': 354, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 79, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 342519}
+  43.212 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 6, 'vid': 429, 'fdone': 1, 'fabandon': 9, 'seqNew': 429, 'seqGap': 43, 'rssi': -39}
+  43.649 pcb {'t': 'vend', 'frameId': 355, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 81, 'cnt': 44, 'got': 44, 'flags': 0, 'len': 60533, 'sum': 8258067}
+  44.131 pcb {'t': 'vend', 'frameId': 356, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 90, 'cnt': 44, 'got': 10, 'flags': 1, 'len': 13900, 'sum': 1794981}
+  44.182 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 18, 'vid': 384, 'fdone': 1, 'fabandon': 8, 'seqNew': 384, 'seqGap': 37, 'rssi': -38}
+  44.444 pcb {'t': 'vend', 'frameId': 357, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 94, 'cnt': 44, 'got': 3, 'flags': 1, 'len': 4170, 'sum': 513472}
+  44.846 emu> status off | OK status off
+  44.846 PASS wifi_udp_forward: forwarded 29 status (66 25 ..), 12 acks, 21 heartbeats (ToDS from 02:00:00:00:00:02); headers exact
+  44.846 === wifi_partial
+  44.947 emu> retry 1 | OK retry 1
+  45.000 pcb {'t': 'vend', 'frameId': 358, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 97, 'cnt': 44, 'got': 17, 'flags': 1, 'len': 23630, 'sum': 3128596}
+  45.047 emu> loss 30 | OK loss 30
+  45.206 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 3, 'vid': 478, 'fdone': 0, 'fabandon': 10, 'seqNew': 478, 'seqGap': 63, 'rssi': -38}
+  45.688 pcb {'t': 'vend', 'frameId': 359, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 102, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5574716}
+  46.259 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 26, 'vid': 719, 'fdone': 0, 'fabandon': 9, 'seqNew': 719, 'seqGap': 65, 'rssi': -38}
+  46.375 pcb {'t': 'vend', 'frameId': 360, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 108, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5580001}
+  47.114 pcb {'t': 'vend', 'frameId': 361, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 115, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5605245}
+  47.215 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 831, 'fdone': 0, 'fabandon': 10, 'seqNew': 831, 'seqGap': 55, 'rssi': -38}
+  47.438 pcb {'t': 'vend', 'frameId': 362, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 122, 'cnt': 44, 'got': 8, 'flags': 1, 'len': 11120, 'sum': 1428602}
+  48.168 pcb {'t': 'vend', 'frameId': 363, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 126, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5574716}
+  48.218 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 10, 'vid': 813, 'fdone': 0, 'fabandon': 10, 'seqNew': 813, 'seqGap': 48, 'rssi': -39}
+  48.894 pcb {'t': 'vend', 'frameId': 364, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 133, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5601917}
+  49.222 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 0, 'vid': 746, 'fdone': 0, 'fabandon': 10, 'seqNew': 746, 'seqGap': 40, 'rssi': -39}
+  49.580 pcb {'t': 'vend', 'frameId': 365, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 139, 'cnt': 44, 'got': 30, 'flags': 1, 'len': 41700, 'sum': 5605245}
+  49.807 emu> loss -1 | OK loss -1
+  49.908 emu> retry 0 | OK retry 0
+  49.908 PASS wifi_partial: packet 30 withheld: 7 partial frames (got [8, 30] of 44), prefixes byte-exact, none marked complete
+  49.908 === wifi_snaps
+  50.016 pcb {'t': 'ack', 'cmd': 130, 'cmdSeq': 8, 'result': 0}
+  50.217 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 53, 'vid': 658, 'fdone': 1, 'fabandon': 8, 'seqNew': 658, 'seqGap': 50, 'rssi': -39}
+  51.174 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 57, 'vid': 419, 'fdone': 2, 'fabandon': 8, 'seqNew': 419, 'seqGap': 22, 'rssi': -38}
+  52.180 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 67, 'vid': 410, 'fdone': 1, 'fabandon': 10, 'seqNew': 410, 'seqGap': 31, 'rssi': -38}
+  53.187 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 34, 'vid': 404, 'fdone': 0, 'fabandon': 9, 'seqNew': 404, 'seqGap': 39, 'rssi': -39}
+  54.042 pcb {'t': 'ack', 'cmd': 130, 'cmdSeq': 9, 'result': 0}
+  54.194 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 60, 'vid': 416, 'fdone': 2, 'fabandon': 8, 'seqNew': 416, 'seqGap': 28, 'rssi': -38}
+  54.451 pcb {'t': 'vend', 'frameId': 367, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 192, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 338166}
+  54.470 PASS wifi_snaps: SNAPS off: 0 frames, 1233 pkts still counted; resumed after SNAPS on
+  54.470 === wifi_manual_channel
+  54.501 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 10, 'result': 0}
+  55.206 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 684, 'vid': 133, 'fdone': 0, 'fabandon': 4, 'seqNew': 133, 'seqGap': 15, 'rssi': -39}
+  56.212 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 1684, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  57.219 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 2684, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  58.226 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 3684, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  58.784 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 11, 'result': 0}
+  58.785 pcb {'t': 'vend', 'frameId': 368, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 194, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 148981}
+  59.149 pcb {'t': 'vend', 'frameId': 369, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 238, 'cnt': 44, 'got': 4, 'flags': 1, 'len': 5560, 'sum': 705661}
+  59.200 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1, 'vid': 198, 'fdone': 0, 'fabandon': 5, 'seqNew': 198, 'seqGap': 1852, 'rssi': -38}
+  59.532 pcb {'t': 'vend', 'frameId': 370, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 241, 'cnt': 44, 'got': 10, 'flags': 1, 'len': 13900, 'sum': 1807254}
+  59.788 pcb {'t': 'vend', 'frameId': 371, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 245, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 152926}
+  60.218 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 394, 'fdone': 0, 'fabandon': 10, 'seqNew': 394, 'seqGap': 33, 'rssi': -39}
+  60.636 pcb {'t': 'vend', 'frameId': 372, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 248, 'cnt': 44, 'got': 36, 'flags': 1, 'len': 50040, 'sum': 6737116}
+  61.124 pcb {'t': 'vend', 'frameId': 373, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 0, 'cnt': 44, 'got': 13, 'flags': 1, 'len': 18070, 'sum': 2358168}
+  61.225 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 19, 'vid': 373, 'fdone': 0, 'fabandon': 9, 'seqNew': 373, 'seqGap': 47, 'rssi': -39}
+  61.485 pcb {'t': 'vend', 'frameId': 374, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 5, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 335841}
+  61.802 pcb {'t': 'vend', 'frameId': 375, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 8, 'cnt': 44, 'got': 4, 'flags': 1, 'len': 5560, 'sum': 702608}
+  62.179 pcb {'t': 'vend', 'frameId': 376, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 11, 'cnt': 44, 'got': 7, 'flags': 1, 'len': 9730, 'sum': 1256829}
+  62.229 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 21, 'vid': 396, 'fdone': 0, 'fabandon': 10, 'seqNew': 396, 'seqGap': 48, 'rssi': -39}
+  62.550 pcb {'t': 'vend', 'frameId': 377, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 15, 'cnt': 44, 'got': 6, 'flags': 1, 'len': 8340, 'sum': 1075888}
+  62.856 pcb {'t': 'vend', 'frameId': 378, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 19, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 154664}
+  63.057 pcb {'t': 'ack', 'cmd': 129, 'cmdSeq': 12, 'result': 0}
+  63.209 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 139, 'vid': 336, 'fdone': 0, 'fabandon': 9, 'seqNew': 336, 'seqGap': 46, 'rssi': -39}
+  64.214 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 524, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  65.221 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1525, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  65.586 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  66.001 pcb {'t': 'vend', 'frameId': 379, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 22, 'cnt': 44, 'got': 29, 'flags': 1, 'len': 40310, 'sum': 5387956}
+  66.204 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 29, 'vid': 282, 'fdone': 0, 'fabandon': 7, 'seqNew': 282, 'seqGap': 1100, 'rssi': -38}
+  66.254 PASS wifi_manual_channel: manual ch 1: lock=2, 0 pkts; manual ch 6: 1163 pkts; auto relocked
+  66.254 === wifi_video_lost
+  66.354 emu> video off | OK video off
+  66.446 pcb {'t': 'vend', 'frameId': 380, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 53, 'cnt': 44, 'got': 14, 'flags': 1, 'len': 19460, 'sum': 2566684}
+  67.201 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 452, 'vid': 41, 'fdone': 0, 'fabandon': 1, 'seqNew': 41, 'seqGap': 3, 'rssi': -38}
+  68.207 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 430, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  69.214 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 407, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  70.221 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 368, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  71.227 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 359, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  71.278 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+  72.234 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 300, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  73.190 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1301, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  73.843 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  73.886 emu> video on | OK video on
+  74.146 pcb {'t': 'vend', 'frameId': 381, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 57, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 152926}
+  74.197 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 36, 'vid': 163, 'fdone': 0, 'fabandon': 4, 'seqNew': 163, 'seqGap': 21, 'rssi': -40}
+  74.238 PASS wifi_video_lost: video off -> 'video lost' after 4.9s, rescanned [3, 11], relocked 0.4s after video on
+  74.238 === wifi_channels
+  74.339 emu> ch 1 | OK ch 1
+  75.203 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 936, 'vid': 41, 'fdone': 0, 'fabandon': 1, 'seqNew': 41, 'seqGap': 3, 'rssi': -40}
+  76.209 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1936, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  77.216 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2936, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  78.222 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 842, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  79.228 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 1842, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  79.278 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+  80.233 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2843, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  80.803 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  80.979 pcb {'t': 'vend', 'frameId': 382, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 59, 'cnt': 44, 'got': 15, 'flags': 1, 'len': 20850, 'sum': 2746280}
+  81.232 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 34, 'vid': 152, 'fdone': 0, 'fabandon': 5, 'seqNew': 152, 'seqGap': 1892, 'rssi': -36}
+  81.334 emu> ch 11 | OK ch 11
+  82.188 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 942, 'vid': 31, 'fdone': 0, 'fabandon': 1, 'seqNew': 31, 'seqGap': 13, 'rssi': -36}
+  83.195 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 1942, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  84.201 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 2942, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  85.208 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 3942, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  86.214 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 4942, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  86.265 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+  87.221 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 1, 'flags': 2, 'idleMs': 5943, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  88.131 pcb {'t': 'vend', 'frameId': 383, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 129, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 152926}
+  88.131 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  88.232 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 42, 'vid': 41, 'fdone': 0, 'fabandon': 1, 'seqNew': 41, 'seqGap': 3, 'rssi': -41}
+  88.333 emu> ch 13 | OK ch 13
+  89.188 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 942, 'vid': 39, 'fdone': 0, 'fabandon': 1, 'seqNew': 39, 'seqGap': 5, 'rssi': -42}
+  90.195 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 895, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  91.202 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 1895, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  92.208 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 847, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  93.216 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 11, 'flags': 2, 'idleMs': 826, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  93.267 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+  93.576 pcb {'t': 'vend', 'frameId': 384, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 199, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 342519}
+  93.576 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  93.932 pcb {'t': 'vend', 'frameId': 385, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 255, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 154664}
+  94.239 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 47, 'vid': 165, 'fdone': 0, 'fabandon': 7, 'seqNew': 165, 'seqGap': 142, 'rssi': -41}
+  94.239 pcb {'t': 'vend', 'frameId': 386, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 2, 'cnt': 44, 'got': 1, 'flags': 1, 'len': 1390, 'sum': 148981}
+  94.339 emu> ch 3 | OK ch 3
+  95.197 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 947, 'vid': 29, 'fdone': 0, 'fabandon': 1, 'seqNew': 29, 'seqGap': 16, 'rssi': -41}
+  96.203 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 1947, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  97.209 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 2947, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  98.216 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 3947, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  99.223 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 13, 'flags': 2, 'idleMs': 4947, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+  99.273 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+  99.725 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+  99.942 pcb {'t': 'vend', 'frameId': 387, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 58, 'cnt': 44, 'got': 5, 'flags': 1, 'len': 6950, 'sum': 887251}
+ 100.213 pcb {'t': 'vend', 'frameId': 388, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 61, 'cnt': 44, 'got': 6, 'flags': 1, 'len': 8340, 'sum': 1070987}
+ 100.213 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 40, 'vid': 186, 'fdone': 0, 'fabandon': 5, 'seqNew': 186, 'seqGap': 33, 'rssi': -38}
+ 100.329 emu> ch 6 | OK ch 6
+ 101.220 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 945, 'vid': 36, 'fdone': 0, 'fabandon': 1, 'seqNew': 36, 'seqGap': 10, 'rssi': -38}
+ 102.227 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 1945, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 103.233 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 2945, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 104.239 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 3945, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 105.195 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 3, 'flags': 2, 'idleMs': 4945, 'vid': 0, 'fdone': 0, 'fabandon': 0, 'seqNew': 0, 'seqGap': 0, 'rssi': 0}
+ 105.246 pcb {'t': 'log', 'level': 0, 'text': 'video lost, rescanning'}
+ 105.709 pcb {'t': 'log', 'level': 0, 'text': 'locked (video)'}
+ 105.764 pcb {'t': 'vend', 'frameId': 389, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 63, 'cnt': 44, 'got': 4, 'flags': 1, 'len': 5560, 'sum': 707910}
+ 106.024 pcb {'t': 'vend', 'frameId': 390, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 118, 'cnt': 44, 'got': 2, 'flags': 1, 'len': 2780, 'sum': 329098}
+ 106.226 pcb {'t': 'source', 'mac': 'f8:b3:b7:a4:12:75', 'ch': 6, 'flags': 2, 'idleMs': 2, 'vid': 237, 'fdone': 0, 'fabandon': 6, 'seqNew': 237, 'seqGap': 20, 'rssi': -39}
+ 106.273 PASS wifi_channels: followed the drone to each channel; relock (incl. 5s loss timeout): {1: 6.9, 11: 6.9, 13: 5.9, 3: 5.9, 6: 5.9}
+ 106.273 === nrf_bind
+ 106.273 SKIP nrf_bind: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.273 === nrf_hop_follow
+ 106.273 SKIP nrf_hop_follow: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.273 === nrf_telemetry
+ 106.273 SKIP nrf_telemetry: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.273 === nrf_controls
+ 106.273 SKIP nrf_controls: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.274 === nrf_link_loss
+ 106.274 SKIP nrf_link_loss: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.274 === nrf_wifi_coexist
+ 106.274 SKIP nrf_wifi_coexist: PCB reports no nRF24 chip (caps bit0 = 0); fit the module in J1
+ 106.374 emu> video off | OK video off
+ 106.475 emu> status off | OK status off
+ 106.575 emu> nrf off | OK nrf off
+ 106.676 emu> loss -1 | OK loss -1
+ 106.772 pcb {'t': 'vend', 'frameId': 391, 'src': 'f8:b3:b7:a4:12:75', 'ctr': 121, 'cnt': 44, 'got': 32, 'flags': 1, 'len': 44480, 'sum': 5984783}
+ 106.777 emu> fps 10 | OK fps 10
+ 106.877 emu> dst bcast | OK dst bcast
+ 106.978 emu> retry 0 | OK retry 0
+ 107.079 emu> ch 6 | OK ch 6

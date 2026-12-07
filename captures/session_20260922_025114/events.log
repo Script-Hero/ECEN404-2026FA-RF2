@@ -1,0 +1,62 @@
+[    0.00] session dir /home/neil/Programming/CAPSTONE/drone_reverse_engineering/captures/session_20260922_025114
+[    0.00] drone=172.16.10.1 laptop=172.16.10.2 minutes=15.0 control=True
+[    0.01] phase 'queries': logging only, no control packets
+[    0.01] query board type: 0f
+[    1.41] query firmware version: 28
+[    2.81] query video orientation: 2c
+[    4.21] query wifi code: 42
+[    5.61] query country code: 47
+[    7.01] query wifi name: ff 53 54 57 01
+[    8.41] query camera index: ff 53 54 33 16
+[    9.82] query sd card info: ff 53 54 00 01
+[   11.22] phase 'baseline': logging only, no control packets
+[   41.23] progress: phase=baseline frames=558 notices=204 last b1=41 control_sent=0 (14.5 min left)
+[   41.23] phase 'neutral_speed0': control packets at 20 Hz, speed 0, packet 66 14 80 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 42 99
+[   71.25] progress: phase=neutral_speed0 frames=965 notices=353 last b1=41 control_sent=600 (14.0 min left)
+[   71.25] phase 'neutral_speed1': control packets at 20 Hz, speed 1, packet 66 14 80 80 80 80 80 02 00 00 00 00 00 00 00 00 00 00 82 99
+[  101.26] progress: phase=neutral_speed1 frames=1373 notices=502 last b1=41 control_sent=1201 (13.5 min left)
+[  101.26] phase 'neutral_speed2': control packets at 20 Hz, speed 2, packet 66 14 80 80 80 80 c0 02 00 00 00 00 00 00 00 00 00 00 c2 99
+[  131.27] progress: phase=neutral_speed2 frames=1780 notices=650 last b1=41 control_sent=1801 (13.0 min left)
+[  131.27] phase 'neutral_speed0_again': control packets at 20 Hz, speed 0, packet 66 14 80 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 42 99
+[  161.29] progress: phase=neutral_speed0_again frames=2187 notices=799 last b1=41 control_sent=2401 (12.5 min left)
+[  161.29] phase 'hold_neutral_speed0': control packets at 20 Hz, speed 0, packet 66 14 80 80 80 80 40 02 00 00 00 00 00 00 00 00 00 00 42 99
+[  191.30] progress: phase=hold_neutral_speed0 frames=2593 notices=948 last b1=41 control_sent=3001 (12.0 min left)
+[  221.32] progress: phase=hold_neutral_speed0 frames=3001 notices=1097 last b1=41 control_sent=3602 (11.5 min left)
+[  251.33] progress: phase=hold_neutral_speed0 frames=3402 notices=1246 last b1=41 control_sent=4202 (11.0 min left)
+[  262.39] no video for 5 s; drone off?
+[  277.61] send failed (timed out); drone off or Wi-Fi dropped? retrying
+[  279.41] send works again
+[  281.35] progress: phase=hold_neutral_speed0 frames=3484 notices=1276 last b1=41 control_sent=4802 (10.5 min left)
+[  291.61] send failed ([Errno 101] Network is unreachable); drone off or Wi-Fi dropped? retrying
+[  311.36] progress: phase=hold_neutral_speed0 frames=3484 notices=1276 last b1=41 control_sent=5403 (10.0 min left)
+[  334.99] send works again
+[  335.16] video is back
+[  341.37] progress: phase=hold_neutral_speed0 frames=3567 notices=1308 last b1=41 control_sent=6003 (9.5 min left)
+[  371.39] progress: phase=hold_neutral_speed0 frames=3975 notices=1457 last b1=41 control_sent=6603 (9.0 min left)
+[  401.41] progress: phase=hold_neutral_speed0 frames=4370 notices=1604 last b1=41 control_sent=7204 (8.5 min left)
+[  431.42] progress: phase=hold_neutral_speed0 frames=4783 notices=1752 last b1=41 control_sent=7804 (8.0 min left)
+[  461.44] progress: phase=hold_neutral_speed0 frames=5186 notices=1902 last b1=41 control_sent=8404 (7.5 min left)
+[  491.45] progress: phase=hold_neutral_speed0 frames=5598 notices=2050 last b1=41 control_sent=9004 (7.0 min left)
+[  521.46] progress: phase=hold_neutral_speed0 frames=6011 notices=2199 last b1=41 control_sent=9605 (6.5 min left)
+[  551.47] progress: phase=hold_neutral_speed0 frames=6424 notices=2348 last b1=41 control_sent=10205 (6.0 min left)
+[  581.49] progress: phase=hold_neutral_speed0 frames=6836 notices=2496 last b1=41 control_sent=10805 (5.5 min left)
+[  611.50] progress: phase=hold_neutral_speed0 frames=7249 notices=2646 last b1=41 control_sent=11405 (5.0 min left)
+[  630.86] no video for 5 s; drone off?
+[  641.52] progress: phase=hold_neutral_speed0 frames=7446 notices=2717 last b1=41 control_sent=11935 (4.5 min left)
+[  645.30] send failed (timed out); drone off or Wi-Fi dropped? retrying
+[  647.86] send works again
+[  650.86] send failed (timed out); drone off or Wi-Fi dropped? retrying
+[  650.93] send works again
+[  660.61] send failed ([Errno 101] Network is unreachable); drone off or Wi-Fi dropped? retrying
+[  671.54] progress: phase=hold_neutral_speed0 frames=7446 notices=2717 last b1=41 control_sent=12606 (4.0 min left)
+[  701.56] progress: phase=hold_neutral_speed0 frames=7446 notices=2717 last b1=41 control_sent=13206 (3.5 min left)
+[  731.57] progress: phase=hold_neutral_speed0 frames=7446 notices=2717 last b1=41 control_sent=13807 (3.0 min left)
+[  752.11] send works again
+[  753.08] video is back
+[  761.59] progress: phase=hold_neutral_speed0 frames=7560 notices=2759 last b1=41 control_sent=14407 (2.5 min left)
+[  791.60] progress: phase=hold_neutral_speed0 frames=7932 notices=2908 last b1=41 control_sent=15007 (2.0 min left)
+[  821.62] progress: phase=hold_neutral_speed0 frames=8338 notices=3056 last b1=41 control_sent=15608 (1.5 min left)
+[  851.63] progress: phase=hold_neutral_speed0 frames=8746 notices=3205 last b1=41 control_sent=16208 (1.0 min left)
+[  881.65] progress: phase=hold_neutral_speed0 frames=9153 notices=3354 last b1=41 control_sent=16808 (0.5 min left)
+[  911.66] progress: phase=hold_neutral_speed0 frames=9506 notices=3502 last b1=40 control_sent=17409 (0.0 min left)
+[  911.66] phase 'end': logging only, no control packets

@@ -1,0 +1,13 @@
+[   0.00] link started, drone 172.16.10.1
+[   0.02] link up
+[   0.10] LANDED
+[   0.10] fly in a clear area. SPACE = emergency stop
+[   2.41] window lost focus: sticks centred
+[  20.78] window lost focus: sticks centred
+[  27.44] window lost focus: sticks centred
+[  57.18] window lost focus: sticks centred
+[ 201.45] send failed: [Errno 101] Network is unreachable
+[ 202.55] sending works again
+[ 317.39] window closed
+[ 317.86] recording stopped
+[ 317.86] link closed, 6326 control packets sent
