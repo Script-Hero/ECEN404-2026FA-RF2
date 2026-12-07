@@ -1,6 +1,6 @@
 # hardware/
 
-Design files for the physical subsystems: PCB and CAD only. Each folder holds the native project files plus exports that open without the design tool: Gerbers, a schematic PDF and a BOM CSV for boards, STEP/STL for mechanical parts. Simulation projects and measurement sweeps are not included; the report shows their results.
+Design files for the physical subsystems: PCB and CAD only. Each folder holds the native project files, plus Gerbers for boards and STEP/STL for mechanical parts. Simulation projects and measurement sweeps are not included; the report shows their results.
 
 ## Present
 
@@ -15,6 +15,5 @@ Design files for the physical subsystems: PCB and CAD only. Each folder holds th
 
 | Folder | Owner | Files |
 |---|---|---|
-| `console_pcb/` | Luke Bollenbacher | `schematic.pdf` and `bom.csv` exported from KiCad (the design files need KiCad 10) |
 | `antenna/` | Luisa Garza Valdes | Horn panel outlines (`.dwg`/`.dxf`), WR-340 flange, tripod (10 parts), horn tilter and radio housing; native + STEP/STL |
 | `power/` | Joseph Stefanski | AC/DC charging board and twin-rail buck board (native project, Gerbers, schematic PDF, BOM); ECEN 403 Altium power board |
