@@ -30,7 +30,7 @@ presentations/
   technical/       software deep-dive decks (.pptx + .pdf)
 videos/            showcase_final.mp4, sniffed_drone_video.mp4, demos/
 photos/            project photos
-hardware/          console PCB layout; other subsystem design files pending (see hardware/README.md)
+hardware/          receiver board (KiCad), splitter Gerbers, ECEN 403 RF board (Altium); antenna and power files pending (see hardware/README.md)
 firmware/          ESP32 firmware: console, emulator, sniffers, link test (report Appendix B)
 console/           desktop app (Electron + React + TypeScript)
 tools/             Python decoders, sniffers, bench suite, generators
