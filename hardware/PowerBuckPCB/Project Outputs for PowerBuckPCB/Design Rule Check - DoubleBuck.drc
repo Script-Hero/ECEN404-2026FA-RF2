@@ -1,0 +1,179 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc
+Date     : 9/8/2026
+Time     : 1:17:42 PM
+
+Processing Rule : Clearance Constraint (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=10mil) (Max=30mil) (Preferred=20mil) (All)
+   Violation between Width Constraint: Track (1012.008mil,1267.598mil)(1134.606mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1058.11mil,356.142mil)(1058.11mil,365mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1063.226mil,1490.042mil)(1248.268mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1109.488mil,1342.402mil)(1110mil,1341.89mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1110mil,1278.11mil)(1227.284mil,1278.11mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1121.89mil,365mil)(1121.89mil,373.858mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1121.89mil,373.858mil)(1136.969mil,388.937mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1134.606mil,1145mil)(1730mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1136.969mil,388.937mil)(1172.126mil,388.937mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1172.126mil,388.937mil)(1253.189mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1227.284mil,1278.11mil)(1254.173mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1248.268mil,1305mil)(1254.173mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1253.189mil,470mil)(1254.173mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1268.128mil,210.655mil)(1417.953mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1417.953mil,360.481mil)(1730mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1425.827mil,470mil)(1439.078mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1439.078mil,456.748mil)(1730mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1490.394mil,1305mil)(1490.394mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1490.394mil,1305mil)(1730mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,1067.52mil)(1730mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,1145mil)(1730mil,1263.661mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,122.48mil)(2136.772mil,122.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,1305mil)(1773.386mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,307.52mil)(1730mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,360.481mil)(1730mil,413.442mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,456.748mil)(1881.637mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1730mil,882.48mil)(1759.527mil,882.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1759.527mil,882.48mil)(1947.008mil,695mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1773.386mil,1305mil)(2155.236mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1881.637mil,456.748mil)(2060.236mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (1947.008mil,695mil)(2040mil,695mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2040mil,695mil)(2159.488mil,814.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2060.236mil,278.15mil)(2075mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2075mil,169.488mil)(2089.764mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2075mil,278.15mil)(2205mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2089.764mil,169.488mil)(2136.772mil,122.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2136.772mil,122.48mil)(2176.598mil,82.654mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2155.236mil,923.149mil)(2170mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2159.488mil,814.488mil)(2325mil,814.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2170mil,923.149mil)(2325mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2176.598mil,82.654mil)(2192.346mil,82.654mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2192.346mil,82.654mil)(2200mil,75mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2200mil,75mil)(2205mil,80mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2205mil,278.15mil)(2335mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2205mil,75mil)(2225.748mil,75mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2205mil,80mil)(2205mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2225.748mil,75mil)(2320.236mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2320.236mil,169.488mil)(2335mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2325mil,923.149mil)(2325mil,923.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2325mil,923.15mil)(2575mil,923.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (2335mil,278.15mil)(2575mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (410mil,194.882mil)(443.464mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (443.464mil,194.882mil)(458.543mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (458.543mil,146.457mil)(458.543mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (458.543mil,146.457mil)(505mil,100mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (505mil,100mil)(541.457mil,136.457mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (510mil,1205mil)(510mil,1239.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (510mil,1205mil)(580.858mil,1134.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (541.457mil,136.457mil)(541.457mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (541.457mil,179.803mil)(556.535mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (556.535mil,194.882mil)(590mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (580.858mil,1134.142mil)(589.142mil,1134.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (589.142mil,1134.142mil)(665.661mil,1210.661mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (590mil,305.118mil)(623.465mil,305.118mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (665.661mil,1210.661mil)(665.661mil,1225.543mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (665.661mil,1225.543mil)(680mil,1239.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (745mil,315mil)(774.542mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (774.542mil,285.458mil)(844.86mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (780mil,180mil)(780mil,210.655mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (780mil,180mil)(795mil,165mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (795mil,165mil)(856.836mil,165mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (830mil,1330mil)(830mil,1439.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (830mil,1330mil)(855mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (830mil,1439.142mil)(880.9mil,1490.042mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (844.86mil,210.655mil)(850.778mil,216.573mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (844.86mil,248.057mil)(857.656mil,248.057mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (849.528mil,1267.598mil)(882.126mil,1235mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (855mil,1305mil)(900.787mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (856.836mil,165mil)(886.541mil,194.705mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (857.656mil,248.057mil)(864.467mil,254.868mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (864.467mil,254.868mil)(870.192mil,254.868mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (870.192mil,254.868mil)(870.325mil,255mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (870.325mil,255mil)(879.911mil,255mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (879.911mil,255mil)(885.769mil,260.858mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (880.9mil,1490.042mil)(1063.226mil,1490.042mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (882.126mil,1235mil)(905mil,1235mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (885.769mil,260.858mil)(885.769mil,459.911mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (885.769mil,459.911mil)(895.858mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (886.541mil,194.705mil)(886.541mil,211.541mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (886.541mil,211.541mil)(916.246mil,241.246mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (895.858mil,470mil)(1254.173mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (900mil,1343.189mil)(900.787mil,1342.402mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (900mil,1343.189mil)(900mil,1400mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (905mil,1235mil)(968.189mil,1298.189mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (916.246mil,241.246mil)(936.475mil,241.246mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (936.475mil,241.246mil)(943.286mil,248.057mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (943.286mil,210.655mil)(1268.128mil,210.655mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (943.286mil,285.458mil)(987.427mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (968.189mil,1298.189mil)(992.402mil,1298.189mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (987.427mil,285.458mil)(1058.11mil,356.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (992.402mil,1298.189mil)(999.213mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (999.213mil,1267.598mil)(1012.008mil,1267.598mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+   Violation between Width Constraint: Track (999.213mil,1342.402mil)(1109.488mil,1342.402mil) on Top Layer Actual Width = 10mil, Target Width = 20mil
+Rule Violations :103
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Pad IC1-2(900.787mil,1305mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC1-2(900.787mil,1305mil) on Top Layer And Pad IC1-3(900.787mil,1267.598mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC1-4(999.213mil,1267.598mil) on Top Layer And Pad IC1-5(999.213mil,1305mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC1-5(999.213mil,1305mil) on Top Layer And Pad IC1-6(999.213mil,1342.402mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Pad IC2-2(844.86mil,248.057mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC2-2(844.86mil,248.057mil) on Top Layer And Pad IC2-3(844.86mil,210.655mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC2-4(943.286mil,210.655mil) on Top Layer And Pad IC2-5(943.286mil,248.057mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (5.78mil < 10mil) Between Pad IC2-5(943.286mil,248.057mil) on Top Layer And Pad IC2-6(943.286mil,285.458mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (9.717mil < 10mil) Between Pad R1-1(1730mil,1305mil) on Top Layer And Pad R1-2(1730mil,1263.661mil) on Top Layer [Top Solder] Mask Sliver [9.717mil]
+   Violation between Minimum Solder Mask Sliver Constraint: (7.748mil < 10mil) Between Pad R3-1(1730mil,456.748mil) on Top Layer And Pad R3-2(1730mil,413.442mil) on Top Layer [Top Solder] Mask Sliver [7.748mil]
+Rule Violations :10
+
+Processing Rule : Silk To Solder Mask (Clearance=10mil) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Track (876.181mil,1367.992mil)(925.394mil,1367.992mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-2(900.787mil,1305mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-3(900.787mil,1267.598mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-4(999.213mil,1267.598mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-5(999.213mil,1305mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC1-6(999.213mil,1342.402mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Track (820.254mil,311.049mil)(869.467mil,311.049mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-2(844.86mil,248.057mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-3(844.86mil,210.655mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-4(943.286mil,210.655mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-5(943.286mil,248.057mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (9.842mil < 10mil) Between Pad IC2-6(943.286mil,285.458mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 10mil) Between Pad R3-2(1730mil,413.442mil) on Top Layer And Text "R4" (1666mil,362mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]
+Rule Violations :15
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 128
+Waived Violations : 0
+Time Elapsed        : 00:00:00

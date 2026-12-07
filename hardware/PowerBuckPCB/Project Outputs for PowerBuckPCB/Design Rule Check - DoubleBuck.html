@@ -1,0 +1,724 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 9em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD26\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">9/8/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">1:17:42 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc" class="file"><acronym title="C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc">C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">128</td></tr>
+</table>
+</td>
+</table><a name="IDR0P3RPP3BSJFFP133LYBZEK2ZC55J1Q5OSCJOYDGDGLKGYLUSNVE"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID2X0TNQDPRGV0EZ2NYYWWD5RV4MKPVOOARHJUP2ME3HU3WITLKGUC">Clearance Constraint (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDI2EGHJKBBEOREJRQ3UCIGMFT5Z2JP4TSAKEQ4IX134XFM1TLD3G">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDQ3WPD0SZMROGBONYHDQ53CIPTMA3CWRC5OF4ZPG4BOK3B5K42CMB">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID3NODWZVXUK1BERFCQOD3YFFOJHPJB2XZFNOLNNKFBDA5POWR5VV">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID3BUOSHOBZJJCFWQI2HOUQNGMLBK2OGJEY0ZLPYDIJ3BNEZDVQMFB">Width Constraint (Min=10mil) (Max=30mil) (Preferred=20mil) (All)</a></td>
+<td class="column2">103</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDVW2CRUPNSNEVK4DPNADCYCEZRFO0IKZ1CMRXGCJDB1S3NP5Y0JCE">Routing Topology Rule(Topology=Shortest) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDSQH3KBQWG2OVB3KYT2XO40W5VFUSOMX5OYCCN2ORUC5MWSLFNBYI">Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDSU2LTJAU4B4JJGAHLPTARQGJAI5R324HX3CSVVVORHLKAX5CSLG">Hole Size Constraint (Min=1mil) (Max=100mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDPKQSHB4WOVVDBQ0N3ESCCB3CVISZJBSQLH2ONYGPDHBNODR3DKNO">Hole To Hole Clearance (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDA2TK2BL15MV0DKOWZVL1CNFGDLISUS2C3VRDWTL1VHWR0XYODFCI">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</a></td>
+<td class="column2">10</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDYHKXAWRMCBIAGWJKWRQIGTMU4LWXUCEAMKEYJIG2ZTOL0UYEVZJI">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</a></td>
+<td class="column2">15</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDX0MA4H1CPDEMD1OYDFUMUAI4VHRJ344LQFXLRVENA2ZNFDJSXBWE">Silk to Silk (Clearance=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDRLDPG2M0NWW2GUFMUM0GBYXWUPNBKHSJ0R1STKTMKDV0GTLPVH">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDBOCZU2BV2QW4OORN4WI5UQHE5PV4K0DBHDLSWWL3I2WCANZI1EZO">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">128</td>
+</tr>
+</table><br><a name="ID3BUOSHOBZJJCFWQI2HOUQNGMLBK2OGJEY0ZLPYDIJ3BNEZDVQMFB"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Width Constraint (Min=10mil) (Max=30mil) (Preferred=20mil) (All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2066.807mil|Location2.X=2082.908mil|Location1.Y=2199.799mil|Location2.Y=2212.799mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2066.807mil|Location2.X=2082.908mil|Location1.Y=2199.799mil|Location2.Y=2212.799mil|Absolute=True">Width Constraint: Track (1012.008mil,1267.598mil)(1134.606mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2051.61mil|Location2.X=2064.61mil|Location1.Y=1354.071mil|Location2.Y=1367.476mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2051.61mil|Location2.X=2064.61mil|Location1.Y=1354.071mil|Location2.Y=1367.476mil|Absolute=True">Width Constraint: Track (1058.11mil,356.142mil)(1058.11mil,365mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2149.247mil|Location2.X=2165.348mil|Location1.Y=2391.021mil|Location2.Y=2404.021mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2149.247mil|Location2.X=2165.348mil|Location1.Y=2391.021mil|Location2.Y=2404.021mil|Absolute=True">Width Constraint: Track (1063.226mil,1490.042mil)(1248.268mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2103.244mil|Location2.X=2119.345mil|Location1.Y=2335.646mil|Location2.Y=2348.646mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2103.244mil|Location2.X=2119.345mil|Location1.Y=2335.646mil|Location2.Y=2348.646mil|Absolute=True">Width Constraint: Track (1109.488mil,1342.402mil)(1110mil,1341.89mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2162.142mil|Location2.X=2179.832mil|Location1.Y=2271.61mil|Location2.Y=2284.61mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2162.142mil|Location2.X=2179.832mil|Location1.Y=2271.61mil|Location2.Y=2284.61mil|Absolute=True">Width Constraint: Track (1110mil,1278.11mil)(1227.284mil,1278.11mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2115.39mil|Location2.X=2128.39mil|Location1.Y=1362.929mil|Location2.Y=1376.334mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2115.39mil|Location2.X=2128.39mil|Location1.Y=1362.929mil|Location2.Y=1376.334mil|Absolute=True">Width Constraint: Track (1121.89mil,365mil)(1121.89mil,373.858mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2122.929mil|Location2.X=2138.931mil|Location1.Y=1374.898mil|Location2.Y=1387.898mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2122.929mil|Location2.X=2138.931mil|Location1.Y=1374.898mil|Location2.Y=1387.898mil|Absolute=True">Width Constraint: Track (1121.89mil,373.858mil)(1136.969mil,388.937mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2425.803mil|Location2.X=2443.493mil|Location1.Y=2138.5mil|Location2.Y=2151.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2425.803mil|Location2.X=2443.493mil|Location1.Y=2138.5mil|Location2.Y=2151.5mil|Absolute=True">Width Constraint: Track (1134.606mil,1145mil)(1730mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2148.047mil|Location2.X=2165.737mil|Location1.Y=1382.437mil|Location2.Y=1395.437mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2148.047mil|Location2.X=2165.737mil|Location1.Y=1382.437mil|Location2.Y=1395.437mil|Absolute=True">Width Constraint: Track (1136.969mil,388.937mil)(1172.126mil,388.937mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2206.157mil|Location2.X=2222.159mil|Location1.Y=1422.968mil|Location2.Y=1435.968mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2206.157mil|Location2.X=2222.159mil|Location1.Y=1422.968mil|Location2.Y=1435.968mil|Absolute=True">Width Constraint: Track (1172.126mil,388.937mil)(1253.189mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2234.229mil|Location2.X=2250.23mil|Location1.Y=2285.055mil|Location2.Y=2298.055mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2234.229mil|Location2.X=2250.23mil|Location1.Y=2285.055mil|Location2.Y=2298.055mil|Absolute=True">Width Constraint: Track (1227.284mil,1278.11mil)(1254.173mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2244.721mil|Location2.X=2262.411mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2244.721mil|Location2.X=2262.411mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True">Width Constraint: Track (1248.268mil,1305mil)(1254.173mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2247.181mil|Location2.X=2264.871mil|Location1.Y=1463.5mil|Location2.Y=1476.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2247.181mil|Location2.X=2264.871mil|Location1.Y=1463.5mil|Location2.Y=1476.5mil|Absolute=True">Width Constraint: Track (1253.189mil,470mil)(1254.173mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2336.541mil|Location2.X=2352.542mil|Location1.Y=1279.068mil|Location2.Y=1292.068mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2336.541mil|Location2.X=2352.542mil|Location1.Y=1279.068mil|Location2.Y=1292.068mil|Absolute=True">Width Constraint: Track (1268.128mil,210.655mil)(1417.953mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2567.477mil|Location2.X=2585.167mil|Location1.Y=1353.981mil|Location2.Y=1366.981mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2567.477mil|Location2.X=2585.167mil|Location1.Y=1353.981mil|Location2.Y=1366.981mil|Absolute=True">Width Constraint: Track (1417.953mil,360.481mil)(1730mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2425.953mil|Location2.X=2442.053mil|Location1.Y=1456.874mil|Location2.Y=1469.874mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2425.953mil|Location2.X=2442.053mil|Location1.Y=1456.874mil|Location2.Y=1469.874mil|Absolute=True">Width Constraint: Track (1425.827mil,470mil)(1439.078mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2578.039mil|Location2.X=2595.729mil|Location1.Y=1450.248mil|Location2.Y=1463.248mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2578.039mil|Location2.X=2595.729mil|Location1.Y=1450.248mil|Location2.Y=1463.248mil|Absolute=True">Width Constraint: Track (1439.078mil,456.748mil)(1730mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2483.894mil|Location2.X=2499.896mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2483.894mil|Location2.X=2499.896mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True">Width Constraint: Track (1490.394mil,1305mil)(1490.394mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2603.697mil|Location2.X=2621.387mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2603.697mil|Location2.X=2621.387mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True">Width Constraint: Track (1490.394mil,1305mil)(1730mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=2099.76mil|Location2.Y=2113.165mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=2099.76mil|Location2.Y=2113.165mil|Absolute=True">Width Constraint: Track (1730mil,1067.52mil)(1730mil,1145mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=2197.831mil|Location2.Y=2211.236mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=2197.831mil|Location2.Y=2211.236mil|Absolute=True">Width Constraint: Track (1730mil,1145mil)(1730mil,1263.661mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2926.886mil|Location2.X=2944.576mil|Location1.Y=1115.98mil|Location2.Y=1128.98mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2926.886mil|Location2.X=2944.576mil|Location1.Y=1115.98mil|Location2.Y=1128.98mil|Absolute=True">Width Constraint: Track (1730mil,122.48mil)(2136.772mil,122.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2745.193mil|Location2.X=2762.883mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2745.193mil|Location2.X=2762.883mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True">Width Constraint: Track (1730mil,1305mil)(1773.386mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=1327.5mil|Location2.Y=1340.905mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=1327.5mil|Location2.Y=1340.905mil|Absolute=True">Width Constraint: Track (1730mil,307.52mil)(1730mil,360.481mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=1380.461mil|Location2.Y=1393.866mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2723.5mil|Location2.X=2736.5mil|Location1.Y=1380.461mil|Location2.Y=1393.866mil|Absolute=True">Width Constraint: Track (1730mil,360.481mil)(1730mil,413.442mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2799.319mil|Location2.X=2817.009mil|Location1.Y=1450.248mil|Location2.Y=1463.248mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2799.319mil|Location2.X=2817.009mil|Location1.Y=1450.248mil|Location2.Y=1463.248mil|Absolute=True">Width Constraint: Track (1730mil,456.748mil)(1881.637mil,456.748mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2738.264mil|Location2.X=2755.954mil|Location1.Y=1875.98mil|Location2.Y=1888.98mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2738.264mil|Location2.X=2755.954mil|Location1.Y=1875.98mil|Location2.Y=1888.98mil|Absolute=True">Width Constraint: Track (1730mil,882.48mil)(1759.527mil,882.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2846.768mil|Location2.X=2862.868mil|Location1.Y=1782.24mil|Location2.Y=1795.24mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2846.768mil|Location2.X=2862.868mil|Location1.Y=1782.24mil|Location2.Y=1795.24mil|Absolute=True">Width Constraint: Track (1759.527mil,882.48mil)(1947.008mil,695mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2957.811mil|Location2.X=2973.912mil|Location1.Y=2107.575mil|Location2.Y=2120.575mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2957.811mil|Location2.X=2973.912mil|Location1.Y=2107.575mil|Location2.Y=2120.575mil|Absolute=True">Width Constraint: Track (1773.386mil,1305mil)(2155.236mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2964.437mil|Location2.X=2980.538mil|Location1.Y=1360.949mil|Location2.Y=1373.949mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2964.437mil|Location2.X=2980.538mil|Location1.Y=1360.949mil|Location2.Y=1373.949mil|Absolute=True">Width Constraint: Track (1881.637mil,456.748mil)(2060.236mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2987.004mil|Location2.X=3004.694mil|Location1.Y=1688.5mil|Location2.Y=1701.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2987.004mil|Location2.X=3004.694mil|Location1.Y=1688.5mil|Location2.Y=1701.5mil|Absolute=True">Width Constraint: Track (1947.008mil,695mil)(2040mil,695mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3093.244mil|Location2.X=3109.246mil|Location1.Y=1748.244mil|Location2.Y=1761.244mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3093.244mil|Location2.X=3109.246mil|Location1.Y=1748.244mil|Location2.Y=1761.244mil|Absolute=True">Width Constraint: Track (2040mil,695mil)(2159.488mil,814.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3061.118mil|Location2.X=3078.808mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3061.118mil|Location2.X=3078.808mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True">Width Constraint: Track (2060.236mil,278.15mil)(2075mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3075.882mil|Location2.X=3093.572mil|Location1.Y=1162.988mil|Location2.Y=1175.988mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3075.882mil|Location2.X=3093.572mil|Location1.Y=1162.988mil|Location2.Y=1175.988mil|Absolute=True">Width Constraint: Track (2075mil,169.488mil)(2089.764mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3133.5mil|Location2.X=3151.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3133.5mil|Location2.X=3151.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True">Width Constraint: Track (2075mil,278.15mil)(2205mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3106.768mil|Location2.X=3122.869mil|Location1.Y=1139.484mil|Location2.Y=1152.484mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3106.768mil|Location2.X=3122.869mil|Location1.Y=1139.484mil|Location2.Y=1152.484mil|Absolute=True">Width Constraint: Track (2089.764mil,169.488mil)(2136.772mil,122.48mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3150.185mil|Location2.X=3166.286mil|Location1.Y=1096.067mil|Location2.Y=1109.067mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3150.185mil|Location2.X=3166.286mil|Location1.Y=1096.067mil|Location2.Y=1109.067mil|Absolute=True">Width Constraint: Track (2136.772mil,122.48mil)(2176.598mil,82.654mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3156.118mil|Location2.X=3173.808mil|Location1.Y=1916.649mil|Location2.Y=1929.649mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3156.118mil|Location2.X=3173.808mil|Location1.Y=1916.649mil|Location2.Y=1929.649mil|Absolute=True">Width Constraint: Track (2155.236mil,923.149mil)(2170mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3235.744mil|Location2.X=3253.434mil|Location1.Y=1807.988mil|Location2.Y=1820.988mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3235.744mil|Location2.X=3253.434mil|Location1.Y=1807.988mil|Location2.Y=1820.988mil|Absolute=True">Width Constraint: Track (2159.488mil,814.488mil)(2325mil,814.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3241mil|Location2.X=3258.69mil|Location1.Y=1916.649mil|Location2.Y=1929.649mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3241mil|Location2.X=3258.69mil|Location1.Y=1916.649mil|Location2.Y=1929.649mil|Absolute=True">Width Constraint: Track (2170mil,923.149mil)(2325mil,923.149mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3177.972mil|Location2.X=3195.662mil|Location1.Y=1076.154mil|Location2.Y=1089.154mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3177.972mil|Location2.X=3195.662mil|Location1.Y=1076.154mil|Location2.Y=1089.154mil|Absolute=True">Width Constraint: Track (2176.598mil,82.654mil)(2192.346mil,82.654mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3189.673mil|Location2.X=3205.774mil|Location1.Y=1072.327mil|Location2.Y=1085.327mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3189.673mil|Location2.X=3205.774mil|Location1.Y=1072.327mil|Location2.Y=1085.327mil|Absolute=True">Width Constraint: Track (2192.346mil,82.654mil)(2200mil,75mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3196mil|Location2.X=3212.002mil|Location1.Y=1071mil|Location2.Y=1084mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3196mil|Location2.X=3212.002mil|Location1.Y=1071mil|Location2.Y=1084mil|Absolute=True">Width Constraint: Track (2200mil,75mil)(2205mil,80mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3263.5mil|Location2.X=3281.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3263.5mil|Location2.X=3281.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True">Width Constraint: Track (2205mil,278.15mil)(2335mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3208.874mil|Location2.X=3226.564mil|Location1.Y=1068.5mil|Location2.Y=1081.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3208.874mil|Location2.X=3226.564mil|Location1.Y=1068.5mil|Location2.Y=1081.5mil|Absolute=True">Width Constraint: Track (2205mil,75mil)(2225.748mil,75mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3198.5mil|Location2.X=3211.5mil|Location1.Y=1118.244mil|Location2.Y=1131.649mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3198.5mil|Location2.X=3211.5mil|Location1.Y=1118.244mil|Location2.Y=1131.649mil|Absolute=True">Width Constraint: Track (2205mil,80mil)(2205mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3266.492mil|Location2.X=3282.494mil|Location1.Y=1115.744mil|Location2.Y=1128.744mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3266.492mil|Location2.X=3282.494mil|Location1.Y=1115.744mil|Location2.Y=1128.744mil|Absolute=True">Width Constraint: Track (2225.748mil,75mil)(2320.236mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3321.118mil|Location2.X=3338.808mil|Location1.Y=1162.988mil|Location2.Y=1175.988mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3321.118mil|Location2.X=3338.808mil|Location1.Y=1162.988mil|Location2.Y=1175.988mil|Absolute=True">Width Constraint: Track (2320.236mil,169.488mil)(2335mil,169.488mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3318.5mil|Location2.X=3334.502mil|Location1.Y=1916.65mil|Location2.Y=1929.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3318.5mil|Location2.X=3334.502mil|Location1.Y=1916.65mil|Location2.Y=1929.65mil|Absolute=True">Width Constraint: Track (2325mil,923.149mil)(2325mil,923.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3443.5mil|Location2.X=3461.19mil|Location1.Y=1916.65mil|Location2.Y=1929.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3443.5mil|Location2.X=3461.19mil|Location1.Y=1916.65mil|Location2.Y=1929.65mil|Absolute=True">Width Constraint: Track (2325mil,923.15mil)(2575mil,923.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3448.5mil|Location2.X=3466.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3448.5mil|Location2.X=3466.19mil|Location1.Y=1271.65mil|Location2.Y=1284.65mil|Absolute=True">Width Constraint: Track (2335mil,278.15mil)(2575mil,278.15mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1420.232mil|Location2.X=1437.922mil|Location1.Y=1188.382mil|Location2.Y=1201.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1420.232mil|Location2.X=1437.922mil|Location1.Y=1188.382mil|Location2.Y=1201.382mil|Absolute=True">Width Constraint: Track (410mil,194.882mil)(443.464mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1444.504mil|Location2.X=1460.605mil|Location1.Y=1180.842mil|Location2.Y=1193.842mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1444.504mil|Location2.X=1460.605mil|Location1.Y=1180.842mil|Location2.Y=1193.842mil|Absolute=True">Width Constraint: Track (443.464mil,194.882mil)(458.543mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.043mil|Location2.X=1465.043mil|Location1.Y=1156.63mil|Location2.Y=1170.035mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.043mil|Location2.X=1465.043mil|Location1.Y=1156.63mil|Location2.Y=1170.035mil|Absolute=True">Width Constraint: Track (458.543mil,146.457mil)(458.543mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1475.272mil|Location2.X=1491.372mil|Location1.Y=1116.728mil|Location2.Y=1129.728mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1475.272mil|Location2.X=1491.372mil|Location1.Y=1116.728mil|Location2.Y=1129.728mil|Absolute=True">Width Constraint: Track (458.543mil,146.457mil)(505mil,100mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1516.728mil|Location2.X=1532.73mil|Location1.Y=1111.728mil|Location2.Y=1124.728mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1516.728mil|Location2.X=1532.73mil|Location1.Y=1111.728mil|Location2.Y=1124.728mil|Absolute=True">Width Constraint: Track (505mil,100mil)(541.457mil,136.457mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1503.5mil|Location2.X=1516.5mil|Location1.Y=2215.941mil|Location2.Y=2229.346mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1503.5mil|Location2.X=1516.5mil|Location1.Y=2215.941mil|Location2.Y=2229.346mil|Absolute=True">Width Constraint: Track (510mil,1205mil)(510mil,1239.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1538.929mil|Location2.X=1555.03mil|Location1.Y=2163.071mil|Location2.Y=2176.071mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1538.929mil|Location2.X=1555.03mil|Location1.Y=2163.071mil|Location2.Y=2176.071mil|Absolute=True">Width Constraint: Track (510mil,1205mil)(580.858mil,1134.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1534.957mil|Location2.X=1547.957mil|Location1.Y=1151.63mil|Location2.Y=1165.035mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1534.957mil|Location2.X=1547.957mil|Location1.Y=1151.63mil|Location2.Y=1165.035mil|Absolute=True">Width Constraint: Track (541.457mil,136.457mil)(541.457mil,179.803mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1542.496mil|Location2.X=1558.498mil|Location1.Y=1180.842mil|Location2.Y=1193.842mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1542.496mil|Location2.X=1558.498mil|Location1.Y=1180.842mil|Location2.Y=1193.842mil|Absolute=True">Width Constraint: Track (541.457mil,179.803mil)(556.535mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1566.768mil|Location2.X=1584.458mil|Location1.Y=1188.382mil|Location2.Y=1201.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1566.768mil|Location2.X=1584.458mil|Location1.Y=1188.382mil|Location2.Y=1201.382mil|Absolute=True">Width Constraint: Track (556.535mil,194.882mil)(590mil,194.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1578.5mil|Location2.X=1596.19mil|Location1.Y=2127.642mil|Location2.Y=2140.642mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1578.5mil|Location2.X=1596.19mil|Location1.Y=2127.642mil|Location2.Y=2140.642mil|Absolute=True">Width Constraint: Track (580.858mil,1134.142mil)(589.142mil,1134.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1620.902mil|Location2.X=1636.903mil|Location1.Y=2165.902mil|Location2.Y=2178.902mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1620.902mil|Location2.X=1636.903mil|Location1.Y=2165.902mil|Location2.Y=2178.902mil|Absolute=True">Width Constraint: Track (589.142mil,1134.142mil)(665.661mil,1210.661mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1600.232mil|Location2.X=1617.922mil|Location1.Y=1298.618mil|Location2.Y=1311.618mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1600.232mil|Location2.X=1617.922mil|Location1.Y=1298.618mil|Location2.Y=1311.618mil|Absolute=True">Width Constraint: Track (590mil,305.118mil)(623.465mil,305.118mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1659.161mil|Location2.X=1672.161mil|Location1.Y=2211.602mil|Location2.Y=2225.007mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1659.161mil|Location2.X=1672.161mil|Location1.Y=2211.602mil|Location2.Y=2225.007mil|Absolute=True">Width Constraint: Track (665.661mil,1210.661mil)(665.661mil,1225.543mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1666.331mil|Location2.X=1682.332mil|Location1.Y=2226.212mil|Location2.Y=2239.212mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1666.331mil|Location2.X=1682.332mil|Location1.Y=2226.212mil|Location2.Y=2239.212mil|Absolute=True">Width Constraint: Track (665.661mil,1225.543mil)(680mil,1239.882mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1753.271mil|Location2.X=1769.372mil|Location1.Y=1293.729mil|Location2.Y=1306.729mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1753.271mil|Location2.X=1769.372mil|Location1.Y=1293.729mil|Location2.Y=1306.729mil|Absolute=True">Width Constraint: Track (745mil,315mil)(774.542mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1803.201mil|Location2.X=1820.891mil|Location1.Y=1278.958mil|Location2.Y=1291.958mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1803.201mil|Location2.X=1820.891mil|Location1.Y=1278.958mil|Location2.Y=1291.958mil|Absolute=True">Width Constraint: Track (774.542mil,285.458mil)(844.86mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1773.5mil|Location2.X=1786.5mil|Location1.Y=1188.828mil|Location2.Y=1202.233mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1773.5mil|Location2.X=1786.5mil|Location1.Y=1188.828mil|Location2.Y=1202.233mil|Absolute=True">Width Constraint: Track (780mil,180mil)(780mil,210.655mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1781mil|Location2.X=1797.101mil|Location1.Y=1166mil|Location2.Y=1179mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1781mil|Location2.X=1797.101mil|Location1.Y=1166mil|Location2.Y=1179mil|Absolute=True">Width Constraint: Track (780mil,180mil)(795mil,165mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1819.418mil|Location2.X=1837.108mil|Location1.Y=1158.5mil|Location2.Y=1171.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1819.418mil|Location2.X=1837.108mil|Location1.Y=1158.5mil|Location2.Y=1171.5mil|Absolute=True">Width Constraint: Track (795mil,165mil)(856.836mil,165mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1823.5mil|Location2.X=1836.5mil|Location1.Y=2378.071mil|Location2.Y=2391.476mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1823.5mil|Location2.X=1836.5mil|Location1.Y=2378.071mil|Location2.Y=2391.476mil|Absolute=True">Width Constraint: Track (830mil,1330mil)(830mil,1439.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836mil|Location2.X=1852.101mil|Location1.Y=2311mil|Location2.Y=2324mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836mil|Location2.X=1852.101mil|Location1.Y=2311mil|Location2.Y=2324mil|Absolute=True">Width Constraint: Track (830mil,1330mil)(855mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1848.95mil|Location2.X=1864.952mil|Location1.Y=2458.092mil|Location2.Y=2471.092mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1848.95mil|Location2.X=1864.952mil|Location1.Y=2458.092mil|Location2.Y=2471.092mil|Absolute=True">Width Constraint: Track (830mil,1439.142mil)(880.9mil,1490.042mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1841.319mil|Location2.X=1857.321mil|Location1.Y=1207.114mil|Location2.Y=1220.114mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1841.319mil|Location2.X=1857.321mil|Location1.Y=1207.114mil|Location2.Y=1220.114mil|Absolute=True">Width Constraint: Track (844.86mil,210.655mil)(850.778mil,216.573mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1844.758mil|Location2.X=1862.448mil|Location1.Y=1241.557mil|Location2.Y=1254.557mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1844.758mil|Location2.X=1862.448mil|Location1.Y=1241.557mil|Location2.Y=1254.557mil|Absolute=True">Width Constraint: Track (844.86mil,248.057mil)(857.656mil,248.057mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1859.327mil|Location2.X=1875.428mil|Location1.Y=2244.799mil|Location2.Y=2257.799mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1859.327mil|Location2.X=1875.428mil|Location1.Y=2244.799mil|Location2.Y=2257.799mil|Absolute=True">Width Constraint: Track (849.528mil,1267.598mil)(882.126mil,1235mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1871.394mil|Location2.X=1889.084mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1871.394mil|Location2.X=1889.084mil|Location1.Y=2298.5mil|Location2.Y=2311.5mil|Absolute=True">Width Constraint: Track (855mil,1305mil)(900.787mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1865.188mil|Location2.X=1881.19mil|Location1.Y=1173.352mil|Location2.Y=1186.352mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1865.188mil|Location2.X=1881.19mil|Location1.Y=1173.352mil|Location2.Y=1186.352mil|Absolute=True">Width Constraint: Track (856.836mil,165mil)(886.541mil,194.705mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1854.561mil|Location2.X=1870.563mil|Location1.Y=1244.962mil|Location2.Y=1257.962mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1854.561mil|Location2.X=1870.563mil|Location1.Y=1244.962mil|Location2.Y=1257.962mil|Absolute=True">Width Constraint: Track (857.656mil,248.057mil)(864.467mil,254.868mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1860.83mil|Location2.X=1878.52mil|Location1.Y=1248.368mil|Location2.Y=1261.368mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1860.83mil|Location2.X=1878.52mil|Location1.Y=1248.368mil|Location2.Y=1261.368mil|Absolute=True">Width Constraint: Track (864.467mil,254.868mil)(870.192mil,254.868mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1863.758mil|Location2.X=1879.76mil|Location1.Y=1248.434mil|Location2.Y=1261.434mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1863.758mil|Location2.X=1879.76mil|Location1.Y=1248.434mil|Location2.Y=1261.434mil|Absolute=True">Width Constraint: Track (870.192mil,254.868mil)(870.325mil,255mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.618mil|Location2.X=1886.308mil|Location1.Y=1248.5mil|Location2.Y=1261.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.618mil|Location2.X=1886.308mil|Location1.Y=1248.5mil|Location2.Y=1261.5mil|Absolute=True">Width Constraint: Track (870.325mil,255mil)(879.911mil,255mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.34mil|Location2.X=1892.342mil|Location1.Y=1251.429mil|Location2.Y=1264.429mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.34mil|Location2.X=1892.342mil|Location1.Y=1251.429mil|Location2.Y=1264.429mil|Absolute=True">Width Constraint: Track (879.911mil,255mil)(885.769mil,260.858mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1965.563mil|Location2.X=1983.253mil|Location1.Y=2483.542mil|Location2.Y=2496.542mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1965.563mil|Location2.X=1983.253mil|Location1.Y=2483.542mil|Location2.Y=2496.542mil|Absolute=True">Width Constraint: Track (880.9mil,1490.042mil)(1063.226mil,1490.042mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1887.063mil|Location2.X=1904.753mil|Location1.Y=2228.5mil|Location2.Y=2241.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1887.063mil|Location2.X=1904.753mil|Location1.Y=2228.5mil|Location2.Y=2241.5mil|Absolute=True">Width Constraint: Track (882.126mil,1235mil)(905mil,1235mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1879.269mil|Location2.X=1892.269mil|Location1.Y=1353.884mil|Location2.Y=1367.29mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1879.269mil|Location2.X=1892.269mil|Location1.Y=1353.884mil|Location2.Y=1367.29mil|Absolute=True">Width Constraint: Track (885.769mil,260.858mil)(885.769mil,459.911mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1884.313mil|Location2.X=1900.315mil|Location1.Y=1458.456mil|Location2.Y=1471.456mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1884.313mil|Location2.X=1900.315mil|Location1.Y=1458.456mil|Location2.Y=1471.456mil|Absolute=True">Width Constraint: Track (885.769mil,459.911mil)(895.858mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1880.041mil|Location2.X=1893.041mil|Location1.Y=1196.623mil|Location2.Y=1210.028mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1880.041mil|Location2.X=1893.041mil|Location1.Y=1196.623mil|Location2.Y=1210.028mil|Absolute=True">Width Constraint: Track (886.541mil,194.705mil)(886.541mil,211.541mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1894.893mil|Location2.X=1910.895mil|Location1.Y=1219.893mil|Location2.Y=1232.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1894.893mil|Location2.X=1910.895mil|Location1.Y=1219.893mil|Location2.Y=1232.893mil|Absolute=True">Width Constraint: Track (886.541mil,211.541mil)(916.246mil,241.246mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2068.516mil|Location2.X=2086.206mil|Location1.Y=1463.5mil|Location2.Y=1476.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2068.516mil|Location2.X=2086.206mil|Location1.Y=1463.5mil|Location2.Y=1476.5mil|Absolute=True">Width Constraint: Track (895.858mil,470mil)(1254.173mil,470mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1893.894mil|Location2.X=1909.995mil|Location1.Y=2336.295mil|Location2.Y=2349.295mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1893.894mil|Location2.X=1909.995mil|Location1.Y=2336.295mil|Location2.Y=2349.295mil|Absolute=True">Width Constraint: Track (900mil,1343.189mil)(900.787mil,1342.402mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1893.5mil|Location2.X=1906.5mil|Location1.Y=2365.095mil|Location2.Y=2378.5mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1893.5mil|Location2.X=1906.5mil|Location1.Y=2365.095mil|Location2.Y=2378.5mil|Absolute=True">Width Constraint: Track (900mil,1343.189mil)(900mil,1400mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1930.094mil|Location2.X=1946.096mil|Location1.Y=2260.095mil|Location2.Y=2273.095mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1930.094mil|Location2.X=1946.096mil|Location1.Y=2260.095mil|Location2.Y=2273.095mil|Absolute=True">Width Constraint: Track (905mil,1235mil)(968.189mil,1298.189mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1919.86mil|Location2.X=1937.55mil|Location1.Y=1234.746mil|Location2.Y=1247.746mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1919.86mil|Location2.X=1937.55mil|Location1.Y=1234.746mil|Location2.Y=1247.746mil|Absolute=True">Width Constraint: Track (916.246mil,241.246mil)(936.475mil,241.246mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1933.38mil|Location2.X=1949.382mil|Location1.Y=1238.151mil|Location2.Y=1251.151mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1933.38mil|Location2.X=1949.382mil|Location1.Y=1238.151mil|Location2.Y=1251.151mil|Absolute=True">Width Constraint: Track (936.475mil,241.246mil)(943.286mil,248.057mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2099.207mil|Location2.X=2116.897mil|Location1.Y=1204.155mil|Location2.Y=1217.155mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2099.207mil|Location2.X=2116.897mil|Location1.Y=1204.155mil|Location2.Y=1217.155mil|Absolute=True">Width Constraint: Track (943.286mil,210.655mil)(1268.128mil,210.655mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1958.856mil|Location2.X=1976.546mil|Location1.Y=1278.958mil|Location2.Y=1291.958mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1958.856mil|Location2.X=1976.546mil|Location1.Y=1278.958mil|Location2.Y=1291.958mil|Absolute=True">Width Constraint: Track (943.286mil,285.458mil)(987.427mil,285.458mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1973.795mil|Location2.X=1991.485mil|Location1.Y=2291.689mil|Location2.Y=2304.689mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1973.795mil|Location2.X=1991.485mil|Location1.Y=2291.689mil|Location2.Y=2304.689mil|Absolute=True">Width Constraint: Track (968.189mil,1298.189mil)(992.402mil,1298.189mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2016.268mil|Location2.X=2032.27mil|Location1.Y=1314.3mil|Location2.Y=1327.3mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2016.268mil|Location2.X=2032.27mil|Location1.Y=1314.3mil|Location2.Y=1327.3mil|Absolute=True">Width Constraint: Track (987.427mil,285.458mil)(1058.11mil,356.142mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1989.307mil|Location2.X=2005.309mil|Location1.Y=2295.095mil|Location2.Y=2308.095mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1989.307mil|Location2.X=2005.309mil|Location1.Y=2295.095mil|Location2.Y=2308.095mil|Absolute=True">Width Constraint: Track (992.402mil,1298.189mil)(999.213mil,1305mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1999.11mil|Location2.X=2016.8mil|Location1.Y=2261.098mil|Location2.Y=2274.098mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1999.11mil|Location2.X=2016.8mil|Location1.Y=2261.098mil|Location2.Y=2274.098mil|Absolute=True">Width Constraint: Track (999.213mil,1267.598mil)(1012.008mil,1267.598mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.85mil|Location2.X=2065.54mil|Location1.Y=2335.902mil|Location2.Y=2348.902mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.85mil|Location2.X=2065.54mil|Location1.Y=2335.902mil|Location2.Y=2348.902mil|Absolute=True">Width Constraint: Track (999.213mil,1342.402mil)(1109.488mil,1342.402mil) on Top Layer Actual Width = 10mil, Target Width = 20mil</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDA2TK2BL15MV0DKOWZVL1CNFGDLISUS2C3VRDWTL1VHWR0XYODFCI"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1866.556mil|Location2.X=1877.806mil|Location1.Y=2318.076mil|Location2.Y=2329.326mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1866.556mil|Location2.X=1877.806mil|Location1.Y=2318.076mil|Location2.Y=2329.326mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Pad IC1-2(900.787mil,1305mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1866.556mil|Location2.X=1877.806mil|Location1.Y=2280.674mil|Location2.Y=2291.924mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1866.556mil|Location2.X=1877.806mil|Location1.Y=2280.674mil|Location2.Y=2291.924mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC1-2(900.787mil,1305mil) on Top Layer And Pad IC1-3(900.787mil,1267.598mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.981mil|Location2.X=1976.231mil|Location1.Y=2280.674mil|Location2.Y=2291.924mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.981mil|Location2.X=1976.231mil|Location1.Y=2280.674mil|Location2.Y=2291.924mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC1-4(999.213mil,1267.598mil) on Top Layer And Pad IC1-5(999.213mil,1305mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.981mil|Location2.X=1976.231mil|Location1.Y=2318.076mil|Location2.Y=2329.326mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.981mil|Location2.X=1976.231mil|Location1.Y=2318.076mil|Location2.Y=2329.326mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC1-5(999.213mil,1305mil) on Top Layer And Pad IC1-6(999.213mil,1342.402mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1810.629mil|Location2.X=1821.879mil|Location1.Y=1261.132mil|Location2.Y=1272.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1810.629mil|Location2.X=1821.879mil|Location1.Y=1261.132mil|Location2.Y=1272.382mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Pad IC2-2(844.86mil,248.057mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1810.629mil|Location2.X=1821.879mil|Location1.Y=1223.731mil|Location2.Y=1234.981mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1810.629mil|Location2.X=1821.879mil|Location1.Y=1223.731mil|Location2.Y=1234.981mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC2-2(844.86mil,248.057mil) on Top Layer And Pad IC2-3(844.86mil,210.655mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1909.054mil|Location2.X=1920.304mil|Location1.Y=1223.731mil|Location2.Y=1234.981mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1909.054mil|Location2.X=1920.304mil|Location1.Y=1223.731mil|Location2.Y=1234.981mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC2-4(943.286mil,210.655mil) on Top Layer And Pad IC2-5(943.286mil,248.057mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1909.054mil|Location2.X=1920.304mil|Location1.Y=1261.132mil|Location2.Y=1272.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1909.054mil|Location2.X=1920.304mil|Location1.Y=1261.132mil|Location2.Y=1272.382mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (5.78mil &lt; 10mil) Between Pad IC2-5(943.286mil,248.057mil) on Top Layer And Pad IC2-6(943.286mil,285.458mil) on Top Layer [Top Solder] Mask Sliver [5.78mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2708.564mil|Location2.X=2719.814mil|Location1.Y=2278.706mil|Location2.Y=2289.956mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2708.564mil|Location2.X=2719.814mil|Location1.Y=2278.706mil|Location2.Y=2289.956mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (9.717mil &lt; 10mil) Between Pad R1-1(1730mil,1305mil) on Top Layer And Pad R1-2(1730mil,1263.661mil) on Top Layer [Top Solder] Mask Sliver [9.717mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2708.564mil|Location2.X=2719.814mil|Location1.Y=1429.47mil|Location2.Y=1440.72mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2708.564mil|Location2.X=2719.814mil|Location1.Y=1429.47mil|Location2.Y=1440.72mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (7.748mil &lt; 10mil) Between Pad R3-1(1730mil,456.748mil) on Top Layer And Pad R3-2(1730mil,413.442mil) on Top Layer [Top Solder] Mask Sliver [7.748mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDYHKXAWRMCBIAGWJKWRQIGTMU4LWXUCEAMKEYJIG2ZTOL0UYEVZJI"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1870.556mil|Location2.X=1881.806mil|Location1.Y=2353.509mil|Location2.Y=2364.759mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1870.556mil|Location2.X=1881.806mil|Location1.Y=2353.509mil|Location2.Y=2364.759mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Track (876.181mil,1367.992mil)(925.394mil,1367.992mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2324.966mil|Location2.Y=2336.216mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2324.966mil|Location2.Y=2336.216mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-1(900.787mil,1342.402mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2287.564mil|Location2.Y=2298.814mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2287.564mil|Location2.Y=2298.814mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-2(900.787mil,1305mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2250.162mil|Location2.Y=2261.412mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1924.69mil|Location2.X=1935.94mil|Location1.Y=2250.162mil|Location2.Y=2261.412mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-3(900.787mil,1267.598mil) on Top Layer And Track (939.173mil,1247.913mil)(939.173mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2250.162mil|Location2.Y=2261.412mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2250.162mil|Location2.Y=2261.412mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-4(999.213mil,1267.598mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2287.564mil|Location2.Y=2298.814mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2287.564mil|Location2.Y=2298.814mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-5(999.213mil,1305mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2324.966mil|Location2.Y=2336.216mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1964.06mil|Location2.X=1975.31mil|Location1.Y=2324.966mil|Location2.Y=2336.216mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC1-6(999.213mil,1342.402mil) on Top Layer And Track (960.827mil,1247.913mil)(960.827mil,1362.087mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1814.629mil|Location2.X=1825.879mil|Location1.Y=1296.565mil|Location2.Y=1307.815mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1814.629mil|Location2.X=1825.879mil|Location1.Y=1296.565mil|Location2.Y=1307.815mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Track (820.254mil,311.049mil)(869.467mil,311.049mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1268.022mil|Location2.Y=1279.272mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1268.022mil|Location2.Y=1279.272mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-1(844.86mil,285.458mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1230.621mil|Location2.Y=1241.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1230.621mil|Location2.Y=1241.871mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-2(844.86mil,248.057mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1193.219mil|Location2.Y=1204.469mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1868.763mil|Location2.X=1880.013mil|Location1.Y=1193.219mil|Location2.Y=1204.469mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-3(844.86mil,210.655mil) on Top Layer And Track (883.246mil,190.97mil)(883.246mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1193.219mil|Location2.Y=1204.469mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1193.219mil|Location2.Y=1204.469mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-4(943.286mil,210.655mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1230.621mil|Location2.Y=1241.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1230.621mil|Location2.Y=1241.871mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-5(943.286mil,248.057mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1268.022mil|Location2.Y=1279.272mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1908.133mil|Location2.X=1919.383mil|Location1.Y=1268.022mil|Location2.Y=1279.272mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad IC2-6(943.286mil,285.458mil) on Top Layer And Track (904.9mil,190.97mil)(904.9mil,305.143mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2717.826mil|Location2.X=2725.492mil|Location1.Y=1395.829mil|Location2.Y=1403.495mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\Public\Documents\Altium\NewConverter\PowerBuckPCB\DoubleBuck.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2717.826mil|Location2.X=2725.492mil|Location1.Y=1395.829mil|Location2.Y=1403.495mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 10mil) Between Pad R3-2(1730mil,413.442mil) on Top Layer And Text "R4" (1666mil,362mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>
