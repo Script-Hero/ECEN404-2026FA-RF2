@@ -1,7 +1,0 @@
-Removed Pin From Net: NetName=NetBuckSWITCH_4 Pin=Jout-1
-Removed Pin From Net: NetName=GND Pin=Jout-2
-Add Pin To Net: Unknown Pin: Pin Crect-1
-Add Pin To Net: Unknown Pin: Pin Crect-2
-Added Pin To Net: NetName=GND Pin=Jout-1
-Added Pin To Net: NetName=NetBuckSWITCH_4 Pin=Jout-2
-Add Class Member: Failed to add class member : Component Crect Capacitor

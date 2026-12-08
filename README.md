@@ -13,7 +13,7 @@ Sponsor: Roman Venegas (MTT-S TAMU). TA: Wenzhe Xu.
 
 ## Start here
 
-- **Final report:** [report/ECEN404_Final_Report_RF2.pdf](report/ECEN404_Final_Report_RF2.pdf) ([DOCX](report/ECEN404_Final_Report_RF2.docx))
+- **Final report:** [Final Report Team RF2.pdf](<Final Report Team RF2.pdf>)
 - **Final presentation:** [presentations/final/final404.pdf](presentations/final/final404.pdf)
 - **Showcase video:** [videos/showcase_final.mp4](videos/showcase_final.mp4)
 - **Evidence behind each validation ID:** [Evidence index](#evidence-index) below (report Appendix A)
@@ -22,20 +22,20 @@ Sponsor: Roman Venegas (MTT-S TAMU). TA: Wenzhe Xu.
 
 ```
 README.md
-report/            final report (PDF, DOCX)
+Final Report Team RF2.pdf
 presentations/
   final/           final404 (.pptx + .pdf)
   status_updates/  SU1 … SU5 (.pptx + .pdf)
-  showcase/        showcase_slides (.pptx + .pdf), video_script.md
+  showcase/        showcase_slides (.pptx + .pdf)
   technical/       software deep-dive decks (.pptx + .pdf)
 videos/            showcase_final.mp4, sniffed_drone_video.mp4, demos/
 photos/            project photos
-hardware/          receiver board (KiCad), splitter Gerbers, ECEN 403 RF board (Altium); antenna and power files pending (see hardware/README.md)
+hardware/          receiver board (KiCad), splitter Gerbers, power boards and ECEN 403 RF board (Altium), antenna mount and radio housing (STL, DXF)
 firmware/          ESP32 firmware: console, emulator, sniffers, link test (report Appendix B)
 console/           desktop app (Electron + React + TypeScript)
 tools/             Python decoders, sniffers, bench suite, generators
 captures/          raw evidence as recorded; sessions/ holds the desktop app's .dcap recordings
-docs/              KNOWLEDGE.md, protocol notes, design/ specs and plans, drone manual, deck generators
+docs/              KNOWLEDGE.md, protocol notes, design/ specs, drone manual
 media/             drone_frame.jpg (test fixture for tools/test_jpegpatch.py)
 ```
 
@@ -86,8 +86,8 @@ Decks the report cites are named by the key the report uses (`final404`, `SU1`�
 
 Other decks keep their own names:
 
-- [presentations/showcase/](presentations/showcase/): virtual showcase slides and the narration script ([video_script.md](presentations/showcase/video_script.md)).
-- [presentations/technical/](presentations/technical/): software deep dives. `drone_capstone_presentation` (the drone's Wi-Fi link), `drone_status_update`, `drone_discovery_protocol` (passive discovery from video packets), `drone_remote_radio` (the remote's XN297 link), `drone_decoding_detail` (how each protocol field was worked out) and `luke_rf_simulation_results` (amplifier chain and splitter simulations). Generators for four of them are in [docs/deck_src/](docs/deck_src/).
+- [presentations/showcase/](presentations/showcase/): virtual showcase slides.
+- [presentations/technical/](presentations/technical/): software deep dives. `drone_capstone_presentation` (the drone's Wi-Fi link), `drone_status_update`, `drone_discovery_protocol` (passive discovery from video packets), `drone_remote_radio` (the remote's XN297 link), `drone_decoding_detail` (how each protocol field was worked out) and `luke_rf_simulation_results` (amplifier chain and splitter simulations).
 
 ## Videos
 
@@ -144,4 +144,4 @@ Flying the drone from a laptop (join its Wi-Fi `WE FONE FPV-…` first): `.venv/
 - **The vendor phone apps** (APKs and decompiled sources) are the vendor's copyrighted code. They are `com.vison.macrochip.wffpvv2` ("WF FPV V2" 1.1.7, the app whose protocol the project decoded) and `com.lwcx.wffpv2` ("WF FPV" 2.5, an older app for the same flight controller). Paths under `apk/` and `decompiled/` in KNOWLEDGE.md refer to that local material; §7 lists where each file came from.
 - **`captures/phone/`**, a PCAPdroid VPN capture of personal phone traffic with no drone data. KNOWLEDGE.md §7 still lists it.
 - **ECEN 403 working material** (semester 1 documents and decks).
-- **Simulation projects and measurement sweeps** (Ansys, ADS, MATLAB, LTspice, WEBENCH, VNA exports). The report shows their results. PCB and CAD files from the other subsystems still have to come from their owners; [hardware/README.md](hardware/README.md) lists what is missing.
+- **Simulation projects and measurement sweeps** (Ansys, ADS, MATLAB, LTspice, WEBENCH, VNA exports). The report shows their results. A few hardware files are still missing; [hardware/README.md](hardware/README.md) lists them.

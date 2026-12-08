@@ -30,6 +30,17 @@ npm run make      # build installers (zip / squirrel / deb)
 Plug in the ESP32 and click **Connect ESP32**; the app auto-selects the board by its
 USB id (CP2102 `10c4:ea60`, CH340 `1a86:7523`).
 
+## Flash the firmware
+
+ESP32 devkit: `cd firmware/drone_console && pio run -t upload`.
+
+Console PCB (two ESP32s: U3 scans, U2 locks), one chip at a time with an external FTDI:
+
+1. FTDI on **J3**, hold **SW2**, power-cycle, then
+   `cd firmware/drone_console && pio run -e pcb_scan -t upload`.
+2. FTDI on **J2**, hold **SW1**, power-cycle, then `pio run -e pcb_lock -t upload`.
+   Power-cycle again without SW1. The FTDI stays on J2 for use with the app.
+
 ## Offline, no drone
 
 `npm test` and replay need no hardware. Build a replay from real captures:

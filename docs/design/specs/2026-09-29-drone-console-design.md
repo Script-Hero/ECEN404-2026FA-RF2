@@ -1,6 +1,6 @@
 # Drone Radio Console: design spec (2026-09-29, revised 2026-09-30: receive-only)
 
-Status: revised design, awaiting review. Implementation plan: `docs/design/plans/2026-09-29-drone-console.md`.
+Status: revised design, awaiting review.
 
 ## Context
 
@@ -90,5 +90,5 @@ Main process: USB auto-select (`select-serial-port` handler matching `10c4:ea60`
 - `cd console && npx vitest run`: decoders match the golden vectors from real captures, and the COBS vectors match the firmware.
 - Existing `tools` tests still pass (`.venv/bin/python -m unittest discover -s tools -p "test_*.py"`).
 - Offline end-to-end: open replay of a converted capture. Video, Wi-Fi and nRF panes populate.
-- Live, offline-friendly checklist (the user can't be online during drone tests): `docs/console_trip.md` + firmware self-test. (1) Plug in → auto-connect, `HELLO`. (2) Fly with the phone app → the console locks, shows video, and decodes the phone's control/status packets. (3) Fly with the physical remote → nRF packets decoded, hops followed (>250 p/s), sticks/buttons read out. Confirm the firmware exposes no transmit path (no STA join, no nRF TX) by code review and by watching that the drone's behaviour is identical whether the console is plugged in or not.
+- Live, offline-friendly checklist (the user can't be online during drone tests) + firmware self-test. (1) Plug in → auto-connect, `HELLO`. (2) Fly with the phone app → the console locks, shows video, and decodes the phone's control/status packets. (3) Fly with the physical remote → nRF packets decoded, hops followed (>250 p/s), sticks/buttons read out. Confirm the firmware exposes no transmit path (no STA join, no nRF TX) by code review and by watching that the drone's behaviour is identical whether the console is plugged in or not.
 - Windows check: packaged zip on a Windows machine with the CP210x driver.

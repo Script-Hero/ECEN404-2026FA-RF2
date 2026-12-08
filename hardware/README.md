@@ -10,10 +10,13 @@ Design files for the physical subsystems: PCB and CAD only. Each folder holds th
 | `console_pcb/gerbers/` | Luke Bollenbacher | Gerbers and Excellon drill files plotted from this layout on 2026-09-17 (2 layers, `.gbrjob` included) |
 | `rf_splitter/gerbers/` | Luke Bollenbacher | Wilkinson splitter v2 on 60 mil (1.524 mm) RO4350B, exported from ADS: conductor layers `cond.gbr` / `cond2.gbr`, drill `cond_cond2.drl`, `mask_top.gbr` / `mask_bot.gbr`, `outline.gbr` |
 | `rf_403/` | Luke Bollenbacher | ECEN 403 transmit-chain board (superseded): Altium project `RFII_PCB.PrjPcb` with schematic `SKT1.SchDoc`, symbol library `NRF.SchLib` and layout `PCB1.PcbDoc`. The project also lists `NRF.PcbLib`, `SMA132384.SchLib`/`.PcbLib` and `RFII_PCB.BomDoc`, which weren't provided. Footprints and 3D models are embedded in the `.PcbDoc`, so the board still opens. |
+| `antenna/` | Luisa Garza Valdes | 3D-printed horn mount (saddle clamp, adjustable tilt cradle, pole clamps) and radio housing: parametric Python sources, STL in mm, AutoCAD DXF solids, renders, print list and hardware list |
+| `ACDCConverterNew/` | Joseph Stefanski | AC/DC charging board: Altium project, schematic, layout, Gerbers and drill files |
+| `PowerBuckPCB/` | Joseph Stefanski | Twin-rail 3.3 V / 5 V buck board: Altium project, schematic, layout; Gerbers and drill file in `Project Outputs for PowerBuckPCB/` |
 
 ## Still needed from the subsystem owners
 
 | Folder | Owner | Files |
 |---|---|---|
-| `antenna/` | Luisa Garza Valdes | Horn panel outlines (`.dwg`/`.dxf`), WR-340 flange, tripod (10 parts), horn tilter and radio housing; native + STEP/STL |
-| `power/` | Joseph Stefanski | AC/DC charging board and twin-rail buck board (native project, Gerbers, schematic PDF, BOM); ECEN 403 Altium power board |
+| `antenna/` | Luisa Garza Valdes | Horn panel outlines (`.dwg`/`.dxf`) and the 3D-printed WR-340 flange |
+| `ACDCConverterNew/`, `PowerBuckPCB/` | Joseph Stefanski | Schematic PDFs and BOMs; ECEN 403 Altium power board |

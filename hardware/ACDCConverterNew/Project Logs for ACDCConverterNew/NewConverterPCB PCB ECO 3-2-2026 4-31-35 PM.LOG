@@ -1,5 +1,0 @@
-Removed Pin From Net: NetName=Ground Pin=JoB-1
-Removed Pin From Net: NetName=Vout Pin=JoB-2
-Add Pin To Net: Unknown Pin: Pin Crect-1
-Added Pin To Net: NetName=Vout Pin=JoB-1
-Added Pin To Net: NetName=Ground Pin=JoB-2
