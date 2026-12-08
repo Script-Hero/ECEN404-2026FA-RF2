@@ -35,7 +35,7 @@ firmware/          ESP32 firmware: console, emulator, sniffers, link test (repor
 console/           desktop app (Electron + React + TypeScript)
 tools/             Python decoders, sniffers, bench suite, generators
 captures/          raw evidence as recorded; sessions/ holds the desktop app's .dcap recordings
-docs/              KNOWLEDGE.md, protocol notes, design/ specs, drone manual
+docs/              KNOWLEDGE.md, protocol notes, drone manual
 media/             drone_frame.jpg (test fixture for tools/test_jpegpatch.py)
 ```
 
@@ -94,7 +94,7 @@ Other decks keep their own names:
 All MP4 (H.264), each under 50 MB.
 
 - [videos/showcase_final.mp4](videos/showcase_final.mp4): the virtual showcase video (final cut).
-- [videos/demos/](videos/demos/): screen recordings of the console. `01-wifi-detection`, `02-two-wifi-sources-bench`, `03-two-remote-links`, plus the three showcase scenarios (detection with no setup, reading the pilot's sticks, more than one drone) in `scenario-cuts/`, `scenario-native/` and `scenario-native-lab/`.
+- [videos/demos/](videos/demos/): screen recordings of the console. `01-wifi-detection`, `02-two-wifi-sources-bench` and `03-two-remote-links`.
 - [videos/sniffed_drone_video.mp4](videos/sniffed_drone_video.mp4): the drone's video stream decoded from [`captures/drone_stream/`](captures/drone_stream/).
 
 ## Quick start
@@ -131,7 +131,7 @@ Flying the drone from a laptop (join its Wi-Fi `WE FONE FPV-…` first): `.venv/
 
 - **Receive-only console.** One ESP32 firmware ([`firmware/drone_console/`](firmware/drone_console/)) and one desktop app ([`console/`](console/), Electron + React + TypeScript). The ESP32 sniffs Wi-Fi (video lock and overheard UDP) and receives the remote's nRF link (hop following, on-chip XN297 decode), and forwards everything over one COBS/CRC serial protocol ([`docs/console_protocol.md`](docs/console_protocol.md)). The app shows video, the observed drone and pilot state, and hex plus decoded Wi-Fi/nRF packets. It never transmits: Wi-Fi runs in `WIFI_MODE_NULL` + promiscuous mode and the nRF24 only in `PRIM_RX`. The TypeScript decoders are ports of the Python tools, held to them by golden vectors from real captures ([`tools/gen_console_vectors.py`](tools/gen_console_vectors.py)).
 - **Console PCB bench-tested (2026-10-08).** The custom board ([`hardware/console_pcb/`](hardware/console_pcb/), ESP32-WROOM-32UE U2, external FTDI on J2, external 3.3 V on J2 pin 4) runs `drone_console` and passes all 15 Wi-Fi/link tests of [`tools/pcb_rx_test.py`](tools/pcb_rx_test.py) against [`firmware/drone_emulator`](firmware/drone_emulator/), which replays captured video, status UDP and XN297 remote/drone frames. The 6 nRF tests skip until an nRF24 is fitted in J1 (mounted mirrored, see KNOWLEDGE §5 item 9).
-- **Two-ESP32 scan + lock (2026-11-05; on the PCB 2026-12-02).** U3 (`pcb_scan` env) scans channels 1–13 for every drone streaming video and reports to U2 over IO33 (UART, 1 Mbaud). U2 (`pcb_lock`) locks onto the drone picked in the app's source table, and the app shows it lost/resumed without switching on its own. On 2026-12-02 both drones were detected and selecting one worked. Spec and plan: [`docs/design/`](docs/design/).
+- **Two-ESP32 scan + lock (2026-11-05; on the PCB 2026-12-02).** U3 (`pcb_scan` env) scans channels 1–13 for every drone streaming video and reports to U2 over IO33 (UART, 1 Mbaud). U2 (`pcb_lock`) locks onto the drone picked in the app's source table, and the app shows it lost/resumed without switching on its own. On 2026-12-02 both drones were detected and selecting one worked.
 - **Two drones, two remotes (2026-12-02).** The console finds both WF22 remotes over nRF (by hop cycle and remote ID; the lock follows only the selected one) and both drones over Wi-Fi on the console PCB. Details: KNOWLEDGE §5 items 6 and 11.
 - **Console audit fixes (2026-11-17).** Firmware 1.2 collects the next video frame while one is being sent, counts bad-FCS frames and retries, and logs serial pacing. Scanner 1.1 lists idle (beacon-only) drones. The app pastes partial frames and shows phone-app sticks, the pilot's device and time since power-on. Details: KNOWLEDGE §5 item 10.
 - **Passive video with an ESP32** ([`firmware/esp32_sniffer`](firmware/esp32_sniffer/) v2 + [`tools/esp32_sniff.py`](tools/esp32_sniff.py) `--stream`). Finds the drone by its `@@` video packets alone (no SSID or MAC), locks in under 1 s, and the sniffed JPEGs are byte-identical to the direct feed (~1.7 fps over serial). Someone still has to send heartbeats: the drone stops streaming ~3 s after the last one. Some runs show unexplained 5–20 s ESP32 reception dropouts.

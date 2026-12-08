@@ -7,7 +7,7 @@ Link between `firmware/drone_console` (ESP32) and `console/` (app). Reference co
 ## Physical
 3000000 baud (3 Mbaud; was 921600 before 2026-10-29, see LINK_BAUD in firmware/drone_console/src/link.h), 8N1, no flow control. The host must keep reading. When the host opens the port it sets DTR and RTS to false, so the auto-reset circuit releases EN and GPIO0.
 
-**Version 2 (2026-11-05):** adds `SCAN`, `SELECT_SOURCE`, the `SOURCE` selected/lost flags, `STATS.lock` 4 and `HELLO_REPLY.caps` bit1, for the two-ESP32 console PCB (U3 scans, U2 locks; `docs/design/specs/2026-11-05-dual-esp32-scan-lock-design.md`).
+**Version 2 (2026-11-05):** adds `SCAN`, `SELECT_SOURCE`, the `SOURCE` selected/lost flags, `STATS.lock` 4 and `HELLO_REPLY.caps` bit1, for the two-ESP32 console PCB (U3 scans, U2 locks).
 
 **U3 → U2 link (PCB only):** U3's UART2 TX on IO33 → U2's UART2 RX on IO33, 1 000 000 baud, 8N1, the same framing as below. U3 sends `SCAN` and `LOG`; U2 relays both to the host unchanged (with its own seq). U3 also sends an empty `SCAN` (no payload) once a second as a heartbeat; U2 uses it for `caps` bit1 and doesn't relay it. IO32 (U2 → U3) is wired but unused.
 

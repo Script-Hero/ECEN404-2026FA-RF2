@@ -1,7 +1,7 @@
 // U2's selected drone (pinned MAC) for the console PCB. Pure C, no ESP-IDF, so
 // test/test_select.c compiles it with gcc. Callers hold the Wi-Fi mux.
 //
-// Rules (docs/design/specs/2026-11-05-dual-esp32-scan-lock-design.md):
+// Rules:
 // - Nothing selected: the first confirmed '@@' source, or the first drone U3
 //   reports, becomes the selection. After that only SELECT_SOURCE changes it.
 // - Only the selected MAC's video and Wi-Fi packets are kept.

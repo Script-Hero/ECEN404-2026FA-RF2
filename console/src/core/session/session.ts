@@ -95,7 +95,7 @@ export interface SourceRow {
   uptimeS: number | null; // from its beacon timestamp, extrapolated to now
 }
 
-// Source-table timings (docs/design/specs/2026-11-05-dual-esp32-scan-lock-design.md).
+// Source-table timings.
 export const ROW_LOST_MS = 3000; // a non-selected row with no SCAN for this long is lost
 export const ROW_DROP_MS = 120_000; // ... and is removed after this long
 // An idle drone is only known from beacons, which the scanner catches every ~10 s.
